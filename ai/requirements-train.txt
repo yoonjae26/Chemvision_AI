@@ -1,0 +1,11 @@
+# Training / serving stack (GPU machine, Linux recommended). Not needed by the web app.
+torch>=2.5
+transformers>=4.51      # Qwen3 support
+peft>=0.15
+trl>=0.19
+bitsandbytes>=0.45
+datasets>=3.0
+accelerate>=1.5
+pyyaml>=6
+# serving (separate environment recommended):  vllm>=0.9
+llmcompressor>=0.6

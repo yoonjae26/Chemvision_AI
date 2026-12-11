@@ -1,0 +1,29 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: chemvision
+      POSTGRES_USER: chemvision
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-chemvision}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U chemvision"]
+      interval: 5s
+      retries: 10
+
+  backend:
+    build: { context: ., dockerfile: docker/backend.Dockerfile }
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://chemvision:${POSTGRES_PASSWORD:-chemvision}@db:5432/chemvision
+      CORS_ORIGINS: http://localhost:8080
+    depends_on:
+      db: { condition: service_healthy }
+
+  frontend:
+    build: { context: ., dockerfile: docker/frontend.Dockerfile }
+    ports: ["8080:80"]
+    depends_on: [backend]
+
+volumes:
+  pgdata:

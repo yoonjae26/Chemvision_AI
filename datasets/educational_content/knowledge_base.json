@@ -1,0 +1,1202 @@
+{
+ "version": "1.0",
+ "source_note": "Curated by ChemVision team from standard textbook knowledge (IUPAC definitions, OpenStax Chemistry 2e CC BY 4.0). Requires expert review before classroom use.",
+ "topics": [
+  {
+   "id": "atomic_structure",
+   "simulation": "atom_viewer",
+   "related_topics": [
+    "electron_configuration",
+    "periodic_table",
+    "bohr_model_limitations"
+   ],
+   "keywords": {
+    "en": [
+     "atom",
+     "proton",
+     "neutron",
+     "electron",
+     "nucleus",
+     "atomic number",
+     "mass number",
+     "isotope",
+     "z",
+     "a",
+     "subatomic",
+     "subatomic particles",
+     "particles"
+    ],
+    "ko": [
+     "원자",
+     "양성자",
+     "중성자",
+     "전자",
+     "원자핵",
+     "원자 번호",
+     "질량수",
+     "동위 원소"
+    ],
+    "vi": [
+     "nguyên tử",
+     "proton",
+     "nơtron",
+     "electron",
+     "hạt nhân",
+     "số hiệu nguyên tử",
+     "số khối",
+     "đồng vị"
+    ]
+   },
+   "content": {
+    "en": {
+     "title": "Atomic Structure",
+     "summary": "An atom has a tiny, dense, positively charged nucleus of protons and neutrons, surrounded by electrons. The number of protons (atomic number Z) identifies the element.",
+     "levels": {
+      "middle_school": "Everything around you is made of atoms. In the centre of each atom is a nucleus that holds protons (positive charge) and neutrons (no charge). Electrons (negative charge) move around the nucleus. A neutral atom has the same number of protons and electrons, so the charges cancel out.",
+      "high_school": "The atomic number Z is the number of protons and defines the element; the mass number A is protons plus neutrons. Isotopes are atoms of the same element with different numbers of neutrons, such as carbon-12 and carbon-14. Ions form when atoms gain or lose electrons, not protons. The nucleus contains almost all of the atom's mass but occupies only a tiny fraction of its volume.",
+      "university": "Protons and neutrons (nucleons) are bound by the strong nuclear force within a nucleus of radius roughly 1-10 fm, while the atom's size (about 0.1 nm) is set by the electron cloud. Electrons are described by wavefunctions (orbitals) obtained from the Schrödinger equation, giving probability densities rather than paths. Standard atomic weights are abundance-weighted averages of isotopic masses, which is why most are not whole numbers. Nuclear binding energy explains why isotopic masses differ slightly from the sum of nucleon masses (mass defect)."
+     },
+     "analogy": "If an atom were the size of a football stadium, the nucleus would be about the size of a small marble in the centre, and the electrons would occupy the space of the whole stadium.",
+     "scientific_concept": "An atom consists of a nucleus containing Z protons and N neutrons (mass number A = Z + N) and, when neutral, Z electrons. The atomic number Z uniquely identifies the chemical element.",
+     "formula": "A = Z + N",
+     "example": "Chlorine-37 has Z = 17 and A = 37, so it has 17 protons, 37 - 17 = 20 neutrons, and 17 electrons when neutral.",
+     "misconception": "Misconception: changing the number of electrons changes the element. Correction: only the number of protons determines the element; changing electrons makes an ion of the same element.",
+     "follow_up_question": "How many neutrons are in an atom of sodium-23 (Z = 11)?"
+    },
+    "ko": {
+     "title": "원자의 구조",
+     "summary": "원자는 양성자와 중성자로 이루어진 아주 작고 밀도가 높은 양전하의 원자핵과 그 주위의 전자로 구성됩니다. 양성자 수(원자 번호 Z)가 원소를 결정합니다.",
+     "levels": {
+      "middle_school": "우리 주변의 모든 물질은 원자로 이루어져 있습니다. 원자의 중심에는 양성자(+ 전하)와 중성자(전하 없음)가 있는 원자핵이 있습니다. 전자(- 전하)는 원자핵 주위에 있습니다. 중성 원자는 양성자 수와 전자 수가 같아서 전하의 합이 0입니다.",
+      "high_school": "원자 번호 Z는 양성자 수이며 원소의 종류를 결정하고, 질량수 A는 양성자 수와 중성자 수의 합입니다. 동위 원소는 양성자 수는 같지만 중성자 수가 다른 원자로, 탄소-12와 탄소-14가 그 예입니다. 이온은 원자가 양성자가 아니라 전자를 얻거나 잃어서 만들어집니다. 원자핵은 원자 질량의 거의 전부를 차지하지만 부피는 매우 작습니다.",
+      "university": "양성자와 중성자(핵자)는 강한 핵력에 의해 반지름 약 1~10 fm의 원자핵에 묶여 있고, 원자의 크기(약 0.1 nm)는 전자 구름이 결정합니다. 전자는 슈뢰딩거 방정식의 해인 파동 함수(오비탈)로 기술되며, 궤적이 아닌 확률 밀도를 줍니다. 표준 원자량은 동위 원소 질량을 존재비로 가중 평균한 값이므로 대부분 정수가 아닙니다. 핵 결합 에너지 때문에 동위 원소의 질량은 핵자 질량의 합보다 약간 작습니다(질량 결손)."
+     },
+     "analogy": "원자를 축구 경기장 크기로 키운다면 원자핵은 경기장 한가운데의 작은 구슬 정도이고, 전자는 경기장 전체 공간에 퍼져 있는 셈입니다.",
+     "scientific_concept": "원자는 Z개의 양성자와 N개의 중성자를 가진 원자핵(질량수 A = Z + N)과, 중성일 때 Z개의 전자로 이루어진다. 원자 번호 Z가 원소를 유일하게 결정한다.",
+     "formula": "A = Z + N",
+     "example": "염소-37은 Z = 17, A = 37이므로 양성자 17개, 중성자 37 - 17 = 20개, 중성일 때 전자 17개를 가집니다.",
+     "misconception": "오개념: 전자 수가 바뀌면 다른 원소가 된다. 바른 개념: 원소는 양성자 수로만 결정되며, 전자 수가 바뀌면 같은 원소의 이온이 됩니다.",
+     "follow_up_question": "나트륨-23(Z = 11) 원자에는 중성자가 몇 개 있을까요?"
+    },
+    "vi": {
+     "title": "Cấu tạo nguyên tử",
+     "summary": "Nguyên tử gồm một hạt nhân rất nhỏ, đặc, mang điện dương chứa proton và nơtron, bao quanh bởi các electron. Số proton (số hiệu nguyên tử Z) xác định nguyên tố.",
+     "levels": {
+      "middle_school": "Mọi vật xung quanh em đều được tạo nên từ nguyên tử. Ở tâm nguyên tử là hạt nhân chứa proton (mang điện dương) và nơtron (không mang điện). Các electron (mang điện âm) chuyển động xung quanh hạt nhân. Nguyên tử trung hòa có số proton bằng số electron nên điện tích triệt tiêu nhau.",
+      "high_school": "Số hiệu nguyên tử Z là số proton và quyết định nguyên tố; số khối A là tổng số proton và nơtron. Đồng vị là các nguyên tử của cùng một nguyên tố nhưng khác số nơtron, ví dụ cacbon-12 và cacbon-14. Ion được tạo thành khi nguyên tử nhận hoặc nhường electron, không phải proton. Hạt nhân chứa gần như toàn bộ khối lượng nhưng chỉ chiếm một phần rất nhỏ thể tích nguyên tử.",
+      "university": "Proton và nơtron (nucleon) liên kết với nhau bằng lực hạt nhân mạnh trong hạt nhân có bán kính khoảng 1-10 fm, còn kích thước nguyên tử (khoảng 0,1 nm) do đám mây electron quyết định. Electron được mô tả bằng hàm sóng (orbital) từ phương trình Schrödinger, cho mật độ xác suất chứ không phải quỹ đạo xác định. Nguyên tử khối chuẩn là trung bình có trọng số theo độ phổ biến của các đồng vị, nên phần lớn không phải số nguyên. Năng lượng liên kết hạt nhân giải thích vì sao khối lượng đồng vị hơi nhỏ hơn tổng khối lượng các nucleon (độ hụt khối)."
+     },
+     "analogy": "Nếu nguyên tử to bằng một sân vận động, hạt nhân chỉ nhỏ như một viên bi ở giữa sân, còn electron chiếm toàn bộ không gian sân vận động.",
+     "scientific_concept": "Nguyên tử gồm hạt nhân chứa Z proton và N nơtron (số khối A = Z + N) và, khi trung hòa, có Z electron. Số hiệu nguyên tử Z xác định duy nhất nguyên tố hóa học.",
+     "formula": "A = Z + N",
+     "example": "Clo-37 có Z = 17 và A = 37, nên có 17 proton, 37 - 17 = 20 nơtron và 17 electron khi trung hòa.",
+     "misconception": "Quan niệm sai: thay đổi số electron sẽ làm thay đổi nguyên tố. Đúng: chỉ số proton quyết định nguyên tố; thay đổi số electron tạo ra ion của cùng nguyên tố đó.",
+     "follow_up_question": "Một nguyên tử natri-23 (Z = 11) có bao nhiêu nơtron?"
+    }
+   }
+  },
+  {
+   "id": "periodic_table",
+   "simulation": "periodic_table",
+   "related_topics": [
+    "atomic_structure",
+    "electron_configuration",
+    "chemical_bonding"
+   ],
+   "keywords": {
+    "en": [
+     "periodic table",
+     "group",
+     "period",
+     "metal",
+     "nonmetal",
+     "metalloid",
+     "noble gas",
+     "halogen",
+     "alkali metal",
+     "electronegativity",
+     "atomic radius",
+     "periodic trend"
+    ],
+    "ko": [
+     "주기율표",
+     "족",
+     "주기",
+     "금속",
+     "비금속",
+     "준금속",
+     "비활성 기체",
+     "할로젠",
+     "알칼리 금속",
+     "전기 음성도",
+     "원자 반지름",
+     "주기적 성질"
+    ],
+    "vi": [
+     "bảng tuần hoàn",
+     "nhóm",
+     "chu kì",
+     "kim loại",
+     "phi kim",
+     "á kim",
+     "khí hiếm",
+     "halogen",
+     "kim loại kiềm",
+     "độ âm điện",
+     "bán kính nguyên tử",
+     "xu hướng tuần hoàn"
+    ]
+   },
+   "content": {
+    "en": {
+     "title": "The Periodic Table",
+     "summary": "The periodic table arranges elements in order of increasing atomic number so that elements with similar properties fall in the same vertical group.",
+     "levels": {
+      "middle_school": "The periodic table lists all known elements in order of their number of protons. Rows are called periods and columns are called groups. Elements in the same group often behave in similar ways; for example, the noble gases in group 18 rarely react. Metals are on the left and middle, and nonmetals are mostly on the right.",
+      "high_school": "Elements in the same group have the same number of valence electrons, which explains their similar chemistry. Across a period from left to right, atomic radius generally decreases and electronegativity and first ionization energy generally increase. Down a group, atomic radius increases because electrons occupy higher shells. The table is divided into s, p, d and f blocks according to which subshell is being filled.",
+      "university": "Periodic trends follow from the effective nuclear charge (Zeff) experienced by valence electrons and from the principal quantum number of the valence shell. Exceptions such as the lower first ionization energy of O compared with N arise from electron-electron repulsion in a doubly occupied 2p orbital. Relativistic effects become significant for heavy elements (e.g., the colour of gold and the liquidity of mercury). The modern table follows IUPAC's 1-18 group numbering."
+     },
+     "analogy": "The periodic table is like a well-organized calendar: each row is a new 'week' (a new electron shell), and days in the same column share a pattern.",
+     "scientific_concept": "The periodic law states that the properties of elements are periodic functions of their atomic number. Groups (1-18) contain elements with analogous valence electron configurations; periods (1-7) correspond to the highest principal quantum number of occupied shells for main-group elements.",
+     "formula": "",
+     "example": "Sodium (Na, group 1) and potassium (K, group 1) both have one valence electron and both react vigorously with water to form a hydroxide and hydrogen gas.",
+     "misconception": "Misconception: elements are ordered by atomic mass. Correction: the modern table is ordered by atomic number; for example, tellurium (127.60) comes before iodine (126.90) even though it is heavier.",
+     "follow_up_question": "Which is larger, a sodium atom or a chlorine atom, and why?"
+    },
+    "ko": {
+     "title": "주기율표",
+     "summary": "주기율표는 원소를 원자 번호가 커지는 순서로 배열하여 성질이 비슷한 원소들이 같은 세로줄(족)에 오도록 한 표입니다.",
+     "levels": {
+      "middle_school": "주기율표는 알려진 모든 원소를 양성자 수 순서로 나열한 표입니다. 가로줄을 주기, 세로줄을 족이라고 합니다. 같은 족의 원소들은 성질이 비슷한 경우가 많은데, 예를 들어 18족 비활성 기체는 거의 반응하지 않습니다. 금속은 왼쪽과 가운데에, 비금속은 주로 오른쪽에 있습니다.",
+      "high_school": "같은 족 원소는 원자가 전자 수가 같아서 화학적 성질이 비슷합니다. 같은 주기에서 왼쪽에서 오른쪽으로 갈수록 원자 반지름은 대체로 작아지고, 전기 음성도와 제1 이온화 에너지는 대체로 커집니다. 같은 족에서 아래로 갈수록 전자 껍질 수가 늘어나 원자 반지름이 커집니다. 주기율표는 채워지는 부껍질에 따라 s, p, d, f 구역으로 나뉩니다.",
+      "university": "주기적 경향은 원자가 전자가 느끼는 유효 핵전하(Zeff)와 원자가 껍질의 주 양자수로 설명됩니다. N보다 O의 제1 이온화 에너지가 낮은 것과 같은 예외는 한 2p 오비탈에 전자 두 개가 들어갈 때의 전자 간 반발 때문입니다. 무거운 원소에서는 상대론적 효과가 중요해집니다(금의 색, 수은이 액체인 이유 등). 현대 주기율표는 IUPAC의 1~18족 번호 체계를 따릅니다."
+     },
+     "analogy": "주기율표는 잘 정리된 달력과 비슷합니다. 각 가로줄은 새로운 '주'(새 전자 껍질)이고, 같은 세로줄의 날짜들은 공통된 패턴을 가집니다.",
+     "scientific_concept": "주기율: 원소의 성질은 원자 번호의 주기 함수이다. 족(1~18)에는 유사한 원자가 전자 배치를 가진 원소들이 있고, 주기(1~7)는 주족 원소에서 전자가 채워진 가장 높은 주 양자수에 해당한다.",
+     "formula": "",
+     "example": "나트륨(Na, 1족)과 칼륨(K, 1족)은 모두 원자가 전자가 1개이며, 둘 다 물과 격렬하게 반응하여 수산화물과 수소 기체를 만듭니다.",
+     "misconception": "오개념: 원소는 원자량 순서로 배열된다. 바른 개념: 현대 주기율표는 원자 번호 순서입니다. 예를 들어 텔루륨(127.60)은 아이오딘(126.90)보다 무겁지만 앞에 옵니다.",
+     "follow_up_question": "나트륨 원자와 염소 원자 중 어느 것이 더 크며, 그 이유는 무엇일까요?"
+    },
+    "vi": {
+     "title": "Bảng tuần hoàn",
+     "summary": "Bảng tuần hoàn sắp xếp các nguyên tố theo chiều tăng dần số hiệu nguyên tử, sao cho các nguyên tố có tính chất tương tự nằm trong cùng một nhóm (cột dọc).",
+     "levels": {
+      "middle_school": "Bảng tuần hoàn liệt kê mọi nguyên tố đã biết theo thứ tự số proton. Các hàng ngang gọi là chu kì, các cột dọc gọi là nhóm. Các nguyên tố trong cùng nhóm thường có tính chất giống nhau; ví dụ, khí hiếm ở nhóm 18 hầu như không phản ứng. Kim loại nằm ở bên trái và giữa bảng, phi kim chủ yếu ở bên phải.",
+      "high_school": "Các nguyên tố cùng nhóm có cùng số electron hóa trị nên có tính chất hóa học tương tự. Trong một chu kì, từ trái sang phải, bán kính nguyên tử nhìn chung giảm, còn độ âm điện và năng lượng ion hóa thứ nhất nhìn chung tăng. Trong một nhóm, từ trên xuống, bán kính nguyên tử tăng vì electron ở lớp cao hơn. Bảng được chia thành các khối s, p, d, f theo phân lớp đang được điền electron.",
+      "university": "Các xu hướng tuần hoàn bắt nguồn từ điện tích hạt nhân hiệu dụng (Zeff) mà electron hóa trị cảm nhận và từ số lượng tử chính của lớp hóa trị. Các ngoại lệ như năng lượng ion hóa thứ nhất của O thấp hơn N là do lực đẩy giữa hai electron trong cùng một orbital 2p. Hiệu ứng tương đối tính trở nên quan trọng với nguyên tố nặng (màu của vàng, thủy ngân ở thể lỏng). Bảng hiện đại dùng cách đánh số nhóm 1-18 của IUPAC."
+     },
+     "analogy": "Bảng tuần hoàn giống như một tờ lịch được sắp xếp gọn gàng: mỗi hàng là một 'tuần' mới (một lớp electron mới), và các ngày cùng cột có chung một quy luật.",
+     "scientific_concept": "Định luật tuần hoàn: tính chất của các nguyên tố biến đổi tuần hoàn theo số hiệu nguyên tử. Nhóm (1-18) gồm các nguyên tố có cấu hình electron hóa trị tương tự; chu kì (1-7) ứng với số lượng tử chính cao nhất của lớp electron đã điền đối với nguyên tố nhóm chính.",
+     "formula": "",
+     "example": "Natri (Na, nhóm 1) và kali (K, nhóm 1) đều có 1 electron hóa trị và đều phản ứng mạnh với nước tạo thành hiđroxit và khí hiđro.",
+     "misconception": "Quan niệm sai: các nguyên tố được sắp xếp theo nguyên tử khối. Đúng: bảng hiện đại sắp xếp theo số hiệu nguyên tử; ví dụ telu (127,60) đứng trước iot (126,90) dù nặng hơn.",
+     "follow_up_question": "Nguyên tử natri và nguyên tử clo, nguyên tử nào lớn hơn và vì sao?"
+    }
+   }
+  },
+  {
+   "id": "electron_configuration",
+   "simulation": "atom_viewer",
+   "related_topics": [
+    "atomic_structure",
+    "periodic_table",
+    "bohr_model_limitations"
+   ],
+   "keywords": {
+    "en": [
+     "electron configuration",
+     "orbital",
+     "subshell",
+     "shell",
+     "aufbau",
+     "pauli exclusion",
+     "hund's rule",
+     "valence electron",
+     "1s2 2s2 2p6",
+     "s p d f"
+    ],
+    "ko": [
+     "전자 배치",
+     "오비탈",
+     "부껍질",
+     "전자 껍질",
+     "쌓음 원리",
+     "파울리 배타 원리",
+     "훈트 규칙",
+     "원자가 전자"
+    ],
+    "vi": [
+     "cấu hình electron",
+     "orbital",
+     "phân lớp",
+     "lớp electron",
+     "nguyên lí vững bền",
+     "nguyên lí pauli",
+     "quy tắc hund",
+     "electron hóa trị"
+    ]
+   },
+   "content": {
+    "en": {
+     "title": "Electron Configuration",
+     "summary": "An electron configuration describes how an atom's electrons are distributed among shells, subshells and orbitals, usually in the lowest-energy (ground) state.",
+     "levels": {
+      "middle_school": "Electrons in an atom are arranged in energy levels, often called shells. The first shell can hold up to 2 electrons and the second up to 8. The electrons in the outermost shell are called valence electrons, and they decide how an atom reacts. For example, sodium has 11 electrons arranged 2, 8, 1.",
+      "high_school": "Shells are divided into subshells (s, p, d, f) that hold up to 2, 6, 10 and 14 electrons. Electrons fill subshells in order of increasing energy: 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p and so on (Aufbau principle). Each orbital holds at most two electrons with opposite spins (Pauli exclusion principle), and electrons spread out singly over orbitals of equal energy before pairing (Hund's rule). Sodium's configuration is 1s² 2s² 2p⁶ 3s¹.",
+      "university": "Configurations are an approximation within the orbital (one-electron) picture of a many-electron atom. The 4s/3d ordering depends on the atom and its charge: 4s fills before 3d in neutral K and Ca, but in transition-metal cations the 4s electrons are removed first (Fe²⁺ is [Ar] 3d⁶). Exceptions such as Cr ([Ar] 3d⁵ 4s¹) and Cu ([Ar] 3d¹⁰ 4s¹) reflect small energy differences and exchange stabilization. Term symbols give a more complete description of the electronic state."
+     },
+     "analogy": "Filling orbitals is a bit like filling seats in a theatre: people take the cheapest-to-reach seats first, at most two per seat, and they prefer an empty seat of their own before sharing.",
+     "scientific_concept": "The ground-state electron configuration is obtained by placing electrons in orbitals according to the Aufbau principle, the Pauli exclusion principle (no two electrons share all four quantum numbers) and Hund's rule of maximum multiplicity.",
+     "formula": "Maximum electrons in shell n = 2n²",
+     "example": "Oxygen (Z = 8): 1s² 2s² 2p⁴. It has 6 valence electrons (2s² 2p⁴) and two unpaired electrons in the 2p subshell.",
+     "misconception": "Misconception: electrons orbit the nucleus in fixed circular paths like planets. Correction: an orbital is a region of probability described by a wavefunction, not a path.",
+     "follow_up_question": "Write the electron configuration of chlorine (Z = 17) and state how many valence electrons it has."
+    },
+    "ko": {
+     "title": "전자 배치",
+     "summary": "전자 배치는 원자의 전자가 전자 껍질, 부껍질, 오비탈에 어떻게 분포하는지를 나타내며, 보통 에너지가 가장 낮은 바닥상태를 기준으로 합니다.",
+     "levels": {
+      "middle_school": "원자 속 전자는 에너지 준위, 흔히 전자 껍질이라 부르는 곳에 배치됩니다. 첫 번째 껍질에는 최대 2개, 두 번째 껍질에는 최대 8개의 전자가 들어갑니다. 가장 바깥 껍질의 전자를 원자가 전자라고 하며, 원자가 어떻게 반응할지를 결정합니다. 예를 들어 나트륨의 전자 11개는 2, 8, 1로 배치됩니다.",
+      "high_school": "전자 껍질은 부껍질(s, p, d, f)로 나뉘며 각각 최대 2, 6, 10, 14개의 전자를 수용합니다. 전자는 에너지가 낮은 부껍질부터 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p 순으로 채워집니다(쌓음 원리). 한 오비탈에는 스핀이 반대인 전자가 최대 2개 들어가고(파울리 배타 원리), 에너지가 같은 오비탈에는 짝을 짓기 전에 먼저 하나씩 들어갑니다(훈트 규칙). 나트륨의 전자 배치는 1s² 2s² 2p⁶ 3s¹입니다.",
+      "university": "전자 배치는 다전자 원자를 오비탈(단일 전자) 근사로 나타낸 것입니다. 4s/3d 순서는 원자와 전하에 따라 다릅니다. 중성 K, Ca에서는 4s가 먼저 채워지지만, 전이 금속 양이온에서는 4s 전자가 먼저 제거됩니다(Fe²⁺는 [Ar] 3d⁶). Cr([Ar] 3d⁵ 4s¹), Cu([Ar] 3d¹⁰ 4s¹) 같은 예외는 작은 에너지 차이와 교환 안정화로 설명됩니다. 전자 상태를 더 완전하게 나타내려면 항 기호를 사용합니다."
+     },
+     "analogy": "오비탈 채우기는 극장 좌석 채우기와 비슷합니다. 사람들은 가기 쉬운 자리부터 앉고, 한 자리에 최대 두 명이며, 같이 앉기 전에 빈자리를 하나씩 먼저 차지하려 합니다.",
+     "scientific_concept": "바닥상태 전자 배치는 쌓음 원리, 파울리 배타 원리(네 양자수가 모두 같은 전자는 없음), 훈트 규칙(최대 다중도)에 따라 전자를 오비탈에 배치하여 얻는다.",
+     "formula": "n번째 껍질의 최대 전자 수 = 2n²",
+     "example": "산소(Z = 8): 1s² 2s² 2p⁴. 원자가 전자는 6개(2s² 2p⁴)이고, 2p 부껍질에 홀전자가 2개 있습니다.",
+     "misconception": "오개념: 전자는 행성처럼 정해진 원형 궤도를 돈다. 바른 개념: 오비탈은 파동 함수로 기술되는 확률 영역이지 경로가 아닙니다.",
+     "follow_up_question": "염소(Z = 17)의 전자 배치를 쓰고, 원자가 전자가 몇 개인지 말해 보세요."
+    },
+    "vi": {
+     "title": "Cấu hình electron",
+     "summary": "Cấu hình electron mô tả cách các electron của nguyên tử phân bố vào các lớp, phân lớp và orbital, thường ở trạng thái năng lượng thấp nhất (trạng thái cơ bản).",
+     "levels": {
+      "middle_school": "Các electron trong nguyên tử được sắp xếp theo các mức năng lượng, thường gọi là lớp electron. Lớp thứ nhất chứa tối đa 2 electron, lớp thứ hai tối đa 8 electron. Các electron ở lớp ngoài cùng gọi là electron hóa trị, chúng quyết định nguyên tử phản ứng như thế nào. Ví dụ, 11 electron của natri được xếp thành 2, 8, 1.",
+      "high_school": "Mỗi lớp được chia thành các phân lớp (s, p, d, f) chứa tối đa 2, 6, 10 và 14 electron. Electron điền vào các phân lớp theo thứ tự năng lượng tăng dần: 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p... (nguyên lí vững bền). Mỗi orbital chứa tối đa hai electron có spin ngược nhau (nguyên lí Pauli), và electron phân bố đơn lẻ vào các orbital cùng năng lượng trước khi ghép đôi (quy tắc Hund). Cấu hình của natri là 1s² 2s² 2p⁶ 3s¹.",
+      "university": "Cấu hình electron là một phép gần đúng trong mô hình orbital (một electron) của nguyên tử nhiều electron. Thứ tự 4s/3d phụ thuộc vào nguyên tử và điện tích: 4s được điền trước 3d trong K và Ca trung hòa, nhưng ở cation kim loại chuyển tiếp, electron 4s bị tách ra trước (Fe²⁺ là [Ar] 3d⁶). Các ngoại lệ như Cr ([Ar] 3d⁵ 4s¹) và Cu ([Ar] 3d¹⁰ 4s¹) phản ánh chênh lệch năng lượng nhỏ và sự bền hóa trao đổi. Kí hiệu số hạng (term symbol) mô tả trạng thái electron đầy đủ hơn."
+     },
+     "analogy": "Việc điền orbital giống như xếp chỗ trong rạp hát: người ta ngồi những ghế dễ tới nhất trước, mỗi ghế tối đa hai người, và thích ngồi riêng một ghế trống trước khi phải ngồi chung.",
+     "scientific_concept": "Cấu hình electron ở trạng thái cơ bản thu được bằng cách xếp electron vào orbital theo nguyên lí vững bền, nguyên lí loại trừ Pauli (không có hai electron có cả bốn số lượng tử giống nhau) và quy tắc Hund về độ bội cực đại.",
+     "formula": "Số electron tối đa ở lớp n = 2n²",
+     "example": "Oxi (Z = 8): 1s² 2s² 2p⁴. Oxi có 6 electron hóa trị (2s² 2p⁴) và hai electron độc thân ở phân lớp 2p.",
+     "misconception": "Quan niệm sai: electron quay quanh hạt nhân theo quỹ đạo tròn cố định như hành tinh. Đúng: orbital là vùng xác suất được mô tả bởi hàm sóng, không phải một đường đi.",
+     "follow_up_question": "Hãy viết cấu hình electron của clo (Z = 17) và cho biết clo có bao nhiêu electron hóa trị."
+    }
+   }
+  },
+  {
+   "id": "chemical_bonding",
+   "simulation": "molecule_viewer",
+   "related_topics": [
+    "electron_configuration",
+    "molecular_geometry",
+    "periodic_table"
+   ],
+   "keywords": {
+    "en": [
+     "chemical bond",
+     "ionic bond",
+     "covalent bond",
+     "metallic bond",
+     "polar",
+     "nonpolar",
+     "electronegativity",
+     "lewis structure",
+     "octet rule",
+     "lone pair"
+    ],
+    "ko": [
+     "화학 결합",
+     "이온 결합",
+     "공유 결합",
+     "금속 결합",
+     "극성",
+     "무극성",
+     "전기 음성도",
+     "루이스 구조",
+     "옥텟 규칙",
+     "비공유 전자쌍"
+    ],
+    "vi": [
+     "liên kết hóa học",
+     "liên kết ion",
+     "liên kết cộng hóa trị",
+     "liên kết kim loại",
+     "phân cực",
+     "không phân cực",
+     "độ âm điện",
+     "công thức lewis",
+     "quy tắc bát tử",
+     "cặp electron tự do"
+    ]
+   },
+   "content": {
+    "en": {
+     "title": "Chemical Bonding",
+     "summary": "Chemical bonds are attractions that hold atoms together; they arise from interactions of valence electrons, most commonly by transferring electrons (ionic) or sharing them (covalent).",
+     "levels": {
+      "middle_school": "Atoms join together by forming chemical bonds. In an ionic bond, one atom gives electrons to another, making a positive ion and a negative ion that attract each other, as in table salt (NaCl). In a covalent bond, atoms share pairs of electrons, as in water (H₂O). Bonding usually lets atoms reach a more stable arrangement of electrons.",
+      "high_school": "The type of bond depends largely on the electronegativity difference between atoms. Large differences (typically a metal with a nonmetal) give ionic bonding; small or zero differences give covalent bonding, which can be polar (unequal sharing, e.g., O-H) or nonpolar (equal sharing, e.g., Cl-Cl). Many main-group atoms tend to reach eight valence electrons (octet rule), though there are exceptions such as BF₃ and SF₆. Lewis structures show bonding pairs and lone pairs.",
+      "university": "Bonding is a continuum: ionic and covalent descriptions are limiting cases, and most real bonds have partial ionic character. Valence bond theory describes bonds as overlap of (hybrid) atomic orbitals, while molecular orbital theory builds delocalized bonding and antibonding orbitals; MO theory correctly predicts the paramagnetism of O₂. Bond formation releases energy because the electrons' potential energy is lowered relative to the separated atoms. Metallic bonding is described by delocalized electrons in bands."
+     },
+     "analogy": "A covalent bond is like two people holding the same rope; if one pulls harder (higher electronegativity), the rope shifts toward them, making the bond polar. An ionic bond is more like one person handing over a ball and then the two being attracted to each other.",
+     "scientific_concept": "A chemical bond is a lasting attraction between atoms resulting from the electrostatic interaction of nuclei and electrons. Ionic bonding is the electrostatic attraction between oppositely charged ions; covalent bonding is the sharing of electron pairs between atoms.",
+     "formula": "",
+     "example": "In HCl, chlorine (electronegativity 3.16) attracts the shared electrons more strongly than hydrogen (2.20), so the bond is polar covalent with a partial negative charge on Cl.",
+     "misconception": "Misconception: breaking a chemical bond releases energy. Correction: breaking bonds always requires energy; energy is released when bonds form.",
+     "follow_up_question": "Would the bond in KF be mainly ionic or covalent? Explain using electronegativity."
+    },
+    "ko": {
+     "title": "화학 결합",
+     "summary": "화학 결합은 원자들을 서로 붙잡아 두는 인력으로, 원자가 전자의 상호 작용에서 생기며 주로 전자를 주고받거나(이온 결합) 공유하는(공유 결합) 방식으로 이루어집니다.",
+     "levels": {
+      "middle_school": "원자들은 화학 결합을 만들어 서로 연결됩니다. 이온 결합에서는 한 원자가 다른 원자에게 전자를 주어 양이온과 음이온이 생기고, 이 둘이 서로 끌어당깁니다(예: 소금 NaCl). 공유 결합에서는 원자들이 전자쌍을 함께 나누어 가집니다(예: 물 H₂O). 결합을 하면 대개 원자가 더 안정한 전자 배치를 갖게 됩니다.",
+      "high_school": "결합의 종류는 주로 원자 사이의 전기 음성도 차이에 따라 달라집니다. 차이가 크면(보통 금속과 비금속) 이온 결합, 작거나 없으면 공유 결합이 됩니다. 공유 결합은 극성(전자를 불균등하게 공유, 예: O-H)일 수도, 무극성(균등하게 공유, 예: Cl-Cl)일 수도 있습니다. 많은 주족 원자는 원자가 전자 8개를 가지려는 경향(옥텟 규칙)이 있지만 BF₃, SF₆ 같은 예외도 있습니다. 루이스 구조는 공유 전자쌍과 비공유 전자쌍을 보여 줍니다.",
+      "university": "결합은 연속적인 스펙트럼이며, 이온 결합과 공유 결합은 양 극단의 모형이고 실제 결합 대부분은 부분적인 이온성을 가집니다. 원자가 결합 이론은 (혼성) 원자 오비탈의 겹침으로, 분자 오비탈 이론은 비편재화된 결합성·반결합성 오비탈로 결합을 설명하며, 분자 오비탈 이론은 O₂의 상자성을 올바르게 예측합니다. 결합이 형성될 때 에너지가 방출되는 것은 분리된 원자에 비해 전자의 퍼텐셜 에너지가 낮아지기 때문입니다. 금속 결합은 띠 속의 비편재화된 전자로 설명됩니다."
+     },
+     "analogy": "공유 결합은 두 사람이 같은 밧줄을 잡고 있는 것과 같습니다. 한쪽이 더 세게 당기면(전기 음성도가 크면) 밧줄이 그쪽으로 치우쳐 극성 결합이 됩니다. 이온 결합은 한 사람이 공을 건네준 뒤 두 사람이 서로 끌리는 것에 더 가깝습니다.",
+     "scientific_concept": "화학 결합은 원자핵과 전자 사이의 정전기적 상호 작용으로 생기는 원자 간의 지속적인 인력이다. 이온 결합은 반대 전하를 띤 이온 사이의 정전기적 인력이고, 공유 결합은 원자 사이에서 전자쌍을 공유하는 것이다.",
+     "formula": "",
+     "example": "HCl에서 염소(전기 음성도 3.16)는 수소(2.20)보다 공유 전자를 더 강하게 끌어당기므로, Cl 쪽이 부분 음전하를 띠는 극성 공유 결합입니다.",
+     "misconception": "오개념: 화학 결합이 끊어질 때 에너지가 방출된다. 바른 개념: 결합을 끊으려면 항상 에너지가 필요하며, 에너지는 결합이 형성될 때 방출됩니다.",
+     "follow_up_question": "KF의 결합은 주로 이온 결합일까요, 공유 결합일까요? 전기 음성도를 이용해 설명해 보세요."
+    },
+    "vi": {
+     "title": "Liên kết hóa học",
+     "summary": "Liên kết hóa học là lực hút giữ các nguyên tử lại với nhau; nó xuất phát từ tương tác của các electron hóa trị, phổ biến nhất là bằng cách cho-nhận electron (liên kết ion) hoặc dùng chung electron (liên kết cộng hóa trị).",
+     "levels": {
+      "middle_school": "Các nguyên tử kết hợp với nhau bằng cách tạo liên kết hóa học. Trong liên kết ion, một nguyên tử nhường electron cho nguyên tử khác, tạo thành ion dương và ion âm hút nhau, như trong muối ăn (NaCl). Trong liên kết cộng hóa trị, các nguyên tử dùng chung cặp electron, như trong nước (H₂O). Liên kết thường giúp nguyên tử đạt cách sắp xếp electron bền hơn.",
+      "high_school": "Loại liên kết phụ thuộc chủ yếu vào hiệu độ âm điện giữa các nguyên tử. Hiệu lớn (thường là kim loại với phi kim) cho liên kết ion; hiệu nhỏ hoặc bằng 0 cho liên kết cộng hóa trị, có thể phân cực (dùng chung không đều, ví dụ O-H) hoặc không phân cực (dùng chung đều, ví dụ Cl-Cl). Nhiều nguyên tử nhóm chính có xu hướng đạt 8 electron hóa trị (quy tắc bát tử), dù có ngoại lệ như BF₃ và SF₆. Công thức Lewis biểu diễn cặp electron liên kết và cặp electron tự do.",
+      "university": "Liên kết là một dải liên tục: mô tả ion và cộng hóa trị là các trường hợp giới hạn, và hầu hết liên kết thực có một phần tính ion. Thuyết liên kết hóa trị mô tả liên kết bằng sự xen phủ các orbital nguyên tử (lai hóa), còn thuyết orbital phân tử xây dựng các orbital liên kết và phản liên kết không định chỗ; thuyết MO dự đoán đúng tính thuận từ của O₂. Sự hình thành liên kết giải phóng năng lượng vì thế năng của electron thấp hơn so với các nguyên tử tách rời. Liên kết kim loại được mô tả bằng electron không định chỗ trong các vùng năng lượng."
+     },
+     "analogy": "Liên kết cộng hóa trị giống như hai người cùng nắm một sợi dây; nếu một người kéo mạnh hơn (độ âm điện lớn hơn), sợi dây lệch về phía người đó, làm liên kết phân cực. Liên kết ion giống như một người đưa quả bóng cho người kia rồi hai người hút nhau.",
+     "scientific_concept": "Liên kết hóa học là lực hút bền vững giữa các nguyên tử do tương tác tĩnh điện giữa hạt nhân và electron. Liên kết ion là lực hút tĩnh điện giữa các ion trái dấu; liên kết cộng hóa trị là sự dùng chung cặp electron giữa các nguyên tử.",
+     "formula": "",
+     "example": "Trong HCl, clo (độ âm điện 3,16) hút cặp electron chung mạnh hơn hiđro (2,20), nên liên kết là cộng hóa trị phân cực, với điện tích âm một phần trên Cl.",
+     "misconception": "Quan niệm sai: phá vỡ liên kết hóa học giải phóng năng lượng. Đúng: phá vỡ liên kết luôn cần năng lượng; năng lượng được giải phóng khi liên kết hình thành.",
+     "follow_up_question": "Liên kết trong KF chủ yếu là liên kết ion hay cộng hóa trị? Hãy giải thích dựa vào độ âm điện."
+    }
+   }
+  },
+  {
+   "id": "molecular_geometry",
+   "simulation": "molecule_viewer",
+   "related_topics": [
+    "chemical_bonding",
+    "electron_configuration"
+   ],
+   "keywords": {
+    "en": [
+     "molecular geometry",
+     "vsepr",
+     "shape",
+     "bond angle",
+     "linear",
+     "trigonal planar",
+     "tetrahedral",
+     "bent",
+     "trigonal pyramidal",
+     "lone pair",
+     "polarity"
+    ],
+    "ko": [
+     "분자 구조",
+     "분자 모양",
+     "전자쌍 반발 이론",
+     "결합각",
+     "직선형",
+     "평면 삼각형",
+     "정사면체",
+     "굽은 형",
+     "삼각뿔",
+     "비공유 전자쌍"
+    ],
+    "vi": [
+     "hình học phân tử",
+     "vsepr",
+     "hình dạng phân tử",
+     "góc liên kết",
+     "thẳng",
+     "tam giác phẳng",
+     "tứ diện",
+     "gấp khúc",
+     "chóp tam giác",
+     "cặp electron tự do"
+    ]
+   },
+   "content": {
+    "en": {
+     "title": "Molecular Geometry (VSEPR)",
+     "summary": "The 3D shape of a molecule is predicted by VSEPR theory: electron groups around a central atom arrange themselves to be as far apart as possible.",
+     "levels": {
+      "middle_school": "Molecules are not flat drawings; they have real 3D shapes. Carbon dioxide (CO₂) is a straight line, water (H₂O) is bent like a V, and methane (CH₄) looks like a pyramid with a triangular base (a tetrahedron). The shape of a molecule affects how it behaves, for example whether it mixes with water.",
+      "high_school": "VSEPR (valence shell electron pair repulsion) theory says electron groups (bonds and lone pairs) around a central atom repel each other and spread out. Two groups give a linear shape (180°), three give trigonal planar (120°), and four give tetrahedral (109.5°). Lone pairs take up more space than bonding pairs, so NH₃ is trigonal pyramidal (about 107°) and H₂O is bent (about 104.5°). Shape plus bond polarity determines whether a molecule is polar.",
+      "university": "VSEPR distinguishes electron-domain geometry from molecular geometry and handles expanded valence shells (e.g., SF₆ octahedral, XeF₄ square planar, ClF₃ T-shaped). It is an empirical model; more rigorous descriptions use molecular orbital theory or computational methods, which also explain cases where VSEPR fails (e.g., some transition-metal complexes and heavy-atom hydrides such as H₂S with a ~92° angle). Hybridization (sp, sp², sp³) is a bonding description consistent with, but not the cause of, the observed geometry."
+     },
+     "analogy": "Tie several balloons together at their knots: two balloons point in opposite directions, three spread into a flat triangle, and four form a tetrahedron. Electron groups spread out in a similar way.",
+     "scientific_concept": "According to VSEPR theory, the geometry around a central atom minimizes repulsion between valence electron domains; the molecular geometry describes the positions of the atomic nuclei only, while lone pairs influence but are not part of the named shape.",
+     "formula": "",
+     "example": "In NH₃, nitrogen has 3 bonding pairs and 1 lone pair (4 electron domains), so the electron-domain geometry is tetrahedral but the molecular shape is trigonal pyramidal with H-N-H angles of about 107°.",
+     "misconception": "Misconception: water is linear because it has two bonds, like CO₂. Correction: oxygen in water also has two lone pairs, giving four electron domains and a bent shape.",
+     "follow_up_question": "Why is CO₂ nonpolar even though each C=O bond is polar?"
+    },
+    "ko": {
+     "title": "분자 구조 (전자쌍 반발 이론)",
+     "summary": "분자의 3차원 모양은 전자쌍 반발 이론(VSEPR)으로 예측합니다. 중심 원자 주위의 전자 영역은 서로 최대한 멀리 떨어지도록 배열됩니다.",
+     "levels": {
+      "middle_school": "분자는 평면 그림이 아니라 실제 3차원 모양을 가지고 있습니다. 이산화 탄소(CO₂)는 일직선, 물(H₂O)은 V자처럼 굽은 모양, 메테인(CH₄)은 밑면이 삼각형인 피라미드 모양(정사면체)입니다. 분자의 모양은 물과 잘 섞이는지 등 분자의 성질에 영향을 줍니다.",
+      "high_school": "전자쌍 반발 이론에 따르면 중심 원자 주위의 전자 영역(결합과 비공유 전자쌍)은 서로 반발하여 멀리 퍼집니다. 전자 영역이 2개면 직선형(180°), 3개면 평면 삼각형(120°), 4개면 정사면체(109.5°)입니다. 비공유 전자쌍은 공유 전자쌍보다 공간을 더 많이 차지하므로 NH₃는 삼각뿔형(약 107°), H₂O는 굽은 형(약 104.5°)입니다. 분자 모양과 결합의 극성이 함께 분자의 극성을 결정합니다.",
+      "university": "VSEPR 모형은 전자 영역 구조와 분자 구조를 구분하며, 확장된 원자가 껍질도 다룹니다(SF₆ 정팔면체, XeF₄ 평면 사각형, ClF₃ T자형 등). 이는 경험적 모형이며, 보다 엄밀한 설명은 분자 오비탈 이론이나 계산 화학을 사용하고, 일부 전이 금속 착물이나 결합각이 약 92°인 H₂S 같은 무거운 원자의 수소 화합물처럼 VSEPR이 잘 맞지 않는 경우도 설명합니다. 혼성(sp, sp², sp³)은 관찰된 구조와 일치하는 결합 설명일 뿐, 구조의 원인은 아닙니다."
+     },
+     "analogy": "풍선 여러 개의 매듭을 한데 묶어 보세요. 두 개는 반대 방향, 세 개는 평면 삼각형, 네 개는 정사면체 모양으로 퍼집니다. 전자 영역도 비슷한 방식으로 퍼집니다.",
+     "scientific_concept": "전자쌍 반발 이론에 따르면 중심 원자 주위의 구조는 원자가 전자 영역 사이의 반발을 최소화하도록 결정된다. 분자 구조는 원자핵의 위치만으로 나타내며, 비공유 전자쌍은 구조에 영향을 주지만 모양 이름에는 포함되지 않는다.",
+     "formula": "",
+     "example": "NH₃에서 질소는 공유 전자쌍 3개와 비공유 전자쌍 1개(전자 영역 4개)를 가지므로, 전자 영역 구조는 정사면체이지만 분자 모양은 H-N-H 결합각이 약 107°인 삼각뿔형입니다.",
+     "misconception": "오개념: 물은 CO₂처럼 결합이 2개이므로 직선형이다. 바른 개념: 물의 산소에는 비공유 전자쌍도 2개 있어 전자 영역이 4개이므로 굽은 형입니다.",
+     "follow_up_question": "C=O 결합 각각은 극성인데 왜 CO₂ 분자는 무극성일까요?"
+    },
+    "vi": {
+     "title": "Hình học phân tử (thuyết VSEPR)",
+     "summary": "Hình dạng 3D của phân tử được dự đoán bằng thuyết VSEPR: các vùng electron quanh nguyên tử trung tâm sắp xếp sao cho cách xa nhau nhất.",
+     "levels": {
+      "middle_school": "Phân tử không phải là hình vẽ phẳng; chúng có hình dạng 3D thật. Cacbon đioxit (CO₂) có dạng đường thẳng, nước (H₂O) gấp khúc như chữ V, còn metan (CH₄) giống một kim tự tháp đáy tam giác (tứ diện). Hình dạng phân tử ảnh hưởng đến tính chất của nó, ví dụ có tan trong nước hay không.",
+      "high_school": "Thuyết VSEPR (lực đẩy giữa các cặp electron lớp vỏ hóa trị) cho rằng các vùng electron (liên kết và cặp electron tự do) quanh nguyên tử trung tâm đẩy nhau và dàn ra. Hai vùng cho dạng thẳng (180°), ba vùng cho tam giác phẳng (120°), bốn vùng cho tứ diện (109,5°). Cặp electron tự do chiếm nhiều không gian hơn cặp liên kết, nên NH₃ có dạng chóp tam giác (khoảng 107°) và H₂O có dạng gấp khúc (khoảng 104,5°). Hình dạng cùng với độ phân cực liên kết quyết định phân tử có phân cực hay không.",
+      "university": "VSEPR phân biệt hình học vùng electron với hình học phân tử và xử lý được lớp hóa trị mở rộng (SF₆ bát diện, XeF₄ vuông phẳng, ClF₃ hình chữ T). Đây là mô hình thực nghiệm; mô tả chặt chẽ hơn dùng thuyết orbital phân tử hoặc phương pháp tính toán, giải thích cả những trường hợp VSEPR không đúng (một số phức chất kim loại chuyển tiếp, hiđrua của nguyên tử nặng như H₂S với góc khoảng 92°). Sự lai hóa (sp, sp², sp³) là một cách mô tả liên kết phù hợp với hình học quan sát được, không phải nguyên nhân của nó."
+     },
+     "analogy": "Buộc nhiều quả bóng bay lại ở nút thắt: hai quả chĩa về hai phía ngược nhau, ba quả xòe thành tam giác phẳng, bốn quả tạo thành tứ diện. Các vùng electron cũng dàn ra theo cách tương tự.",
+     "scientific_concept": "Theo thuyết VSEPR, hình học quanh nguyên tử trung tâm làm cực tiểu lực đẩy giữa các vùng electron hóa trị; hình học phân tử chỉ mô tả vị trí các hạt nhân nguyên tử, còn cặp electron tự do ảnh hưởng nhưng không được tính vào tên hình dạng.",
+     "formula": "",
+     "example": "Trong NH₃, nitơ có 3 cặp electron liên kết và 1 cặp tự do (4 vùng electron), nên hình học vùng electron là tứ diện nhưng hình dạng phân tử là chóp tam giác với góc H-N-H khoảng 107°.",
+     "misconception": "Quan niệm sai: nước có dạng thẳng vì có hai liên kết giống CO₂. Đúng: oxi trong nước còn có hai cặp electron tự do, tạo bốn vùng electron và dạng gấp khúc.",
+     "follow_up_question": "Vì sao CO₂ không phân cực dù mỗi liên kết C=O đều phân cực?"
+    }
+   }
+  },
+  {
+   "id": "molar_mass",
+   "simulation": "mole_calculator",
+   "related_topics": [
+    "mole_concept",
+    "atomic_structure",
+    "stoichiometry"
+   ],
+   "keywords": {
+    "en": [
+     "molar mass",
+     "g/mol",
+     "atomic mass",
+     "relative atomic mass",
+     "formula mass",
+     "molecular weight",
+     "m"
+    ],
+    "ko": [
+     "몰 질량",
+     "g/mol",
+     "원자량",
+     "분자량",
+     "화학식량"
+    ],
+    "vi": [
+     "khối lượng mol",
+     "g/mol",
+     "nguyên tử khối",
+     "phân tử khối",
+     "khối lượng mol phân tử"
+    ]
+   },
+   "content": {
+    "en": {
+     "title": "Molar Mass",
+     "summary": "Molar mass (M) is the mass of one mole of a substance, in g/mol; for a compound it is the sum of the atomic masses of all atoms in its formula.",
+     "levels": {
+      "middle_school": "Each element has an average atomic mass listed on the periodic table. To find the molar mass of a compound, you add up the masses of all the atoms in its formula. For water, H₂O, you add two hydrogens and one oxygen. The result tells you how many grams one mole of that substance weighs.",
+      "high_school": "Molar mass M = sum of (number of atoms × atomic mass) over all elements in the formula, in g/mol. Using H = 1.008 and O = 15.999, M(H₂O) = 2(1.008) + 15.999 = 18.015 g/mol. Molar mass links mass and amount: n = m / M. The numerical value of the molar mass in g/mol equals the relative formula mass (which has no unit).",
+      "university": "Since the 2019 SI redefinition, the molar mass constant Mu = 1 g/mol only approximately (to about 1 part in 10⁹), so M = Ar × Mu remains accurate for chemistry. Standard atomic weights are abundance-weighted averages, and IUPAC gives some as intervals because isotopic composition varies in nature. For isotopically labelled or mass-spectrometry work, monoisotopic masses rather than average molar masses must be used. Significant figures in a molar mass should reflect the precision of the atomic weights used."
+     },
+     "analogy": "Molar mass is like the 'weight of one dozen' printed on an egg carton label: if you know how much one dozen weighs, you can count eggs by weighing them.",
+     "scientific_concept": "Molar mass M of a substance is its mass divided by its amount of substance (M = m/n), expressed in g/mol; for a compound, M equals the sum of the standard atomic weights of its constituent atoms multiplied by the molar mass constant.",
+     "formula": "M = Σ (number of atoms × atomic mass); M = m / n",
+     "example": "M(CO₂) = 12.011 + 2(15.999) = 44.009 g/mol; M(H₂SO₄) = 2(1.008) + 32.06 + 4(15.999) = 98.072 g/mol.",
+     "misconception": "Misconception: the subscript applies to the whole formula, or is ignored, e.g., M(H₂O) = 1.008 + 15.999. Correction: multiply each atomic mass by its subscript: 2(1.008) + 15.999 = 18.015 g/mol.",
+     "follow_up_question": "What is the molar mass of methane, CH₄?"
+    },
+    "ko": {
+     "title": "몰 질량",
+     "summary": "몰 질량(M)은 물질 1몰의 질량으로 단위는 g/mol이며, 화합물의 경우 화학식에 있는 모든 원자의 원자량의 합과 같습니다.",
+     "levels": {
+      "middle_school": "각 원소는 주기율표에 평균 원자량이 적혀 있습니다. 화합물의 몰 질량을 구하려면 화학식에 있는 모든 원자의 질량을 더합니다. 물(H₂O)의 경우 수소 두 개와 산소 한 개의 질량을 더합니다. 그 결과는 그 물질 1몰이 몇 그램인지를 알려 줍니다.",
+      "high_school": "몰 질량 M = Σ(원자 수 × 원자량)이며 단위는 g/mol입니다. H = 1.008, O = 15.999를 쓰면 M(H₂O) = 2(1.008) + 15.999 = 18.015 g/mol입니다. 몰 질량은 질량과 물질의 양을 연결합니다: n = m / M. g/mol 단위의 몰 질량 값은 화학식량(단위 없음)과 수치가 같습니다.",
+      "university": "2019년 SI 재정의 이후 몰 질량 상수 Mu는 약 10⁹분의 1 수준에서만 1 g/mol과 같으므로, 화학에서는 M = Ar × Mu를 그대로 써도 충분히 정확합니다. 표준 원자량은 동위 원소 존재비로 가중 평균한 값이며, 자연계의 동위 원소 조성이 달라서 IUPAC은 일부를 구간으로 제시합니다. 동위 원소 표지나 질량 분석에서는 평균 몰 질량 대신 단일 동위 원소 질량을 사용해야 합니다. 몰 질량의 유효 숫자는 사용한 원자량의 정밀도를 반영해야 합니다."
+     },
+     "analogy": "몰 질량은 달걀 상자에 적힌 '한 판의 무게'와 비슷합니다. 한 판의 무게를 알면 무게를 재서 달걀 개수를 셀 수 있습니다.",
+     "scientific_concept": "물질의 몰 질량 M은 질량을 물질의 양으로 나눈 값(M = m/n)이며 단위는 g/mol이다. 화합물의 M은 구성 원자의 표준 원자량의 합에 몰 질량 상수를 곱한 값과 같다.",
+     "formula": "M = Σ(원자 수 × 원자량); M = m / n",
+     "example": "M(CO₂) = 12.011 + 2(15.999) = 44.009 g/mol, M(H₂SO₄) = 2(1.008) + 32.06 + 4(15.999) = 98.072 g/mol입니다.",
+     "misconception": "오개념: 아래 첨자를 무시하여 M(H₂O) = 1.008 + 15.999로 계산한다. 바른 개념: 각 원자량에 아래 첨자를 곱해야 합니다: 2(1.008) + 15.999 = 18.015 g/mol.",
+     "follow_up_question": "메테인(CH₄)의 몰 질량은 얼마일까요?"
+    },
+    "vi": {
+     "title": "Khối lượng mol",
+     "summary": "Khối lượng mol (M) là khối lượng của một mol chất, tính bằng g/mol; với hợp chất, M bằng tổng nguyên tử khối của tất cả các nguyên tử trong công thức.",
+     "levels": {
+      "middle_school": "Mỗi nguyên tố có nguyên tử khối trung bình ghi trong bảng tuần hoàn. Để tìm khối lượng mol của một hợp chất, em cộng khối lượng của tất cả các nguyên tử trong công thức. Với nước H₂O, em cộng hai nguyên tử hiđro và một nguyên tử oxi. Kết quả cho biết một mol chất đó nặng bao nhiêu gam.",
+      "high_school": "Khối lượng mol M = Σ(số nguyên tử × nguyên tử khối) của mọi nguyên tố trong công thức, đơn vị g/mol. Với H = 1,008 và O = 15,999: M(H₂O) = 2(1,008) + 15,999 = 18,015 g/mol. Khối lượng mol liên hệ khối lượng và số mol: n = m / M. Giá trị số của khối lượng mol (g/mol) bằng phân tử khối tương đối (không có đơn vị).",
+      "university": "Từ khi SI được định nghĩa lại năm 2019, hằng số khối lượng mol Mu chỉ xấp xỉ 1 g/mol (sai khác cỡ 1 phần 10⁹), nên M = Ar × Mu vẫn đủ chính xác cho hóa học. Nguyên tử khối chuẩn là trung bình theo độ phổ biến đồng vị, và IUPAC cho một số giá trị dưới dạng khoảng vì thành phần đồng vị thay đổi trong tự nhiên. Trong công việc đánh dấu đồng vị hoặc khối phổ, phải dùng khối lượng đơn đồng vị thay cho khối lượng mol trung bình. Số chữ số có nghĩa của khối lượng mol nên phản ánh độ chính xác của nguyên tử khối đã dùng."
+     },
+     "analogy": "Khối lượng mol giống như nhãn 'khối lượng một vỉ' trên hộp trứng: biết một vỉ nặng bao nhiêu, em có thể đếm trứng bằng cách cân.",
+     "scientific_concept": "Khối lượng mol M của một chất là khối lượng chia cho lượng chất (M = m/n), đơn vị g/mol; với hợp chất, M bằng tổng nguyên tử khối chuẩn của các nguyên tử cấu thành nhân với hằng số khối lượng mol.",
+     "formula": "M = Σ(số nguyên tử × nguyên tử khối); M = m / n",
+     "example": "M(CO₂) = 12,011 + 2(15,999) = 44,009 g/mol; M(H₂SO₄) = 2(1,008) + 32,06 + 4(15,999) = 98,072 g/mol.",
+     "misconception": "Quan niệm sai: bỏ qua chỉ số dưới, ví dụ M(H₂O) = 1,008 + 15,999. Đúng: nhân mỗi nguyên tử khối với chỉ số của nó: 2(1,008) + 15,999 = 18,015 g/mol.",
+     "follow_up_question": "Khối lượng mol của metan CH₄ là bao nhiêu?"
+    }
+   }
+  },
+  {
+   "id": "mole_concept",
+   "simulation": "mole_simulation",
+   "related_topics": [
+    "molar_mass",
+    "molar_concentration",
+    "stoichiometry"
+   ],
+   "keywords": {
+    "en": [
+     "mole",
+     "mol",
+     "avogadro",
+     "avogadro constant",
+     "6.022",
+     "amount of substance",
+     "number of particles",
+     "n=m/m",
+     "n = m / m",
+     "n=n/na"
+    ],
+    "ko": [
+     "몰",
+     "아보가드로 수",
+     "아보가드로 상수",
+     "물질의 양",
+     "입자 수",
+     "6.022"
+    ],
+    "vi": [
+     "mol",
+     "số avogadro",
+     "hằng số avogadro",
+     "lượng chất",
+     "số hạt",
+     "6,022"
+    ]
+   },
+   "content": {
+    "en": {
+     "title": "The Mole Concept",
+     "summary": "The mole is the SI unit of amount of substance; one mole contains exactly 6.02214076 × 10²³ elementary entities (the Avogadro constant).",
+     "levels": {
+      "middle_school": "Atoms and molecules are far too small to count one by one, so chemists count them in huge groups called moles. One mole is about 6.022 × 10²³ particles, just as one dozen is 12 items. One mole of carbon atoms has a mass of about 12 grams, and one mole of water has a mass of about 18 grams. The mole lets us count particles by weighing.",
+      "high_school": "The amount of substance n (in mol) relates to mass m and molar mass M by n = m / M, and to the number of particles N by N = n × NA, where NA = 6.02214076 × 10²³ mol⁻¹. For example, 36.03 g of water is 36.03 / 18.015 = 2.000 mol, which contains about 1.204 × 10²⁴ molecules. Always specify the entity: one mole of O₂ molecules contains two moles of O atoms.",
+      "university": "Since 20 May 2019 the mole is defined by fixing the numerical value of NA at exactly 6.02214076 × 10²³ mol⁻¹, decoupling it from the mass of carbon-12. Consequently the molar mass of carbon-12 is no longer exactly 12 g/mol but is experimentally determined (12.0000000 g/mol within about 4 parts in 10¹⁰). Amount of substance is a base quantity distinct from mass and particle number, and the elementary entity must always be specified. The Avogadro constant links the microscopic and macroscopic scales, e.g., R = NA·kB and F = NA·e."
+     },
+     "analogy": "A mole is like a 'chemist's dozen': just as a baker counts eggs in dozens, a chemist counts particles in moles - only a mole is 6.022 × 10²³ instead of 12.",
+     "scientific_concept": "The mole (symbol mol) is the SI unit of amount of substance. One mole contains exactly 6.02214076 × 10²³ elementary entities; this number is the fixed numerical value of the Avogadro constant NA expressed in mol⁻¹ (IUPAC/SI 2019).",
+     "formula": "n = m / M; N = n × NA",
+     "example": "How many moles are in 22.0 g of CO₂? M(CO₂) = 44.009 g/mol, so n = 22.0 / 44.009 = 0.500 mol, which contains 0.500 × 6.022 × 10²³ = 3.01 × 10²³ molecules.",
+     "misconception": "Misconception: one mole of any substance has the same mass. Correction: one mole always has the same number of particles, but the mass depends on the molar mass (1 mol H₂ = 2.016 g, 1 mol O₂ = 31.998 g).",
+     "follow_up_question": "How many moles of water are in 9.0 g of H₂O?"
+    },
+    "ko": {
+     "title": "몰의 개념",
+     "summary": "몰은 물질의 양의 SI 단위이며, 1몰에는 정확히 6.02214076 × 10²³개의 기본 입자(아보가드로 상수)가 들어 있습니다.",
+     "levels": {
+      "middle_school": "원자와 분자는 너무 작아 하나씩 셀 수 없기 때문에, 화학자들은 '몰'이라는 큰 묶음으로 셉니다. 1몰은 약 6.022 × 10²³개의 입자로, 연필 1다스가 12자루인 것과 비슷한 개념입니다. 탄소 원자 1몰의 질량은 약 12 g, 물 1몰의 질량은 약 18 g입니다. 몰을 이용하면 질량을 재서 입자 수를 셀 수 있습니다.",
+      "high_school": "물질의 양 n(mol)은 질량 m, 몰 질량 M과 n = m / M의 관계가 있고, 입자 수 N과는 N = n × NA의 관계가 있습니다(NA = 6.02214076 × 10²³ mol⁻¹). 예를 들어 물 36.03 g은 36.03 / 18.015 = 2.000 mol이며, 약 1.204 × 10²⁴개의 분자를 포함합니다. 항상 입자의 종류를 밝혀야 합니다: O₂ 분자 1몰에는 O 원자가 2몰 들어 있습니다.",
+      "university": "2019년 5월 20일부터 몰은 NA의 수치를 정확히 6.02214076 × 10²³ mol⁻¹로 고정하여 정의되며, 더 이상 탄소-12의 질량에 의존하지 않습니다. 따라서 탄소-12의 몰 질량은 정확히 12 g/mol이 아니라 실험으로 결정되는 값(약 4 × 10⁻¹⁰ 이내로 12.0000000 g/mol)입니다. 물질의 양은 질량이나 입자 수와 구별되는 기본량이며, 기본 입자를 항상 명시해야 합니다. 아보가드로 상수는 미시 세계와 거시 세계를 연결합니다(예: R = NA·kB, F = NA·e)."
+     },
+     "analogy": "몰은 '화학자의 다스'와 같습니다. 빵집에서 달걀을 다스로 세듯 화학자는 입자를 몰로 셉니다. 다만 1몰은 12가 아니라 6.022 × 10²³입니다.",
+     "scientific_concept": "몰(기호 mol)은 물질의 양의 SI 단위이다. 1몰은 정확히 6.02214076 × 10²³개의 기본 입자를 포함하며, 이 수는 mol⁻¹ 단위로 나타낸 아보가드로 상수 NA의 고정된 수치이다(IUPAC/SI 2019).",
+     "formula": "n = m / M; N = n × NA",
+     "example": "CO₂ 22.0 g은 몇 몰일까요? M(CO₂) = 44.009 g/mol이므로 n = 22.0 / 44.009 = 0.500 mol이고, 분자 수는 0.500 × 6.022 × 10²³ = 3.01 × 10²³개입니다.",
+     "misconception": "오개념: 모든 물질 1몰의 질량은 같다. 바른 개념: 1몰에 들어 있는 입자 수는 항상 같지만, 질량은 몰 질량에 따라 다릅니다(H₂ 1몰 = 2.016 g, O₂ 1몰 = 31.998 g).",
+     "follow_up_question": "물(H₂O) 9.0 g은 몇 몰일까요?"
+    },
+    "vi": {
+     "title": "Khái niệm mol",
+     "summary": "Mol là đơn vị SI của lượng chất; một mol chứa đúng 6,02214076 × 10²³ hạt vi mô (hằng số Avogadro).",
+     "levels": {
+      "middle_school": "Nguyên tử và phân tử quá nhỏ để đếm từng hạt, nên các nhà hóa học đếm chúng theo những nhóm rất lớn gọi là mol. Một mol là khoảng 6,022 × 10²³ hạt, giống như một tá là 12 cái. Một mol nguyên tử cacbon nặng khoảng 12 gam, một mol nước nặng khoảng 18 gam. Mol giúp chúng ta đếm hạt bằng cách cân.",
+      "high_school": "Lượng chất n (mol) liên hệ với khối lượng m và khối lượng mol M qua n = m / M, và với số hạt N qua N = n × NA, trong đó NA = 6,02214076 × 10²³ mol⁻¹. Ví dụ, 36,03 g nước là 36,03 / 18,015 = 2,000 mol, chứa khoảng 1,204 × 10²⁴ phân tử. Luôn nêu rõ loại hạt: một mol phân tử O₂ chứa hai mol nguyên tử O.",
+      "university": "Từ ngày 20/5/2019, mol được định nghĩa bằng cách cố định giá trị số của NA đúng bằng 6,02214076 × 10²³ mol⁻¹, không còn phụ thuộc vào khối lượng cacbon-12. Do đó khối lượng mol của cacbon-12 không còn đúng bằng 12 g/mol mà được xác định bằng thực nghiệm (12,0000000 g/mol với sai số cỡ 4 phần 10¹⁰). Lượng chất là đại lượng cơ bản khác với khối lượng và số hạt, và luôn phải nêu rõ loại hạt vi mô. Hằng số Avogadro nối thế giới vi mô với vĩ mô, ví dụ R = NA·kB và F = NA·e."
+     },
+     "analogy": "Mol giống như 'tá của nhà hóa học': người bán trứng đếm theo tá, nhà hóa học đếm hạt theo mol - chỉ khác là một mol là 6,022 × 10²³ chứ không phải 12.",
+     "scientific_concept": "Mol (kí hiệu mol) là đơn vị SI của lượng chất. Một mol chứa đúng 6,02214076 × 10²³ hạt vi mô; con số này là giá trị số cố định của hằng số Avogadro NA biểu diễn theo mol⁻¹ (IUPAC/SI 2019).",
+     "formula": "n = m / M; N = n × NA",
+     "example": "22,0 g CO₂ là bao nhiêu mol? M(CO₂) = 44,009 g/mol nên n = 22,0 / 44,009 = 0,500 mol, chứa 0,500 × 6,022 × 10²³ = 3,01 × 10²³ phân tử.",
+     "misconception": "Quan niệm sai: một mol của mọi chất đều có cùng khối lượng. Đúng: một mol luôn có cùng số hạt, nhưng khối lượng phụ thuộc khối lượng mol (1 mol H₂ = 2,016 g, 1 mol O₂ = 31,998 g).",
+     "follow_up_question": "9,0 g H₂O chứa bao nhiêu mol nước?"
+    }
+   }
+  },
+  {
+   "id": "molar_concentration",
+   "simulation": "mole_calculator",
+   "related_topics": [
+    "mole_concept",
+    "molar_mass",
+    "acids_bases",
+    "stoichiometry"
+   ],
+   "keywords": {
+    "en": [
+     "molarity",
+     "molar concentration",
+     "concentration",
+     "mol/l",
+     "m",
+     "solution",
+     "solute",
+     "solvent",
+     "dilution",
+     "c=n/v",
+     "c1v1=c2v2"
+    ],
+    "ko": [
+     "몰 농도",
+     "농도",
+     "mol/l",
+     "용액",
+     "용질",
+     "용매",
+     "희석"
+    ],
+    "vi": [
+     "nồng độ mol",
+     "nồng độ",
+     "mol/l",
+     "dung dịch",
+     "chất tan",
+     "dung môi",
+     "pha loãng",
+     "cm"
+    ]
+   },
+   "content": {
+    "en": {
+     "title": "Molar Concentration (Molarity)",
+     "summary": "Molar concentration c is the amount of solute (in moles) per litre of solution: c = n / V, in mol/L (often written M).",
+     "levels": {
+      "middle_school": "A solution is made when a solute (like salt) dissolves in a solvent (like water). Concentration tells us how much solute is in a certain amount of solution. A 'strong' or concentrated solution has a lot of solute; a dilute solution has only a little. Chemists measure concentration in moles of solute per litre of solution.",
+      "high_school": "Molarity c = n / V, where n is moles of solute and V is the volume of the whole solution in litres (not the volume of solvent added). To make 0.500 L of 0.200 mol/L NaCl you need 0.100 mol, which is 0.100 × 58.44 = 5.844 g of NaCl. When diluting, the moles of solute stay the same, so c₁V₁ = c₂V₂. Remember to convert mL to L by dividing by 1000.",
+      "university": "Molarity depends on temperature because solution volume changes with temperature; molality (mol solute per kg solvent) does not, which is why it is used for colligative properties. For non-ideal solutions, thermodynamic activity rather than concentration governs equilibrium. Mass concentration (g/L), mole fraction and mass fraction are related to molarity via solution density and molar masses. The IUPAC name for c is 'amount concentration'."
+     },
+     "analogy": "Concentration is like how strong a cup of juice is: the same amount of juice powder in a small glass of water tastes stronger than in a large jug.",
+     "scientific_concept": "Amount concentration (molarity) c of a solute B is the amount of B divided by the volume of the solution: c_B = n_B / V, SI-derived unit mol/m³, commonly mol/L (mol dm⁻³).",
+     "formula": "c = n / V; c₁V₁ = c₂V₂",
+     "example": "Dissolving 4.00 g of NaOH (M = 39.997 g/mol) to make 250.0 mL of solution gives n = 0.1000 mol and c = 0.1000 / 0.2500 = 0.4000 mol/L.",
+     "misconception": "Misconception: V is the volume of water added. Correction: V is the final volume of the solution; dissolving 1 mol of solute in 1 L of water does not generally give exactly 1 mol/L.",
+     "follow_up_question": "What volume of 2.0 mol/L HCl is needed to make 500 mL of 0.40 mol/L HCl?"
+    },
+    "ko": {
+     "title": "몰 농도",
+     "summary": "몰 농도 c는 용액 1 L에 녹아 있는 용질의 양(몰)으로, c = n / V이며 단위는 mol/L(흔히 M)입니다.",
+     "levels": {
+      "middle_school": "용액은 용질(예: 소금)이 용매(예: 물)에 녹아서 만들어집니다. 농도는 일정한 양의 용액 속에 용질이 얼마나 들어 있는지를 나타냅니다. 진한 용액에는 용질이 많고, 묽은 용액에는 용질이 적습니다. 화학자들은 농도를 용액 1 L당 용질의 몰수로 나타냅니다.",
+      "high_school": "몰 농도 c = n / V이며, n은 용질의 몰수, V는 용매의 부피가 아니라 전체 용액의 부피(L)입니다. 0.200 mol/L NaCl 용액 0.500 L를 만들려면 0.100 mol, 즉 0.100 × 58.44 = 5.844 g의 NaCl이 필요합니다. 희석할 때는 용질의 몰수가 변하지 않으므로 c₁V₁ = c₂V₂입니다. mL는 1000으로 나누어 L로 바꾸는 것을 잊지 마세요.",
+      "university": "몰 농도는 용액의 부피가 온도에 따라 변하므로 온도에 의존하지만, 몰랄 농도(용매 1 kg당 용질의 몰수)는 그렇지 않아 총괄성 계산에 사용됩니다. 비이상 용액에서는 농도가 아니라 열역학적 활동도가 평형을 결정합니다. 질량 농도(g/L), 몰 분율, 질량 분율은 용액의 밀도와 몰 질량을 통해 몰 농도와 연결됩니다. IUPAC에서는 c를 '물질량 농도(amount concentration)'라고 부릅니다."
+     },
+     "analogy": "농도는 주스가 얼마나 진한지와 같습니다. 같은 양의 주스 가루를 작은 컵에 타면 큰 주전자에 탈 때보다 더 진합니다.",
+     "scientific_concept": "용질 B의 몰 농도 c는 B의 양을 용액의 부피로 나눈 값이다: c_B = n_B / V. SI 유도 단위는 mol/m³이며, 보통 mol/L(mol dm⁻³)를 사용한다.",
+     "formula": "c = n / V; c₁V₁ = c₂V₂",
+     "example": "NaOH(M = 39.997 g/mol) 4.00 g을 녹여 250.0 mL 용액을 만들면 n = 0.1000 mol, c = 0.1000 / 0.2500 = 0.4000 mol/L입니다.",
+     "misconception": "오개념: V는 넣은 물의 부피이다. 바른 개념: V는 최종 용액의 부피입니다. 용질 1 mol을 물 1 L에 녹이면 일반적으로 정확히 1 mol/L가 되지 않습니다.",
+     "follow_up_question": "0.40 mol/L HCl 500 mL를 만들려면 2.0 mol/L HCl이 몇 mL 필요할까요?"
+    },
+    "vi": {
+     "title": "Nồng độ mol",
+     "summary": "Nồng độ mol c là lượng chất tan (mol) trong một lít dung dịch: c = n / V, đơn vị mol/L (thường viết là M).",
+     "levels": {
+      "middle_school": "Dung dịch được tạo thành khi chất tan (như muối) hòa tan trong dung môi (như nước). Nồng độ cho biết có bao nhiêu chất tan trong một lượng dung dịch nhất định. Dung dịch đặc có nhiều chất tan; dung dịch loãng chỉ có ít. Các nhà hóa học đo nồng độ bằng số mol chất tan trong một lít dung dịch.",
+      "high_school": "Nồng độ mol c = n / V, trong đó n là số mol chất tan và V là thể tích của toàn bộ dung dịch tính bằng lít (không phải thể tích dung môi thêm vào). Để pha 0,500 L dung dịch NaCl 0,200 mol/L cần 0,100 mol, tức 0,100 × 58,44 = 5,844 g NaCl. Khi pha loãng, số mol chất tan không đổi nên c₁V₁ = c₂V₂. Nhớ đổi mL sang L bằng cách chia cho 1000.",
+      "university": "Nồng độ mol phụ thuộc nhiệt độ vì thể tích dung dịch thay đổi theo nhiệt độ; nồng độ molan (mol chất tan trên kg dung môi) thì không, vì thế được dùng cho các tính chất tập hợp. Với dung dịch không lí tưởng, hoạt độ nhiệt động chứ không phải nồng độ quyết định cân bằng. Nồng độ khối lượng (g/L), phần mol và phần khối lượng liên hệ với nồng độ mol qua khối lượng riêng của dung dịch và khối lượng mol. IUPAC gọi c là 'nồng độ lượng chất' (amount concentration)."
+     },
+     "analogy": "Nồng độ giống như độ đậm của cốc nước trái cây: cùng một lượng bột pha vào cốc nhỏ sẽ đậm hơn pha vào bình lớn.",
+     "scientific_concept": "Nồng độ lượng chất (nồng độ mol) c của chất tan B là lượng chất B chia cho thể tích dung dịch: c_B = n_B / V; đơn vị dẫn xuất SI là mol/m³, thường dùng mol/L (mol dm⁻³).",
+     "formula": "c = n / V; c₁V₁ = c₂V₂",
+     "example": "Hòa tan 4,00 g NaOH (M = 39,997 g/mol) thành 250,0 mL dung dịch: n = 0,1000 mol và c = 0,1000 / 0,2500 = 0,4000 mol/L.",
+     "misconception": "Quan niệm sai: V là thể tích nước thêm vào. Đúng: V là thể tích cuối cùng của dung dịch; hòa tan 1 mol chất tan vào 1 L nước nói chung không cho đúng 1 mol/L.",
+     "follow_up_question": "Cần bao nhiêu mL dung dịch HCl 2,0 mol/L để pha 500 mL dung dịch HCl 0,40 mol/L?"
+    }
+   }
+  },
+  {
+   "id": "chemical_equations",
+   "simulation": "reaction_explorer",
+   "related_topics": [
+    "reaction_types",
+    "stoichiometry",
+    "mole_concept"
+   ],
+   "keywords": {
+    "en": [
+     "chemical equation",
+     "balancing",
+     "balance",
+     "coefficient",
+     "subscript",
+     "reactant",
+     "product",
+     "conservation of mass",
+     "law of conservation of mass",
+     "lavoisier"
+    ],
+    "ko": [
+     "화학 반응식",
+     "반응식 맞추기",
+     "계수",
+     "아래 첨자",
+     "반응물",
+     "생성물",
+     "질량 보존 법칙",
+     "라부아지에"
+    ],
+    "vi": [
+     "phương trình hóa học",
+     "cân bằng phương trình",
+     "hệ số",
+     "chỉ số",
+     "chất phản ứng",
+     "sản phẩm",
+     "định luật bảo toàn khối lượng",
+     "lavoisier"
+    ]
+   },
+   "content": {
+    "en": {
+     "title": "Chemical Equations and Conservation of Mass",
+     "summary": "A chemical equation represents a reaction with formulas; it is balanced when each element has the same number of atoms on both sides, reflecting the conservation of mass.",
+     "levels": {
+      "middle_school": "In a chemical reaction, atoms are rearranged to make new substances, but no atoms are created or destroyed. That is why the total mass before and after a reaction stays the same (law of conservation of mass). A chemical equation shows reactants on the left and products on the right of an arrow. We balance an equation by putting numbers (coefficients) in front of formulas so that the atoms of each element match on both sides.",
+      "high_school": "To balance an equation, change only the coefficients, never the subscripts, because changing a subscript changes the substance. For example, H₂ + O₂ → H₂O is unbalanced; 2H₂ + O₂ → 2H₂O has 4 H and 2 O on each side. Coefficients give mole ratios (2 mol H₂ react with 1 mol O₂), not mass ratios. Balanced equations should use the smallest whole-number coefficients and may include state symbols (s), (l), (g), (aq).",
+      "university": "Balancing expresses conservation of each element (and of charge for ionic and redox equations). Systematic methods include solving a linear system of atom-balance equations and the half-reaction method for redox reactions in acidic or basic solution. Mass is conserved to within measurable precision in chemical reactions; the tiny mass change corresponding to reaction energy (E = mc²) is far too small to detect for chemical processes. A balanced equation says nothing about mechanism, rate or whether the reaction is thermodynamically favourable."
+     },
+     "analogy": "Balancing an equation is like rebuilding a LEGO model into a new shape: you can rearrange the bricks, but you must end up using exactly the same bricks you started with.",
+     "scientific_concept": "Law of conservation of mass: in a closed system, the total mass of reactants equals the total mass of products. A balanced chemical equation has equal numbers of atoms of each element (and equal total charge) on both sides; stoichiometric coefficients give the relative amounts in moles.",
+     "formula": "Σ mass(reactants) = Σ mass(products)",
+     "example": "CH₄ + 2O₂ → CO₂ + 2H₂O: left has 1 C, 4 H, 4 O; right has 1 C, 4 H, (2 + 2) = 4 O. Mass check: 16.043 + 2(31.998) = 80.039 g and 44.009 + 2(18.015) = 80.039 g.",
+     "misconception": "Misconception: you can balance H₂ + O₂ → H₂O by writing H₂O₂. Correction: changing subscripts creates a different substance (hydrogen peroxide); only coefficients may be changed.",
+     "follow_up_question": "Balance the equation: Al + O₂ → Al₂O₃."
+    },
+    "ko": {
+     "title": "화학 반응식과 질량 보존",
+     "summary": "화학 반응식은 화학식으로 반응을 나타낸 것이며, 각 원소의 원자 수가 양쪽에서 같을 때 균형이 맞으며 이는 질량 보존을 반영합니다.",
+     "levels": {
+      "middle_school": "화학 반응에서 원자들은 재배열되어 새로운 물질을 만들지만, 원자가 새로 생기거나 없어지지는 않습니다. 그래서 반응 전후의 전체 질량은 같습니다(질량 보존 법칙). 화학 반응식은 화살표 왼쪽에 반응물, 오른쪽에 생성물을 씁니다. 화학식 앞에 숫자(계수)를 붙여 각 원소의 원자 수가 양쪽에서 같아지도록 반응식을 맞춥니다.",
+      "high_school": "반응식을 맞출 때는 계수만 바꾸고 아래 첨자는 절대 바꾸지 않습니다. 아래 첨자를 바꾸면 다른 물질이 되기 때문입니다. 예를 들어 H₂ + O₂ → H₂O는 균형이 맞지 않고, 2H₂ + O₂ → 2H₂O는 양쪽에 H 4개, O 2개가 있습니다. 계수는 질량비가 아니라 몰비를 나타냅니다(H₂ 2 mol과 O₂ 1 mol이 반응). 계수는 가장 작은 정수로 쓰며, 상태 기호 (s), (l), (g), (aq)를 함께 쓸 수 있습니다.",
+      "university": "반응식 맞추기는 각 원소의 보존(이온 반응식과 산화 환원 반응식에서는 전하 보존도)을 표현합니다. 체계적인 방법으로는 원자 수 균형에 대한 연립 일차 방정식 풀기와, 산성 또는 염기성 용액에서의 산화 환원 반응에 쓰는 반쪽 반응법이 있습니다. 화학 반응에서 질량은 측정 가능한 정밀도 안에서 보존되며, 반응 에너지에 해당하는 질량 변화(E = mc²)는 너무 작아서 화학 과정에서는 검출되지 않습니다. 균형 잡힌 반응식은 반응 메커니즘, 속도, 자발성에 대해서는 아무것도 알려 주지 않습니다."
+     },
+     "analogy": "반응식 맞추기는 레고 모형을 분해해 새로운 모양으로 다시 만드는 것과 같습니다. 블록을 재배열할 수는 있지만, 처음과 똑같은 블록을 모두 사용해야 합니다.",
+     "scientific_concept": "질량 보존 법칙: 닫힌 계에서 반응물의 전체 질량은 생성물의 전체 질량과 같다. 균형 잡힌 화학 반응식은 양쪽의 각 원소 원자 수(및 전체 전하)가 같으며, 화학량론 계수는 몰 단위의 상대적인 양을 나타낸다.",
+     "formula": "Σ 반응물의 질량 = Σ 생성물의 질량",
+     "example": "CH₄ + 2O₂ → CO₂ + 2H₂O: 왼쪽은 C 1, H 4, O 4개, 오른쪽은 C 1, H 4, O (2 + 2) = 4개입니다. 질량 확인: 16.043 + 2(31.998) = 80.039 g, 44.009 + 2(18.015) = 80.039 g.",
+     "misconception": "오개념: H₂ + O₂ → H₂O를 H₂O₂로 바꿔 맞출 수 있다. 바른 개념: 아래 첨자를 바꾸면 다른 물질(과산화 수소)이 됩니다. 계수만 바꿀 수 있습니다.",
+     "follow_up_question": "다음 반응식을 맞춰 보세요: Al + O₂ → Al₂O₃"
+    },
+    "vi": {
+     "title": "Phương trình hóa học và bảo toàn khối lượng",
+     "summary": "Phương trình hóa học biểu diễn phản ứng bằng công thức hóa học; phương trình được cân bằng khi số nguyên tử mỗi nguyên tố ở hai vế bằng nhau, phản ánh định luật bảo toàn khối lượng.",
+     "levels": {
+      "middle_school": "Trong phản ứng hóa học, các nguyên tử được sắp xếp lại để tạo chất mới, nhưng không có nguyên tử nào được tạo ra hay mất đi. Vì vậy tổng khối lượng trước và sau phản ứng không đổi (định luật bảo toàn khối lượng). Phương trình hóa học ghi chất phản ứng ở bên trái và sản phẩm ở bên phải mũi tên. Ta cân bằng phương trình bằng cách đặt các số (hệ số) trước công thức sao cho số nguyên tử mỗi nguyên tố ở hai vế bằng nhau.",
+      "high_school": "Khi cân bằng, chỉ được thay đổi hệ số, không bao giờ thay đổi chỉ số, vì thay đổi chỉ số sẽ tạo ra chất khác. Ví dụ, H₂ + O₂ → H₂O chưa cân bằng; 2H₂ + O₂ → 2H₂O có 4 H và 2 O ở mỗi vế. Hệ số cho biết tỉ lệ mol (2 mol H₂ phản ứng với 1 mol O₂), không phải tỉ lệ khối lượng. Phương trình cân bằng nên dùng hệ số nguyên nhỏ nhất và có thể ghi trạng thái (s), (l), (g), (aq).",
+      "university": "Cân bằng phương trình thể hiện sự bảo toàn từng nguyên tố (và bảo toàn điện tích với phương trình ion và oxi hóa - khử). Các phương pháp có hệ thống gồm giải hệ phương trình tuyến tính về số nguyên tử và phương pháp nửa phản ứng cho phản ứng oxi hóa - khử trong môi trường axit hoặc bazơ. Khối lượng được bảo toàn trong giới hạn đo được ở phản ứng hóa học; độ biến thiên khối lượng ứng với năng lượng phản ứng (E = mc²) quá nhỏ để phát hiện. Phương trình cân bằng không cho biết cơ chế, tốc độ hay phản ứng có thuận lợi về nhiệt động hay không."
+     },
+     "analogy": "Cân bằng phương trình giống như tháo một mô hình LEGO rồi lắp thành hình mới: em có thể sắp xếp lại các viên gạch, nhưng phải dùng đúng những viên gạch ban đầu.",
+     "scientific_concept": "Định luật bảo toàn khối lượng: trong hệ kín, tổng khối lượng các chất phản ứng bằng tổng khối lượng các sản phẩm. Phương trình hóa học cân bằng có số nguyên tử mỗi nguyên tố (và tổng điện tích) bằng nhau ở hai vế; hệ số tỉ lượng cho biết lượng tương đối theo mol.",
+     "formula": "Σ khối lượng chất phản ứng = Σ khối lượng sản phẩm",
+     "example": "CH₄ + 2O₂ → CO₂ + 2H₂O: vế trái có 1 C, 4 H, 4 O; vế phải có 1 C, 4 H, (2 + 2) = 4 O. Kiểm tra khối lượng: 16,043 + 2(31,998) = 80,039 g và 44,009 + 2(18,015) = 80,039 g.",
+     "misconception": "Quan niệm sai: có thể cân bằng H₂ + O₂ → H₂O bằng cách viết H₂O₂. Đúng: đổi chỉ số tạo ra chất khác (hiđro peoxit); chỉ được thay đổi hệ số.",
+     "follow_up_question": "Hãy cân bằng phương trình: Al + O₂ → Al₂O₃."
+    }
+   }
+  },
+  {
+   "id": "reaction_types",
+   "simulation": "reaction_explorer",
+   "related_topics": [
+    "chemical_equations",
+    "acids_bases",
+    "stoichiometry"
+   ],
+   "keywords": {
+    "en": [
+     "reaction type",
+     "synthesis",
+     "combination",
+     "decomposition",
+     "single displacement",
+     "single replacement",
+     "double displacement",
+     "double replacement",
+     "precipitation",
+     "combustion",
+     "neutralization",
+     "redox"
+    ],
+    "ko": [
+     "반응의 종류",
+     "합성 반응",
+     "화합 반응",
+     "분해 반응",
+     "단일 치환 반응",
+     "이중 치환 반응",
+     "앙금 생성 반응",
+     "연소 반응",
+     "중화 반응",
+     "산화 환원"
+    ],
+    "vi": [
+     "loại phản ứng",
+     "phản ứng hóa hợp",
+     "phản ứng phân hủy",
+     "phản ứng thế",
+     "phản ứng trao đổi",
+     "phản ứng tạo kết tủa",
+     "phản ứng cháy",
+     "phản ứng trung hòa",
+     "oxi hóa khử"
+    ]
+   },
+   "content": {
+    "en": {
+     "title": "Types of Chemical Reactions",
+     "summary": "Many reactions can be classified by pattern: synthesis, decomposition, single displacement, double displacement, combustion and neutralization (a type of double displacement).",
+     "levels": {
+      "middle_school": "Chemists sort reactions into groups. In synthesis, simple substances join to make one product (A + B → AB). In decomposition, one substance breaks apart (AB → A + B). In combustion, a fuel reacts with oxygen and releases heat and light. These patterns help us predict what a reaction will produce.",
+      "high_school": "Synthesis: 2Na + Cl₂ → 2NaCl. Decomposition: 2H₂O₂ → 2H₂O + O₂. Single displacement (A + BC → AC + B): Zn + CuSO₄ → ZnSO₄ + Cu, which happens because zinc is more reactive than copper. Double displacement (AB + CD → AD + CB), often forming a precipitate: AgNO₃ + NaCl → AgCl(s) + NaNO₃. Complete combustion of a hydrocarbon gives CO₂ and H₂O: CH₄ + 2O₂ → CO₂ + 2H₂O. Neutralization: an acid and a base form a salt and (usually) water, HCl + NaOH → NaCl + H₂O.",
+      "university": "These pattern-based categories overlap and are not mechanistic: combustion, synthesis from elements and single displacement are all redox reactions, whereas precipitation and acid-base neutralization usually are not. A more fundamental classification uses electron transfer (redox), proton transfer (Brønsted acid-base), electron-pair donation (Lewis acid-base) and precipitation/complexation equilibria. Whether a displacement or precipitation occurs is predicted by the activity series/reduction potentials and solubility products, respectively. Net ionic equations remove spectator ions, e.g., Ag⁺(aq) + Cl⁻(aq) → AgCl(s)."
+     },
+     "analogy": "Reaction types are like dance moves: in synthesis two dancers pair up, in decomposition a pair splits, in single displacement one dancer cuts in and takes a partner, and in double displacement two couples swap partners.",
+     "scientific_concept": "Classification by reaction pattern: synthesis (A + B → AB), decomposition (AB → A + B), single displacement (A + BC → AC + B), double displacement (AB + CD → AD + CB), combustion (rapid reaction with O₂, typically releasing heat), and neutralization (acid + base → salt + water).",
+     "formula": "",
+     "example": "Fe + CuSO₄ → FeSO₄ + Cu is a single displacement (and redox) reaction: iron is more reactive than copper, so it replaces copper in the compound.",
+     "misconception": "Misconception: every reaction belongs to exactly one category. Correction: the categories overlap; for example, the combustion of hydrogen, 2H₂ + O₂ → 2H₂O, is also a synthesis and a redox reaction.",
+     "follow_up_question": "Classify the reaction CaCO₃ → CaO + CO₂ and explain your choice."
+    },
+    "ko": {
+     "title": "화학 반응의 종류",
+     "summary": "많은 반응은 형태에 따라 합성(화합), 분해, 단일 치환, 이중 치환, 연소, 중화(이중 치환의 한 종류) 반응으로 분류할 수 있습니다.",
+     "levels": {
+      "middle_school": "화학자들은 반응을 몇 가지 무리로 나눕니다. 합성 반응에서는 간단한 물질들이 결합하여 하나의 생성물을 만듭니다(A + B → AB). 분해 반응에서는 한 물질이 쪼개집니다(AB → A + B). 연소 반응에서는 연료가 산소와 반응하여 열과 빛을 냅니다. 이런 패턴을 알면 반응의 생성물을 예측하는 데 도움이 됩니다.",
+      "high_school": "합성: 2Na + Cl₂ → 2NaCl. 분해: 2H₂O₂ → 2H₂O + O₂. 단일 치환(A + BC → AC + B): Zn + CuSO₄ → ZnSO₄ + Cu (아연이 구리보다 반응성이 크기 때문). 이중 치환(AB + CD → AD + CB)은 흔히 앙금을 만듭니다: AgNO₃ + NaCl → AgCl(s) + NaNO₃. 탄화수소의 완전 연소는 CO₂와 H₂O를 만듭니다: CH₄ + 2O₂ → CO₂ + 2H₂O. 중화: 산과 염기가 반응하여 염과 (대개) 물을 만듭니다, HCl + NaOH → NaCl + H₂O.",
+      "university": "이러한 형태 기반 분류는 서로 겹치며 반응 메커니즘을 나타내지 않습니다. 연소, 원소로부터의 합성, 단일 치환은 모두 산화 환원 반응이지만, 앙금 생성과 산-염기 중화는 대개 산화 환원 반응이 아닙니다. 보다 근본적인 분류는 전자 이동(산화 환원), 양성자 이동(브뢴스테드 산-염기), 전자쌍 제공(루이스 산-염기), 앙금/착물 형성 평형을 사용합니다. 치환 반응과 앙금 생성 여부는 각각 반응성 계열(환원 전위)과 용해도곱으로 예측합니다. 알짜 이온 반응식은 구경꾼 이온을 제거합니다: Ag⁺(aq) + Cl⁻(aq) → AgCl(s)."
+     },
+     "analogy": "반응의 종류는 춤 동작과 비슷합니다. 합성은 두 사람이 짝을 짓는 것, 분해는 짝이 헤어지는 것, 단일 치환은 한 사람이 끼어들어 파트너를 데려가는 것, 이중 치환은 두 커플이 파트너를 바꾸는 것입니다.",
+     "scientific_concept": "반응 형태에 따른 분류: 합성(A + B → AB), 분해(AB → A + B), 단일 치환(A + BC → AC + B), 이중 치환(AB + CD → AD + CB), 연소(O₂와의 빠른 반응으로 보통 열을 방출), 중화(산 + 염기 → 염 + 물).",
+     "formula": "",
+     "example": "Fe + CuSO₄ → FeSO₄ + Cu는 단일 치환(그리고 산화 환원) 반응입니다. 철이 구리보다 반응성이 커서 화합물 속 구리를 밀어냅니다.",
+     "misconception": "오개념: 모든 반응은 정확히 한 종류에만 속한다. 바른 개념: 분류는 서로 겹칩니다. 예를 들어 수소의 연소 2H₂ + O₂ → 2H₂O는 합성 반응이자 산화 환원 반응이기도 합니다.",
+     "follow_up_question": "CaCO₃ → CaO + CO₂ 반응을 분류하고 그 이유를 설명해 보세요."
+    },
+    "vi": {
+     "title": "Các loại phản ứng hóa học",
+     "summary": "Nhiều phản ứng có thể phân loại theo dạng: hóa hợp, phân hủy, thế, trao đổi, cháy và trung hòa (một dạng phản ứng trao đổi).",
+     "levels": {
+      "middle_school": "Các nhà hóa học chia phản ứng thành các nhóm. Trong phản ứng hóa hợp, các chất đơn giản kết hợp tạo một sản phẩm (A + B → AB). Trong phản ứng phân hủy, một chất bị tách ra (AB → A + B). Trong phản ứng cháy, nhiên liệu phản ứng với oxi và tỏa nhiệt, phát sáng. Những dạng này giúp ta dự đoán sản phẩm của phản ứng.",
+      "high_school": "Hóa hợp: 2Na + Cl₂ → 2NaCl. Phân hủy: 2H₂O₂ → 2H₂O + O₂. Phản ứng thế (A + BC → AC + B): Zn + CuSO₄ → ZnSO₄ + Cu, xảy ra vì kẽm hoạt động mạnh hơn đồng. Phản ứng trao đổi (AB + CD → AD + CB), thường tạo kết tủa: AgNO₃ + NaCl → AgCl(r) + NaNO₃. Đốt cháy hoàn toàn hiđrocacbon tạo CO₂ và H₂O: CH₄ + 2O₂ → CO₂ + 2H₂O. Trung hòa: axit và bazơ tạo muối và (thường là) nước, HCl + NaOH → NaCl + H₂O.",
+      "university": "Các loại phân theo dạng này chồng lấn nhau và không phản ánh cơ chế: phản ứng cháy, hóa hợp từ đơn chất và phản ứng thế đều là phản ứng oxi hóa - khử, còn phản ứng tạo kết tủa và trung hòa axit - bazơ thường thì không. Cách phân loại cơ bản hơn dựa trên chuyển electron (oxi hóa - khử), chuyển proton (axit - bazơ Brønsted), cho cặp electron (axit - bazơ Lewis) và cân bằng kết tủa/tạo phức. Khả năng xảy ra phản ứng thế và tạo kết tủa được dự đoán lần lượt bằng dãy hoạt động hóa học/thế khử và tích số tan. Phương trình ion rút gọn loại bỏ ion không tham gia, ví dụ Ag⁺(aq) + Cl⁻(aq) → AgCl(r)."
+     },
+     "analogy": "Các loại phản ứng giống như các động tác khiêu vũ: hóa hợp là hai người bắt cặp, phân hủy là một cặp tách ra, phản ứng thế là một người chen vào và giành lấy bạn nhảy, phản ứng trao đổi là hai cặp đổi bạn nhảy cho nhau.",
+     "scientific_concept": "Phân loại theo dạng phản ứng: hóa hợp (A + B → AB), phân hủy (AB → A + B), thế (A + BC → AC + B), trao đổi (AB + CD → AD + CB), cháy (phản ứng nhanh với O₂, thường tỏa nhiệt) và trung hòa (axit + bazơ → muối + nước).",
+     "formula": "",
+     "example": "Fe + CuSO₄ → FeSO₄ + Cu là phản ứng thế (đồng thời là oxi hóa - khử): sắt hoạt động mạnh hơn đồng nên đẩy đồng ra khỏi hợp chất.",
+     "misconception": "Quan niệm sai: mỗi phản ứng chỉ thuộc đúng một loại. Đúng: các loại chồng lấn nhau; ví dụ phản ứng cháy của hiđro 2H₂ + O₂ → 2H₂O cũng là phản ứng hóa hợp và oxi hóa - khử.",
+     "follow_up_question": "Hãy phân loại phản ứng CaCO₃ → CaO + CO₂ và giải thích."
+    }
+   }
+  },
+  {
+   "id": "acids_bases",
+   "simulation": "reaction_explorer",
+   "related_topics": [
+    "reaction_types",
+    "molar_concentration",
+    "chemical_bonding"
+   ],
+   "keywords": {
+    "en": [
+     "acid",
+     "base",
+     "alkali",
+     "ph",
+     "neutralization",
+     "hydronium",
+     "hydroxide",
+     "arrhenius",
+     "brønsted-lowry",
+     "bronsted",
+     "indicator",
+     "strong acid",
+     "weak acid"
+    ],
+    "ko": [
+     "산",
+     "염기",
+     "알칼리",
+     "ph",
+     "중화",
+     "하이드로늄 이온",
+     "수산화 이온",
+     "아레니우스",
+     "브뢴스테드-로우리",
+     "지시약",
+     "강산",
+     "약산"
+    ],
+    "vi": [
+     "axit",
+     "bazơ",
+     "kiềm",
+     "ph",
+     "trung hòa",
+     "ion hiđroni",
+     "ion hiđroxit",
+     "arrhenius",
+     "bronsted",
+     "chất chỉ thị",
+     "axit mạnh",
+     "axit yếu"
+    ]
+   },
+   "content": {
+    "en": {
+     "title": "Acids and Bases",
+     "summary": "Acids donate protons (H⁺) and bases accept them (Brønsted-Lowry definition); pH measures the acidity of aqueous solutions.",
+     "levels": {
+      "middle_school": "Acids, such as lemon juice and vinegar, taste sour, while bases, such as soap solutions, feel slippery - but you should never taste or touch laboratory chemicals. The pH scale usually runs from 0 to 14: below 7 is acidic, 7 is neutral (pure water at 25 °C), and above 7 is basic. Indicators such as litmus or red cabbage juice change colour to show whether a solution is acidic or basic. When an acid and a base react, they can neutralize each other.",
+      "high_school": "In the Arrhenius definition, acids produce H⁺ (as H₃O⁺) in water and bases produce OH⁻. The broader Brønsted-Lowry definition says an acid is a proton donor and a base is a proton acceptor, e.g., NH₃ + H₂O ⇌ NH₄⁺ + OH⁻. pH = -log[H₃O⁺], so each pH unit is a tenfold change in [H₃O⁺]. Strong acids (HCl, HNO₃, H₂SO₄ first proton) ionize essentially completely in water; weak acids (CH₃COOH) only partially.",
+      "university": "Acid strength is quantified by Ka (or pKa), and for conjugate pairs in water Ka × Kb = Kw = 1.0 × 10⁻¹⁴ at 25 °C. The Lewis definition (acid = electron-pair acceptor) extends acid-base chemistry to species such as BF₃ and metal ions. Buffers resist pH change and are described by the Henderson-Hasselbalch equation, pH = pKa + log([A⁻]/[HA]). Strictly, pH is defined in terms of hydrogen-ion activity, and values below 0 or above 14 are possible in concentrated solutions."
+     },
+     "analogy": "In a Brønsted-Lowry reaction, a proton is like a ball passed in a game of catch: the acid throws the ball (donates H⁺) and the base catches it (accepts H⁺).",
+     "scientific_concept": "Brønsted-Lowry: an acid is a proton (H⁺) donor and a base is a proton acceptor. pH = -log₁₀ a(H⁺) ≈ -log₁₀[H₃O⁺]; in pure water at 25 °C, [H₃O⁺] = [OH⁻] = 1.0 × 10⁻⁷ mol/L and pH = 7.",
+     "formula": "pH = -log[H₃O⁺]; Kw = [H₃O⁺][OH⁻] = 1.0 × 10⁻¹⁴ (25 °C)",
+     "example": "A 0.010 mol/L HCl solution (a strong acid, fully ionized) has [H₃O⁺] = 0.010 mol/L, so pH = -log(0.010) = 2.00.",
+     "misconception": "Misconception: a solution with pH 2 is twice as acidic as one with pH 4. Correction: pH is logarithmic, so [H₃O⁺] at pH 2 is 10² = 100 times greater than at pH 4.",
+     "follow_up_question": "What is the pH of a solution with [H₃O⁺] = 1.0 × 10⁻⁵ mol/L, and is it acidic or basic?"
+    },
+    "ko": {
+     "title": "산과 염기",
+     "summary": "산은 양성자(H⁺)를 내주고 염기는 양성자를 받습니다(브뢴스테드-로우리 정의). pH는 수용액의 산성도를 나타냅니다.",
+     "levels": {
+      "middle_school": "레몬즙이나 식초 같은 산은 신맛이 나고, 비눗물 같은 염기는 미끈거립니다. 하지만 실험실 약품은 절대 맛보거나 만지면 안 됩니다. pH는 보통 0부터 14까지이며, 7보다 작으면 산성, 7이면 중성(25 °C의 순수한 물), 7보다 크면 염기성입니다. 리트머스나 적양배추 즙 같은 지시약은 색이 변하여 용액이 산성인지 염기성인지 알려 줍니다. 산과 염기가 반응하면 서로 중화될 수 있습니다.",
+      "high_school": "아레니우스 정의에서 산은 물에서 H⁺(H₃O⁺ 형태)를, 염기는 OH⁻를 내놓습니다. 더 넓은 브뢴스테드-로우리 정의에서는 산은 양성자 주개, 염기는 양성자 받개입니다. 예: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻. pH = -log[H₃O⁺]이므로 pH 1 차이는 [H₃O⁺]의 10배 차이입니다. 강산(HCl, HNO₃, H₂SO₄의 첫 번째 양성자)은 물에서 거의 완전히 이온화하고, 약산(CH₃COOH)은 일부만 이온화합니다.",
+      "university": "산의 세기는 Ka(또는 pKa)로 나타내며, 물에서 짝산-짝염기 쌍에 대해 25 °C에서 Ka × Kb = Kw = 1.0 × 10⁻¹⁴입니다. 루이스 정의(산 = 전자쌍 받개)는 BF₃나 금속 이온 같은 화학종까지 산-염기 개념을 확장합니다. 완충 용액은 pH 변화에 저항하며 헨더슨-하셀바흐 식 pH = pKa + log([A⁻]/[HA])로 기술됩니다. 엄밀하게 pH는 수소 이온의 활동도로 정의되며, 진한 용액에서는 0보다 작거나 14보다 큰 값도 가능합니다."
+     },
+     "analogy": "브뢴스테드-로우리 반응에서 양성자는 공 주고받기 놀이의 공과 같습니다. 산은 공을 던지고(H⁺를 내줌) 염기는 공을 받습니다(H⁺를 받음).",
+     "scientific_concept": "브뢴스테드-로우리: 산은 양성자(H⁺) 주개, 염기는 양성자 받개이다. pH = -log₁₀ a(H⁺) ≈ -log₁₀[H₃O⁺]이며, 25 °C 순수한 물에서 [H₃O⁺] = [OH⁻] = 1.0 × 10⁻⁷ mol/L, pH = 7이다.",
+     "formula": "pH = -log[H₃O⁺]; Kw = [H₃O⁺][OH⁻] = 1.0 × 10⁻¹⁴ (25 °C)",
+     "example": "0.010 mol/L HCl 용액(강산, 완전 이온화)은 [H₃O⁺] = 0.010 mol/L이므로 pH = -log(0.010) = 2.00입니다.",
+     "misconception": "오개념: pH 2인 용액은 pH 4인 용액보다 2배 산성이다. 바른 개념: pH는 로그 척도이므로 pH 2의 [H₃O⁺]는 pH 4보다 10² = 100배 큽니다.",
+     "follow_up_question": "[H₃O⁺] = 1.0 × 10⁻⁵ mol/L인 용액의 pH는 얼마이며, 산성일까요 염기성일까요?"
+    },
+    "vi": {
+     "title": "Axit và bazơ",
+     "summary": "Axit cho proton (H⁺) và bazơ nhận proton (định nghĩa Brønsted-Lowry); pH đo độ axit của dung dịch nước.",
+     "levels": {
+      "middle_school": "Axit như nước chanh, giấm có vị chua, còn bazơ như nước xà phòng có cảm giác nhờn - nhưng em không bao giờ được nếm hay chạm vào hóa chất trong phòng thí nghiệm. Thang pH thường từ 0 đến 14: dưới 7 là axit, bằng 7 là trung tính (nước tinh khiết ở 25 °C), trên 7 là bazơ. Chất chỉ thị như quỳ tím hay nước bắp cải tím đổi màu để cho biết dung dịch có tính axit hay bazơ. Khi axit và bazơ phản ứng, chúng có thể trung hòa nhau.",
+      "high_school": "Theo Arrhenius, axit tạo ra H⁺ (dưới dạng H₃O⁺) trong nước, bazơ tạo ra OH⁻. Định nghĩa rộng hơn của Brønsted-Lowry: axit là chất cho proton, bazơ là chất nhận proton, ví dụ NH₃ + H₂O ⇌ NH₄⁺ + OH⁻. pH = -lg[H₃O⁺], nên mỗi đơn vị pH ứng với [H₃O⁺] thay đổi 10 lần. Axit mạnh (HCl, HNO₃, nấc thứ nhất của H₂SO₄) phân li gần như hoàn toàn trong nước; axit yếu (CH₃COOH) chỉ phân li một phần.",
+      "university": "Độ mạnh axit được định lượng bằng Ka (hoặc pKa), và với cặp axit - bazơ liên hợp trong nước Ka × Kb = Kw = 1,0 × 10⁻¹⁴ ở 25 °C. Định nghĩa Lewis (axit = chất nhận cặp electron) mở rộng khái niệm cho các tiểu phân như BF₃ và ion kim loại. Dung dịch đệm chống lại sự thay đổi pH và được mô tả bằng phương trình Henderson-Hasselbalch, pH = pKa + lg([A⁻]/[HA]). Một cách chặt chẽ, pH được định nghĩa theo hoạt độ ion hiđro, và trong dung dịch đặc có thể có pH < 0 hoặc > 14."
+     },
+     "analogy": "Trong phản ứng Brønsted-Lowry, proton giống như quả bóng trong trò chơi chuyền bóng: axit ném bóng (cho H⁺), bazơ bắt bóng (nhận H⁺).",
+     "scientific_concept": "Brønsted-Lowry: axit là chất cho proton (H⁺), bazơ là chất nhận proton. pH = -lg a(H⁺) ≈ -lg[H₃O⁺]; trong nước tinh khiết ở 25 °C, [H₃O⁺] = [OH⁻] = 1,0 × 10⁻⁷ mol/L và pH = 7.",
+     "formula": "pH = -lg[H₃O⁺]; Kw = [H₃O⁺][OH⁻] = 1,0 × 10⁻¹⁴ (25 °C)",
+     "example": "Dung dịch HCl 0,010 mol/L (axit mạnh, phân li hoàn toàn) có [H₃O⁺] = 0,010 mol/L, nên pH = -lg(0,010) = 2,00.",
+     "misconception": "Quan niệm sai: dung dịch pH 2 có tính axit gấp đôi dung dịch pH 4. Đúng: pH là thang logarit, nên [H₃O⁺] ở pH 2 lớn gấp 10² = 100 lần ở pH 4.",
+     "follow_up_question": "Dung dịch có [H₃O⁺] = 1,0 × 10⁻⁵ mol/L có pH bằng bao nhiêu, và có tính axit hay bazơ?"
+    }
+   }
+  },
+  {
+   "id": "stoichiometry",
+   "simulation": "mole_calculator",
+   "related_topics": [
+    "chemical_equations",
+    "mole_concept",
+    "molar_mass",
+    "molar_concentration"
+   ],
+   "keywords": {
+    "en": [
+     "stoichiometry",
+     "mole ratio",
+     "limiting reactant",
+     "limiting reagent",
+     "excess reactant",
+     "theoretical yield",
+     "percent yield",
+     "actual yield"
+    ],
+    "ko": [
+     "화학량론",
+     "몰비",
+     "한계 반응물",
+     "과량 반응물",
+     "이론적 수득량",
+     "수득률",
+     "실제 수득량"
+    ],
+    "vi": [
+     "tính theo phương trình hóa học",
+     "hóa học lượng pháp",
+     "tỉ lệ mol",
+     "chất phản ứng hết",
+     "chất dư",
+     "hiệu suất phản ứng",
+     "khối lượng lí thuyết"
+    ]
+   },
+   "content": {
+    "en": {
+     "title": "Stoichiometry",
+     "summary": "Stoichiometry uses the mole ratios from a balanced equation to calculate amounts of reactants and products.",
+     "levels": {
+      "middle_school": "A balanced equation is like a recipe. For 2H₂ + O₂ → 2H₂O, the recipe says 2 parts hydrogen react with 1 part oxygen to make 2 parts water, where 'parts' means moles (counts of particles), not grams. If you double the hydrogen and oxygen, you double the water. Stoichiometry is the maths of these chemical recipes.",
+      "high_school": "The standard path is: mass of A → moles of A (÷ M) → moles of B (× mole ratio) → mass of B (× M). The limiting reactant is the one that runs out first and determines the theoretical yield; the other reactant is in excess. Percent yield = (actual yield / theoretical yield) × 100%. Always start from a correctly balanced equation.",
+      "university": "Stoichiometric calculations rest on the conservation of atoms and the definition of the mole; in real systems, yields are limited by equilibrium, side reactions and losses during isolation. Extent of reaction ξ (Δn_i = ν_i ξ) provides a general framework, with the limiting reactant being the one that gives the smallest ξ_max. Solution stoichiometry combines n = cV with mole ratios, as in titrations. Atom economy and E-factor extend stoichiometry to green-chemistry assessment."
+     },
+     "analogy": "A balanced equation is like a sandwich recipe: 2 slices of bread + 1 slice of cheese → 1 sandwich. With 10 slices of bread and 3 slices of cheese, you can make only 3 sandwiches; cheese is the limiting ingredient.",
+     "scientific_concept": "Stoichiometry is the quantitative relationship between amounts of reactants and products in a chemical reaction, determined by the stoichiometric coefficients of the balanced equation; the limiting reactant is the reactant completely consumed first, which fixes the maximum (theoretical) amount of product.",
+     "formula": "n(B) = n(A) × (ν_B / ν_A); % yield = actual / theoretical × 100%",
+     "example": "How much water forms from 4.032 g of H₂ with excess O₂ (2H₂ + O₂ → 2H₂O)? n(H₂) = 4.032 / 2.016 = 2.000 mol, so n(H₂O) = 2.000 mol and m(H₂O) = 2.000 × 18.015 = 36.03 g.",
+     "misconception": "Misconception: the reactant with the smaller mass is always the limiting reactant. Correction: compare moles divided by their coefficients, not masses.",
+     "follow_up_question": "If 2.0 mol H₂ and 2.0 mol O₂ react to form water, which is the limiting reactant and how many moles of H₂O form?"
+    },
+    "ko": {
+     "title": "화학량론",
+     "summary": "화학량론은 균형 잡힌 반응식의 몰비를 이용하여 반응물과 생성물의 양을 계산하는 것입니다.",
+     "levels": {
+      "middle_school": "균형 잡힌 반응식은 요리법과 같습니다. 2H₂ + O₂ → 2H₂O는 수소 2몫과 산소 1몫이 반응하여 물 2몫을 만든다는 뜻이며, 여기서 '몫'은 그램이 아니라 몰(입자 수)입니다. 수소와 산소를 두 배로 하면 물도 두 배가 됩니다. 화학량론은 이런 화학 요리법의 수학입니다.",
+      "high_school": "기본 계산 순서는 A의 질량 → A의 몰수(÷ M) → B의 몰수(× 몰비) → B의 질량(× M)입니다. 한계 반응물은 먼저 다 소모되어 이론적 수득량을 결정하는 반응물이며, 다른 반응물은 과량으로 남습니다. 수득률 = (실제 수득량 / 이론적 수득량) × 100%입니다. 항상 올바르게 균형을 맞춘 반응식에서 시작해야 합니다.",
+      "university": "화학량론 계산은 원자 보존과 몰의 정의에 기초하며, 실제 계에서는 평형, 부반응, 분리 과정의 손실 때문에 수득량이 제한됩니다. 반응 진행도 ξ(Δn_i = ν_i ξ)는 일반적인 틀을 제공하며, 한계 반응물은 가장 작은 ξ_max를 주는 반응물입니다. 용액 화학량론은 적정에서처럼 n = cV와 몰비를 결합합니다. 원자 경제성과 E-인자는 화학량론을 녹색 화학 평가로 확장합니다."
+     },
+     "analogy": "균형 잡힌 반응식은 샌드위치 요리법과 같습니다: 빵 2장 + 치즈 1장 → 샌드위치 1개. 빵 10장과 치즈 3장이 있으면 샌드위치는 3개만 만들 수 있고, 치즈가 한계 재료입니다.",
+     "scientific_concept": "화학량론은 균형 잡힌 반응식의 화학량론 계수로 결정되는 반응물과 생성물의 양적 관계이다. 한계 반응물은 가장 먼저 완전히 소모되는 반응물로, 생성물의 최대(이론적) 양을 결정한다.",
+     "formula": "n(B) = n(A) × (ν_B / ν_A); 수득률 = 실제 / 이론 × 100%",
+     "example": "O₂가 충분할 때 H₂ 4.032 g에서 물은 얼마나 생길까요(2H₂ + O₂ → 2H₂O)? n(H₂) = 4.032 / 2.016 = 2.000 mol이므로 n(H₂O) = 2.000 mol, m(H₂O) = 2.000 × 18.015 = 36.03 g입니다.",
+     "misconception": "오개념: 질량이 더 작은 반응물이 항상 한계 반응물이다. 바른 개념: 질량이 아니라 각 반응물의 몰수를 계수로 나눈 값을 비교해야 합니다.",
+     "follow_up_question": "H₂ 2.0 mol과 O₂ 2.0 mol이 반응하여 물을 만들 때, 한계 반응물은 무엇이며 H₂O는 몇 mol 생길까요?"
+    },
+    "vi": {
+     "title": "Tính toán theo phương trình hóa học (hóa học lượng pháp)",
+     "summary": "Hóa học lượng pháp dùng tỉ lệ mol từ phương trình đã cân bằng để tính lượng chất phản ứng và sản phẩm.",
+     "levels": {
+      "middle_school": "Phương trình đã cân bằng giống như một công thức nấu ăn. Với 2H₂ + O₂ → 2H₂O, công thức nói 2 phần hiđro phản ứng với 1 phần oxi tạo 2 phần nước, trong đó 'phần' là mol (số hạt), không phải gam. Nếu gấp đôi hiđro và oxi, lượng nước cũng gấp đôi. Hóa học lượng pháp là phần toán học của những công thức hóa học này.",
+      "high_school": "Trình tự chuẩn: khối lượng A → số mol A (÷ M) → số mol B (× tỉ lệ mol) → khối lượng B (× M). Chất phản ứng hết (chất hạn chế) là chất hết trước và quyết định lượng sản phẩm lí thuyết; chất còn lại là chất dư. Hiệu suất = (lượng thực tế / lượng lí thuyết) × 100%. Luôn bắt đầu từ phương trình đã cân bằng đúng.",
+      "university": "Các phép tính lượng pháp dựa trên sự bảo toàn nguyên tử và định nghĩa mol; trong hệ thực, hiệu suất bị giới hạn bởi cân bằng, phản ứng phụ và hao hụt khi tách sản phẩm. Độ tiến phản ứng ξ (Δn_i = ν_i ξ) cho một khung tổng quát, trong đó chất hạn chế là chất cho ξ_max nhỏ nhất. Tính toán trong dung dịch kết hợp n = cV với tỉ lệ mol, như trong chuẩn độ. Hiệu quả nguyên tử (atom economy) và hệ số E mở rộng lượng pháp sang đánh giá hóa học xanh."
+     },
+     "analogy": "Phương trình cân bằng giống công thức làm bánh mì kẹp: 2 lát bánh mì + 1 lát phô mai → 1 bánh. Với 10 lát bánh mì và 3 lát phô mai, em chỉ làm được 3 bánh; phô mai là nguyên liệu hạn chế.",
+     "scientific_concept": "Hóa học lượng pháp là mối quan hệ định lượng giữa lượng chất phản ứng và sản phẩm, được xác định bởi hệ số tỉ lượng của phương trình cân bằng; chất hạn chế là chất phản ứng bị tiêu thụ hết trước tiên, quyết định lượng sản phẩm tối đa (lí thuyết).",
+     "formula": "n(B) = n(A) × (ν_B / ν_A); H% = thực tế / lí thuyết × 100%",
+     "example": "Từ 4,032 g H₂ với O₂ dư (2H₂ + O₂ → 2H₂O) thu được bao nhiêu nước? n(H₂) = 4,032 / 2,016 = 2,000 mol, nên n(H₂O) = 2,000 mol và m(H₂O) = 2,000 × 18,015 = 36,03 g.",
+     "misconception": "Quan niệm sai: chất có khối lượng nhỏ hơn luôn là chất hạn chế. Đúng: phải so sánh số mol chia cho hệ số, không phải khối lượng.",
+     "follow_up_question": "Nếu 2,0 mol H₂ và 2,0 mol O₂ phản ứng tạo nước, chất nào hết trước và tạo thành bao nhiêu mol H₂O?"
+    }
+   }
+  },
+  {
+   "id": "bohr_model_limitations",
+   "simulation": "atom_viewer",
+   "related_topics": [
+    "atomic_structure",
+    "electron_configuration"
+   ],
+   "keywords": {
+    "en": [
+     "bohr model",
+     "bohr",
+     "orbit",
+     "orbital",
+     "quantum mechanical model",
+     "electron cloud",
+     "energy level",
+     "hydrogen spectrum",
+     "uncertainty principle",
+     "schrödinger",
+     "schrodinger"
+    ],
+    "ko": [
+     "보어 모형",
+     "보어",
+     "궤도",
+     "오비탈",
+     "양자 역학 모형",
+     "전자 구름",
+     "에너지 준위",
+     "수소 선 스펙트럼",
+     "불확정성 원리",
+     "슈뢰딩거"
+    ],
+    "vi": [
+     "mô hình bohr",
+     "bohr",
+     "quỹ đạo",
+     "orbital",
+     "mô hình lượng tử",
+     "đám mây electron",
+     "mức năng lượng",
+     "quang phổ hiđro",
+     "nguyên lí bất định",
+     "schrödinger"
+    ]
+   },
+   "content": {
+    "en": {
+     "title": "The Bohr Model and Its Limitations",
+     "summary": "The Bohr model pictures electrons in fixed circular orbits with quantized energies; it explains the hydrogen spectrum but is a simplification that has been replaced by the quantum-mechanical (orbital) model.",
+     "levels": {
+      "middle_school": "Many diagrams show electrons moving in neat circles around the nucleus, like planets around the Sun. This picture comes from Niels Bohr's 1913 model and is useful for counting electrons in each shell. However, it is a simplified picture. Scientists now know that electrons do not travel in fixed circular paths; instead, we describe where they are likely to be found, as a fuzzy 'electron cloud'.",
+      "high_school": "Bohr proposed that electrons occupy only certain allowed energy levels and emit or absorb light when they jump between them, which successfully explained the line spectrum of hydrogen. But the model fails for atoms with more than one electron, cannot explain why some spectral lines are brighter than others, and cannot explain chemical bonding or molecular shapes. In the quantum-mechanical model, electrons occupy orbitals (s, p, d, f) - 3D regions of probability - rather than flat orbits. The idea of quantized energy levels from Bohr's model is kept.",
+      "university": "The Bohr model combines classical circular orbits with an ad hoc quantization of angular momentum (L = nħ) and gives correct energies for hydrogen-like ions, E_n = -13.6 eV × Z²/n². It is inconsistent with the Heisenberg uncertainty principle, since a definite orbit implies precise position and momentum simultaneously. It also predicts nonzero orbital angular momentum for the ground state, whereas the hydrogen 1s state has l = 0, and it cannot account for fine structure, the Zeeman effect in general, or electron spin. The Schrödinger equation yields orbitals described by quantum numbers n, l, m_l (plus spin m_s)."
+     },
+     "analogy": "The Bohr model is like a subway map: very useful for seeing which 'stop' (energy level) an electron is at, but it does not show the real shape of the route.",
+     "scientific_concept": "In the quantum-mechanical model, an electron's state is described by a wavefunction ψ; |ψ|² gives the probability density of finding the electron. Electrons do not follow definite trajectories. The Bohr model correctly predicts quantized energy levels for one-electron species but is not a physically accurate description of atomic structure.",
+     "formula": "E_n = -13.6 eV / n² (hydrogen atom)",
+     "example": "For hydrogen, the transition from n = 3 to n = 2 releases ΔE = 13.6 eV × (1/4 - 1/9) ≈ 1.89 eV, which corresponds to red light at about 656 nm - a success of the Bohr model.",
+     "misconception": "Misconception: electrons travel in circular orbits like planets, as shown in atom diagrams. Correction: those circles are a simplified model; electrons are described by orbitals, which are probability distributions with various 3D shapes.",
+     "follow_up_question": "Name one observation that the Bohr model explains well and one that it cannot explain."
+    },
+    "ko": {
+     "title": "보어 모형과 그 한계",
+     "summary": "보어 모형은 전자가 양자화된 에너지를 가진 고정된 원형 궤도를 돈다고 묘사합니다. 수소의 스펙트럼을 설명하지만, 단순화된 모형이며 양자 역학적(오비탈) 모형으로 대체되었습니다.",
+     "levels": {
+      "middle_school": "많은 그림에서 전자는 태양 주위를 도는 행성처럼 원자핵 주위의 깔끔한 원을 따라 움직입니다. 이 그림은 1913년 닐스 보어의 모형에서 나온 것으로, 각 껍질의 전자 수를 세는 데 유용합니다. 하지만 이것은 단순화된 그림입니다. 오늘날 과학자들은 전자가 정해진 원 궤도를 따라 움직이지 않는다는 것을 알고 있으며, 대신 전자가 발견될 가능성이 높은 곳을 흐릿한 '전자 구름'으로 나타냅니다.",
+      "high_school": "보어는 전자가 특정한 에너지 준위에만 존재하며, 준위 사이를 이동할 때 빛을 방출하거나 흡수한다고 제안했고, 이로써 수소의 선 스펙트럼을 성공적으로 설명했습니다. 그러나 이 모형은 전자가 2개 이상인 원자에는 맞지 않고, 왜 어떤 스펙트럼선이 더 밝은지, 화학 결합이나 분자 모양도 설명하지 못합니다. 양자 역학 모형에서 전자는 평면 궤도가 아니라 확률의 3차원 영역인 오비탈(s, p, d, f)에 존재합니다. 보어 모형의 '양자화된 에너지 준위' 개념은 그대로 유지됩니다.",
+      "university": "보어 모형은 고전적인 원 궤도에 각운동량의 임의적 양자화(L = nħ)를 결합한 것으로, 수소 유사 이온의 에너지 E_n = -13.6 eV × Z²/n²을 올바르게 줍니다. 그러나 확정된 궤도는 위치와 운동량을 동시에 정확히 안다는 뜻이므로 하이젠베르크의 불확정성 원리와 모순됩니다. 또한 바닥상태에서 0이 아닌 궤도 각운동량을 예측하지만, 실제 수소 1s 상태는 l = 0이며, 미세 구조, 일반적인 제만 효과, 전자 스핀을 설명하지 못합니다. 슈뢰딩거 방정식은 양자수 n, l, m_l(및 스핀 m_s)로 기술되는 오비탈을 줍니다."
+     },
+     "analogy": "보어 모형은 지하철 노선도와 같습니다. 전자가 어느 '역'(에너지 준위)에 있는지 보기에는 매우 유용하지만, 실제 노선의 모양을 보여 주지는 않습니다.",
+     "scientific_concept": "양자 역학 모형에서 전자의 상태는 파동 함수 ψ로 기술되며, |ψ|²는 전자를 발견할 확률 밀도를 준다. 전자는 확정된 궤적을 따르지 않는다. 보어 모형은 단일 전자 화학종의 양자화된 에너지 준위를 올바르게 예측하지만, 원자 구조에 대한 물리적으로 정확한 설명은 아니다.",
+     "formula": "E_n = -13.6 eV / n² (수소 원자)",
+     "example": "수소에서 n = 3에서 n = 2로의 전이는 ΔE = 13.6 eV × (1/4 - 1/9) ≈ 1.89 eV를 방출하며, 이는 약 656 nm의 빨간 빛에 해당합니다. 이것은 보어 모형의 성공 사례입니다.",
+     "misconception": "오개념: 원자 그림처럼 전자는 행성처럼 원 궤도를 돈다. 바른 개념: 그 원들은 단순화된 모형입니다. 전자는 다양한 3차원 모양을 가진 확률 분포인 오비탈로 기술됩니다.",
+     "follow_up_question": "보어 모형이 잘 설명하는 현상 하나와 설명하지 못하는 현상 하나를 말해 보세요."
+    },
+    "vi": {
+     "title": "Mô hình Bohr và những hạn chế",
+     "summary": "Mô hình Bohr hình dung electron chuyển động trên các quỹ đạo tròn cố định với năng lượng lượng tử hóa; nó giải thích được quang phổ hiđro nhưng là một mô hình đơn giản hóa và đã được thay thế bởi mô hình cơ học lượng tử (orbital).",
+     "levels": {
+      "middle_school": "Nhiều hình vẽ cho thấy electron chạy trên những vòng tròn gọn gàng quanh hạt nhân, giống như hành tinh quay quanh Mặt Trời. Hình ảnh này bắt nguồn từ mô hình của Niels Bohr năm 1913 và rất hữu ích để đếm electron ở mỗi lớp. Tuy nhiên, đây là một hình ảnh đơn giản hóa. Ngày nay các nhà khoa học biết rằng electron không chuyển động theo đường tròn cố định; thay vào đó, ta mô tả nơi chúng có khả năng xuất hiện như một 'đám mây electron' mờ.",
+      "high_school": "Bohr đề xuất rằng electron chỉ ở những mức năng lượng cho phép và phát ra hay hấp thụ ánh sáng khi chuyển giữa các mức, điều này giải thích thành công quang phổ vạch của hiđro. Nhưng mô hình không đúng cho nguyên tử có nhiều hơn một electron, không giải thích được vì sao một số vạch sáng hơn vạch khác, và không giải thích được liên kết hóa học hay hình dạng phân tử. Trong mô hình cơ học lượng tử, electron ở trong các orbital (s, p, d, f) - các vùng xác suất 3D - chứ không phải quỹ đạo phẳng. Ý tưởng về các mức năng lượng lượng tử hóa của Bohr vẫn được giữ lại.",
+      "university": "Mô hình Bohr kết hợp quỹ đạo tròn cổ điển với sự lượng tử hóa mômen động lượng mang tính áp đặt (L = nħ) và cho năng lượng đúng với ion giống hiđro, E_n = -13,6 eV × Z²/n². Nó mâu thuẫn với nguyên lí bất định Heisenberg vì một quỹ đạo xác định đòi hỏi biết chính xác đồng thời vị trí và động lượng. Nó còn dự đoán mômen động lượng quỹ đạo khác 0 ở trạng thái cơ bản, trong khi trạng thái 1s của hiđro có l = 0, và không giải thích được cấu trúc tinh tế, hiệu ứng Zeeman nói chung hay spin electron. Phương trình Schrödinger cho các orbital được mô tả bởi số lượng tử n, l, m_l (và spin m_s)."
+     },
+     "analogy": "Mô hình Bohr giống như bản đồ tàu điện ngầm: rất hữu ích để thấy electron đang ở 'ga' nào (mức năng lượng), nhưng không thể hiện hình dạng thật của tuyến đường.",
+     "scientific_concept": "Trong mô hình cơ học lượng tử, trạng thái của electron được mô tả bằng hàm sóng ψ; |ψ|² cho mật độ xác suất tìm thấy electron. Electron không đi theo quỹ đạo xác định. Mô hình Bohr dự đoán đúng các mức năng lượng lượng tử hóa của hệ một electron nhưng không phải là mô tả chính xác về mặt vật lí của cấu tạo nguyên tử.",
+     "formula": "E_n = -13,6 eV / n² (nguyên tử hiđro)",
+     "example": "Với hiđro, chuyển từ n = 3 xuống n = 2 giải phóng ΔE = 13,6 eV × (1/4 - 1/9) ≈ 1,89 eV, ứng với ánh sáng đỏ khoảng 656 nm - một thành công của mô hình Bohr.",
+     "misconception": "Quan niệm sai: electron chuyển động trên quỹ đạo tròn như hành tinh, giống hình vẽ nguyên tử. Đúng: các vòng tròn đó là mô hình đơn giản hóa; electron được mô tả bằng orbital, là các phân bố xác suất có nhiều hình dạng 3D khác nhau.",
+     "follow_up_question": "Hãy nêu một hiện tượng mô hình Bohr giải thích tốt và một hiện tượng nó không giải thích được."
+    }
+   }
+  }
+ ]
+}

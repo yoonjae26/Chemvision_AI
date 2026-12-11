@@ -1,0 +1,5144 @@
+{
+ "source": {
+  "name": "ChemVision AI periodic table dataset",
+  "references": [
+   "IUPAC CIAAW standard atomic weights (abridged/conventional values)",
+   "mendeleev python package v1.4.0 (MIT)",
+   "Korean Chemical Society (대한화학회) element names, 2014 revision",
+   "Vietnamese secondary-school chemistry textbook naming conventions"
+  ],
+  "generated": "2026-12-08",
+  "license_note": "Physical data derived from the MIT-licensed mendeleev package (which compiles public scientific data); names, categories and descriptions curated by the ChemVision AI project. Values are for education; verify critical values against primary sources."
+ },
+ "elements": [
+  {
+   "atomic_number": 1,
+   "symbol": "H",
+   "name": {
+    "en": "Hydrogen",
+    "ko": "수소",
+    "vi": "Hiđro"
+   },
+   "atomic_mass": 1.008,
+   "atomic_mass_is_estimate": false,
+   "category": "nonmetal",
+   "period": 1,
+   "group": 1,
+   "block": "s",
+   "electron_configuration": "1s1",
+   "electron_configuration_full": "1s1",
+   "shells": [
+    1
+   ],
+   "mass_number_common": 1,
+   "oxidation_states": [
+    -1,
+    1
+   ],
+   "phase_stp": "gas",
+   "density_g_cm3": 8.2e-05,
+   "melting_point_k": 13.99,
+   "boiling_point_k": 20.27,
+   "electronegativity_pauling": 2.2,
+   "discovery": {
+    "year": 1766,
+    "ancient": false,
+    "by": "Henry Cavendish"
+   },
+   "chemical_properties": {
+    "en": "Lightest element; a flammable diatomic gas that burns in oxygen to form water.",
+    "ko": "가장 가벼운 원소로, 산소 속에서 타서 물을 만드는 가연성 이원자 기체이다.",
+    "vi": "Nguyên tố nhẹ nhất; khí hai nguyên tử dễ cháy, cháy trong oxi tạo thành nước."
+   }
+  },
+  {
+   "atomic_number": 2,
+   "symbol": "He",
+   "name": {
+    "en": "Helium",
+    "ko": "헬륨",
+    "vi": "Heli"
+   },
+   "atomic_mass": 4.0026,
+   "atomic_mass_is_estimate": false,
+   "category": "noble_gas",
+   "period": 1,
+   "group": 18,
+   "block": "s",
+   "electron_configuration": "1s2",
+   "electron_configuration_full": "1s2",
+   "shells": [
+    2
+   ],
+   "mass_number_common": 4,
+   "oxidation_states": [],
+   "phase_stp": "gas",
+   "density_g_cm3": 0.000164,
+   "melting_point_k": null,
+   "boiling_point_k": 4.22,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1895,
+    "ancient": false,
+    "by": "Sir William Ramsay; Nils Langet; P.T.Cleve"
+   },
+   "chemical_properties": {
+    "en": "Chemically inert noble gas that forms no stable compounds.",
+    "ko": "안정한 화합물을 만들지 않는 화학적으로 비활성인 비활성 기체이다.",
+    "vi": "Khí hiếm trơ về mặt hóa học, không tạo hợp chất bền."
+   }
+  },
+  {
+   "atomic_number": 3,
+   "symbol": "Li",
+   "name": {
+    "en": "Lithium",
+    "ko": "리튬",
+    "vi": "Liti"
+   },
+   "atomic_mass": 6.94,
+   "atomic_mass_is_estimate": false,
+   "category": "alkali_metal",
+   "period": 2,
+   "group": 1,
+   "block": "s",
+   "electron_configuration": "[He] 2s1",
+   "electron_configuration_full": "1s2 2s1",
+   "shells": [
+    2,
+    1
+   ],
+   "mass_number_common": 7,
+   "oxidation_states": [
+    1
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 0.534,
+   "melting_point_k": 453.65,
+   "boiling_point_k": 1615.15,
+   "electronegativity_pauling": 0.98,
+   "discovery": {
+    "year": 1817,
+    "ancient": false,
+    "by": "Johann Arfwedson"
+   },
+   "chemical_properties": {
+    "en": "Soft, highly reactive alkali metal that reacts vigorously with water to form a hydroxide and hydrogen gas.",
+    "ko": "무르고 반응성이 매우 큰 알칼리 금속으로, 물과 격렬히 반응하여 수산화물과 수소 기체를 만든다.",
+    "vi": "Kim loại kiềm mềm, rất hoạt động, phản ứng mạnh với nước tạo hiđroxit và khí hiđro."
+   }
+  },
+  {
+   "atomic_number": 4,
+   "symbol": "Be",
+   "name": {
+    "en": "Beryllium",
+    "ko": "베릴륨",
+    "vi": "Beri"
+   },
+   "atomic_mass": 9.0122,
+   "atomic_mass_is_estimate": false,
+   "category": "alkaline_earth_metal",
+   "period": 2,
+   "group": 2,
+   "block": "s",
+   "electron_configuration": "[He] 2s2",
+   "electron_configuration_full": "1s2 2s2",
+   "shells": [
+    2,
+    2
+   ],
+   "mass_number_common": 9,
+   "oxidation_states": [
+    2
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 1.85,
+   "melting_point_k": 1560.15,
+   "boiling_point_k": 2741.15,
+   "electronegativity_pauling": 1.57,
+   "discovery": {
+    "year": 1798,
+    "ancient": false,
+    "by": "Fredrich Wöhler; A.A.Bussy"
+   },
+   "chemical_properties": {
+    "en": "Reactive alkaline earth metal that forms +2 ions and basic oxides.",
+    "ko": "+2 이온과 염기성 산화물을 만드는 반응성 있는 알칼리 토금속이다.",
+    "vi": "Kim loại kiềm thổ hoạt động, tạo ion +2 và oxit bazơ."
+   }
+  },
+  {
+   "atomic_number": 5,
+   "symbol": "B",
+   "name": {
+    "en": "Boron",
+    "ko": "붕소",
+    "vi": "Bo"
+   },
+   "atomic_mass": 10.81,
+   "atomic_mass_is_estimate": false,
+   "category": "metalloid",
+   "period": 2,
+   "group": 13,
+   "block": "p",
+   "electron_configuration": "[He] 2s2 2p1",
+   "electron_configuration_full": "1s2 2s2 2p1",
+   "shells": [
+    2,
+    3
+   ],
+   "mass_number_common": 11,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 2.34,
+   "melting_point_k": 2350.15,
+   "boiling_point_k": 4273.15,
+   "electronegativity_pauling": 2.04,
+   "discovery": {
+    "year": 1808,
+    "ancient": false,
+    "by": "Sir H. Davy; J.L. Gay-Lussac; L.J. Thénard"
+   },
+   "chemical_properties": {
+    "en": "Metalloid with properties between metals and nonmetals; often a semiconductor.",
+    "ko": "금속과 비금속의 중간 성질을 가진 준금속으로, 흔히 반도체이다.",
+    "vi": "Á kim có tính chất trung gian giữa kim loại và phi kim; thường là chất bán dẫn."
+   }
+  },
+  {
+   "atomic_number": 6,
+   "symbol": "C",
+   "name": {
+    "en": "Carbon",
+    "ko": "탄소",
+    "vi": "Cacbon"
+   },
+   "atomic_mass": 12.011,
+   "atomic_mass_is_estimate": false,
+   "category": "nonmetal",
+   "period": 2,
+   "group": 14,
+   "block": "p",
+   "electron_configuration": "[He] 2s2 2p2",
+   "electron_configuration_full": "1s2 2s2 2p2",
+   "shells": [
+    2,
+    4
+   ],
+   "mass_number_common": 12,
+   "oxidation_states": [
+    -4,
+    2,
+    4
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 2.2,
+   "melting_point_k": null,
+   "boiling_point_k": 4098.15,
+   "electronegativity_pauling": 2.55,
+   "discovery": {
+    "year": null,
+    "ancient": true,
+    "by": null
+   },
+   "chemical_properties": {
+    "en": "Forms four covalent bonds and is the backbone of all organic compounds; burns to CO2.",
+    "ko": "4개의 공유 결합을 형성하여 모든 유기 화합물의 골격을 이루며, 연소하면 CO2가 된다.",
+    "vi": "Tạo bốn liên kết cộng hóa trị, là khung của mọi hợp chất hữu cơ; cháy tạo CO2."
+   }
+  },
+  {
+   "atomic_number": 7,
+   "symbol": "N",
+   "name": {
+    "en": "Nitrogen",
+    "ko": "질소",
+    "vi": "Nitơ"
+   },
+   "atomic_mass": 14.007,
+   "atomic_mass_is_estimate": false,
+   "category": "nonmetal",
+   "period": 2,
+   "group": 15,
+   "block": "p",
+   "electron_configuration": "[He] 2s2 2p3",
+   "electron_configuration_full": "1s2 2s2 2p3",
+   "shells": [
+    2,
+    5
+   ],
+   "mass_number_common": 14,
+   "oxidation_states": [
+    -3,
+    3,
+    5
+   ],
+   "phase_stp": "gas",
+   "density_g_cm3": 0.001145,
+   "melting_point_k": 63.15,
+   "boiling_point_k": 77.35,
+   "electronegativity_pauling": 3.04,
+   "discovery": {
+    "year": 1772,
+    "ancient": false,
+    "by": "Daniel Rutherford"
+   },
+   "chemical_properties": {
+    "en": "Fairly unreactive diatomic gas (N≡N triple bond) making up about 78% of air.",
+    "ko": "공기의 약 78%를 차지하며 삼중 결합(N≡N) 때문에 반응성이 낮은 이원자 기체이다.",
+    "vi": "Khí hai nguyên tử khá trơ (liên kết ba N≡N), chiếm khoảng 78% không khí."
+   }
+  },
+  {
+   "atomic_number": 8,
+   "symbol": "O",
+   "name": {
+    "en": "Oxygen",
+    "ko": "산소",
+    "vi": "Oxi"
+   },
+   "atomic_mass": 15.999,
+   "atomic_mass_is_estimate": false,
+   "category": "nonmetal",
+   "period": 2,
+   "group": 16,
+   "block": "p",
+   "electron_configuration": "[He] 2s2 2p4",
+   "electron_configuration_full": "1s2 2s2 2p4",
+   "shells": [
+    2,
+    6
+   ],
+   "mass_number_common": 16,
+   "oxidation_states": [
+    -2
+   ],
+   "phase_stp": "gas",
+   "density_g_cm3": 0.001308,
+   "melting_point_k": 54.36,
+   "boiling_point_k": 90.19,
+   "electronegativity_pauling": 3.44,
+   "discovery": {
+    "year": 1774,
+    "ancient": false,
+    "by": "Joseph Priestley; Carl Wilhelm Scheele"
+   },
+   "chemical_properties": {
+    "en": "Highly reactive oxidizing gas that supports combustion and forms oxides with most elements.",
+    "ko": "연소를 돕고 대부분의 원소와 산화물을 만드는 반응성이 큰 산화성 기체이다.",
+    "vi": "Khí có tính oxi hóa mạnh, duy trì sự cháy và tạo oxit với hầu hết các nguyên tố."
+   }
+  },
+  {
+   "atomic_number": 9,
+   "symbol": "F",
+   "name": {
+    "en": "Fluorine",
+    "ko": "플루오린",
+    "vi": "Flo"
+   },
+   "atomic_mass": 18.998,
+   "atomic_mass_is_estimate": false,
+   "category": "halogen",
+   "period": 2,
+   "group": 17,
+   "block": "p",
+   "electron_configuration": "[He] 2s2 2p5",
+   "electron_configuration_full": "1s2 2s2 2p5",
+   "shells": [
+    2,
+    7
+   ],
+   "mass_number_common": 19,
+   "oxidation_states": [
+    -1
+   ],
+   "phase_stp": "gas",
+   "density_g_cm3": 0.001553,
+   "melting_point_k": 53.48,
+   "boiling_point_k": 85.04,
+   "electronegativity_pauling": 3.98,
+   "discovery": {
+    "year": 1886,
+    "ancient": false,
+    "by": "Henri Moissan"
+   },
+   "chemical_properties": {
+    "en": "The most electronegative and reactive element; a toxic gas that reacts with almost everything.",
+    "ko": "전기 음성도가 가장 크고 반응성이 가장 큰 원소로, 거의 모든 물질과 반응하는 독성 기체이다.",
+    "vi": "Nguyên tố có độ âm điện lớn nhất và hoạt động mạnh nhất; khí độc phản ứng với hầu hết mọi chất."
+   }
+  },
+  {
+   "atomic_number": 10,
+   "symbol": "Ne",
+   "name": {
+    "en": "Neon",
+    "ko": "네온",
+    "vi": "Neon"
+   },
+   "atomic_mass": 20.18,
+   "atomic_mass_is_estimate": false,
+   "category": "noble_gas",
+   "period": 2,
+   "group": 18,
+   "block": "p",
+   "electron_configuration": "[He] 2s2 2p6",
+   "electron_configuration_full": "1s2 2s2 2p6",
+   "shells": [
+    2,
+    8
+   ],
+   "mass_number_common": 20,
+   "oxidation_states": [],
+   "phase_stp": "gas",
+   "density_g_cm3": 0.000825,
+   "melting_point_k": 24.56,
+   "boiling_point_k": 27.1,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1898,
+    "ancient": false,
+    "by": "Sir William Ramsay; M.W. Travers"
+   },
+   "chemical_properties": {
+    "en": "Very unreactive noble gas with a full valence shell; forms few or no compounds.",
+    "ko": "원자가 껍질이 채워져 매우 안정한 비활성 기체로, 화합물을 거의 만들지 않는다.",
+    "vi": "Khí hiếm rất kém hoạt động do lớp vỏ hóa trị bão hòa; hầu như không tạo hợp chất."
+   }
+  },
+  {
+   "atomic_number": 11,
+   "symbol": "Na",
+   "name": {
+    "en": "Sodium",
+    "ko": "소듐",
+    "vi": "Natri"
+   },
+   "atomic_mass": 22.99,
+   "atomic_mass_is_estimate": false,
+   "category": "alkali_metal",
+   "period": 3,
+   "group": 1,
+   "block": "s",
+   "electron_configuration": "[Ne] 3s1",
+   "electron_configuration_full": "1s2 2s2 2p6 3s1",
+   "shells": [
+    2,
+    8,
+    1
+   ],
+   "mass_number_common": 23,
+   "oxidation_states": [
+    1
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 0.97,
+   "melting_point_k": 370.94,
+   "boiling_point_k": 1156.09,
+   "electronegativity_pauling": 0.93,
+   "discovery": {
+    "year": 1807,
+    "ancient": false,
+    "by": "Sir Humphrey Davy"
+   },
+   "chemical_properties": {
+    "en": "Soft, highly reactive metal that reacts vigorously with water to form NaOH and hydrogen gas.",
+    "ko": "무르고 반응성이 매우 큰 금속으로, 물과 격렬히 반응하여 NaOH와 수소 기체를 만든다.",
+    "vi": "Kim loại mềm, rất hoạt động, phản ứng mãnh liệt với nước tạo NaOH và khí hiđro."
+   }
+  },
+  {
+   "atomic_number": 12,
+   "symbol": "Mg",
+   "name": {
+    "en": "Magnesium",
+    "ko": "마그네슘",
+    "vi": "Magie"
+   },
+   "atomic_mass": 24.305,
+   "atomic_mass_is_estimate": false,
+   "category": "alkaline_earth_metal",
+   "period": 3,
+   "group": 2,
+   "block": "s",
+   "electron_configuration": "[Ne] 3s2",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2",
+   "shells": [
+    2,
+    8,
+    2
+   ],
+   "mass_number_common": 24,
+   "oxidation_states": [
+    2
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 1.74,
+   "melting_point_k": 923.15,
+   "boiling_point_k": 1363.15,
+   "electronegativity_pauling": 1.31,
+   "discovery": {
+    "year": 1808,
+    "ancient": false,
+    "by": "Sir Humphrey Davy"
+   },
+   "chemical_properties": {
+    "en": "Reactive light metal that burns with a bright white flame to form MgO.",
+    "ko": "밝은 흰색 불꽃을 내며 타서 MgO를 만드는 반응성 있는 가벼운 금속이다.",
+    "vi": "Kim loại nhẹ hoạt động, cháy với ngọn lửa trắng sáng tạo MgO."
+   }
+  },
+  {
+   "atomic_number": 13,
+   "symbol": "Al",
+   "name": {
+    "en": "Aluminum",
+    "ko": "알루미늄",
+    "vi": "Nhôm"
+   },
+   "atomic_mass": 26.982,
+   "atomic_mass_is_estimate": false,
+   "category": "post_transition_metal",
+   "period": 3,
+   "group": 13,
+   "block": "p",
+   "electron_configuration": "[Ne] 3s2 3p1",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p1",
+   "shells": [
+    2,
+    8,
+    3
+   ],
+   "mass_number_common": 27,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 2.7,
+   "melting_point_k": 933.47,
+   "boiling_point_k": 2792.15,
+   "electronegativity_pauling": 1.61,
+   "discovery": {
+    "year": 1825,
+    "ancient": false,
+    "by": "Hans Christian Oersted"
+   },
+   "chemical_properties": {
+    "en": "Light metal protected by a thin oxide layer; amphoteric, reacting with both acids and strong bases.",
+    "ko": "얇은 산화막으로 보호되는 가벼운 금속으로, 산과 강염기 모두와 반응하는 양쪽성을 띤다.",
+    "vi": "Kim loại nhẹ được bảo vệ bởi lớp oxit mỏng; lưỡng tính, phản ứng với cả axit và bazơ mạnh."
+   }
+  },
+  {
+   "atomic_number": 14,
+   "symbol": "Si",
+   "name": {
+    "en": "Silicon",
+    "ko": "규소",
+    "vi": "Silic"
+   },
+   "atomic_mass": 28.085,
+   "atomic_mass_is_estimate": false,
+   "category": "metalloid",
+   "period": 3,
+   "group": 14,
+   "block": "p",
+   "electron_configuration": "[Ne] 3s2 3p2",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p2",
+   "shells": [
+    2,
+    8,
+    4
+   ],
+   "mass_number_common": 28,
+   "oxidation_states": [
+    -4,
+    4
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 2.3296,
+   "melting_point_k": 1687.15,
+   "boiling_point_k": 3538.15,
+   "electronegativity_pauling": 1.9,
+   "discovery": {
+    "year": 1824,
+    "ancient": false,
+    "by": "Jöns Berzelius"
+   },
+   "chemical_properties": {
+    "en": "Semiconductor metalloid that forms SiO2 and silicates, the main components of rocks.",
+    "ko": "암석의 주성분인 SiO2와 규산염을 이루는 반도체 준금속이다.",
+    "vi": "Á kim bán dẫn, tạo SiO2 và silicat – thành phần chính của đất đá."
+   }
+  },
+  {
+   "atomic_number": 15,
+   "symbol": "P",
+   "name": {
+    "en": "Phosphorus",
+    "ko": "인",
+    "vi": "Photpho"
+   },
+   "atomic_mass": 30.974,
+   "atomic_mass_is_estimate": false,
+   "category": "nonmetal",
+   "period": 3,
+   "group": 15,
+   "block": "p",
+   "electron_configuration": "[Ne] 3s2 3p3",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p3",
+   "shells": [
+    2,
+    8,
+    5
+   ],
+   "mass_number_common": 31,
+   "oxidation_states": [
+    -3,
+    3,
+    5
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 1.823,
+   "melting_point_k": 317.3,
+   "boiling_point_k": 553.7,
+   "electronegativity_pauling": 2.19,
+   "discovery": {
+    "year": 1669,
+    "ancient": false,
+    "by": "Hennig Brand"
+   },
+   "chemical_properties": {
+    "en": "Reactive nonmetal; white phosphorus ignites in air, and phosphates are essential to life (DNA, ATP).",
+    "ko": "반응성 있는 비금속으로, 흰인은 공기 중에서 발화하며 인산염은 생명(DNA, ATP)에 필수적이다.",
+    "vi": "Phi kim hoạt động; photpho trắng tự bốc cháy trong không khí, photphat cần thiết cho sự sống (ADN, ATP)."
+   }
+  },
+  {
+   "atomic_number": 16,
+   "symbol": "S",
+   "name": {
+    "en": "Sulfur",
+    "ko": "황",
+    "vi": "Lưu huỳnh"
+   },
+   "atomic_mass": 32.06,
+   "atomic_mass_is_estimate": false,
+   "category": "nonmetal",
+   "period": 3,
+   "group": 16,
+   "block": "p",
+   "electron_configuration": "[Ne] 3s2 3p4",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p4",
+   "shells": [
+    2,
+    8,
+    6
+   ],
+   "mass_number_common": 32,
+   "oxidation_states": [
+    -2,
+    2,
+    4,
+    6
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 2.07,
+   "melting_point_k": 388.36,
+   "boiling_point_k": 717.8,
+   "electronegativity_pauling": 2.58,
+   "discovery": {
+    "year": null,
+    "ancient": true,
+    "by": null
+   },
+   "chemical_properties": {
+    "en": "Yellow nonmetal that burns with a blue flame to form SO2 and forms sulfides with metals.",
+    "ko": "파란 불꽃을 내며 타서 SO2를 만들고 금속과 황화물을 만드는 노란색 비금속이다.",
+    "vi": "Phi kim màu vàng, cháy với ngọn lửa xanh tạo SO2 và tạo sunfua với kim loại."
+   }
+  },
+  {
+   "atomic_number": 17,
+   "symbol": "Cl",
+   "name": {
+    "en": "Chlorine",
+    "ko": "염소",
+    "vi": "Clo"
+   },
+   "atomic_mass": 35.45,
+   "atomic_mass_is_estimate": false,
+   "category": "halogen",
+   "period": 3,
+   "group": 17,
+   "block": "p",
+   "electron_configuration": "[Ne] 3s2 3p5",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p5",
+   "shells": [
+    2,
+    8,
+    7
+   ],
+   "mass_number_common": 35,
+   "oxidation_states": [
+    -1,
+    1,
+    3,
+    5,
+    7
+   ],
+   "phase_stp": "gas",
+   "density_g_cm3": 0.002898,
+   "melting_point_k": 171.65,
+   "boiling_point_k": 239.11,
+   "electronegativity_pauling": 3.16,
+   "discovery": {
+    "year": 1774,
+    "ancient": false,
+    "by": "Carl Wilhelm Scheele"
+   },
+   "chemical_properties": {
+    "en": "Toxic yellow-green gas and strong oxidizer that forms chloride salts such as NaCl.",
+    "ko": "NaCl 같은 염화물을 만드는 독성의 황록색 기체이며 강한 산화제이다.",
+    "vi": "Khí độc màu vàng lục, chất oxi hóa mạnh, tạo muối clorua như NaCl."
+   }
+  },
+  {
+   "atomic_number": 18,
+   "symbol": "Ar",
+   "name": {
+    "en": "Argon",
+    "ko": "아르곤",
+    "vi": "Agon"
+   },
+   "atomic_mass": 39.948,
+   "atomic_mass_is_estimate": false,
+   "category": "noble_gas",
+   "period": 3,
+   "group": 18,
+   "block": "p",
+   "electron_configuration": "[Ne] 3s2 3p6",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6",
+   "shells": [
+    2,
+    8,
+    8
+   ],
+   "mass_number_common": 40,
+   "oxidation_states": [],
+   "phase_stp": "gas",
+   "density_g_cm3": 0.001633,
+   "melting_point_k": 83.81,
+   "boiling_point_k": 87.3,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1894,
+    "ancient": false,
+    "by": "Sir William Ramsay; Baron Rayleigh"
+   },
+   "chemical_properties": {
+    "en": "Very unreactive noble gas with a full valence shell; forms few or no compounds.",
+    "ko": "원자가 껍질이 채워져 매우 안정한 비활성 기체로, 화합물을 거의 만들지 않는다.",
+    "vi": "Khí hiếm rất kém hoạt động do lớp vỏ hóa trị bão hòa; hầu như không tạo hợp chất."
+   }
+  },
+  {
+   "atomic_number": 19,
+   "symbol": "K",
+   "name": {
+    "en": "Potassium",
+    "ko": "포타슘",
+    "vi": "Kali"
+   },
+   "atomic_mass": 39.098,
+   "atomic_mass_is_estimate": false,
+   "category": "alkali_metal",
+   "period": 4,
+   "group": 1,
+   "block": "s",
+   "electron_configuration": "[Ar] 4s1",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s1",
+   "shells": [
+    2,
+    8,
+    8,
+    1
+   ],
+   "mass_number_common": 39,
+   "oxidation_states": [
+    1
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 0.89,
+   "melting_point_k": 336.65,
+   "boiling_point_k": 1032.15,
+   "electronegativity_pauling": 0.82,
+   "discovery": {
+    "year": 1807,
+    "ancient": false,
+    "by": "Sir Humphrey Davy"
+   },
+   "chemical_properties": {
+    "en": "Soft alkali metal that reacts violently with water, producing KOH and hydrogen that may ignite.",
+    "ko": "물과 격렬히 반응하여 KOH와 수소를 내며 불이 붙을 수 있는 무른 알칼리 금속이다.",
+    "vi": "Kim loại kiềm mềm, phản ứng mãnh liệt với nước tạo KOH và hiđro có thể bốc cháy."
+   }
+  },
+  {
+   "atomic_number": 20,
+   "symbol": "Ca",
+   "name": {
+    "en": "Calcium",
+    "ko": "칼슘",
+    "vi": "Canxi"
+   },
+   "atomic_mass": 40.078,
+   "atomic_mass_is_estimate": false,
+   "category": "alkaline_earth_metal",
+   "period": 4,
+   "group": 2,
+   "block": "s",
+   "electron_configuration": "[Ar] 4s2",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2",
+   "shells": [
+    2,
+    8,
+    8,
+    2
+   ],
+   "mass_number_common": 40,
+   "oxidation_states": [
+    2
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 1.54,
+   "melting_point_k": 1115.15,
+   "boiling_point_k": 1757.15,
+   "electronegativity_pauling": 1.0,
+   "discovery": {
+    "year": 1808,
+    "ancient": false,
+    "by": "Sir Humphrey Davy"
+   },
+   "chemical_properties": {
+    "en": "Reactive metal that reacts with water to form Ca(OH)2; key component of bones, shells and limestone.",
+    "ko": "물과 반응해 Ca(OH)2를 만드는 반응성 금속으로, 뼈·조개껍데기·석회암의 주성분이다.",
+    "vi": "Kim loại hoạt động, tác dụng với nước tạo Ca(OH)2; thành phần chính của xương, vỏ sò và đá vôi."
+   }
+  },
+  {
+   "atomic_number": 21,
+   "symbol": "Sc",
+   "name": {
+    "en": "Scandium",
+    "ko": "스칸듐",
+    "vi": "Scanđi"
+   },
+   "atomic_mass": 44.956,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 4,
+   "group": 3,
+   "block": "d",
+   "electron_configuration": "[Ar] 4s2 3d1",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d1",
+   "shells": [
+    2,
+    8,
+    9,
+    2
+   ],
+   "mass_number_common": 45,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 2.99,
+   "melting_point_k": 1814.15,
+   "boiling_point_k": 3109.15,
+   "electronegativity_pauling": 1.36,
+   "discovery": {
+    "year": 1879,
+    "ancient": false,
+    "by": "Lars Nilson"
+   },
+   "chemical_properties": {
+    "en": "Transition metal with variable oxidation states that often forms colored compounds and complexes.",
+    "ko": "다양한 산화수를 가지며 흔히 색을 띤 화합물과 착물을 만드는 전이 금속이다.",
+    "vi": "Kim loại chuyển tiếp có nhiều số oxi hóa, thường tạo hợp chất và phức chất có màu."
+   }
+  },
+  {
+   "atomic_number": 22,
+   "symbol": "Ti",
+   "name": {
+    "en": "Titanium",
+    "ko": "타이타늄",
+    "vi": "Titan"
+   },
+   "atomic_mass": 47.867,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 4,
+   "group": 4,
+   "block": "d",
+   "electron_configuration": "[Ar] 4s2 3d2",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d2",
+   "shells": [
+    2,
+    8,
+    10,
+    2
+   ],
+   "mass_number_common": 48,
+   "oxidation_states": [
+    4
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 4.506,
+   "melting_point_k": 1943.15,
+   "boiling_point_k": 3560.15,
+   "electronegativity_pauling": 1.54,
+   "discovery": {
+    "year": 1791,
+    "ancient": false,
+    "by": "William Gregor"
+   },
+   "chemical_properties": {
+    "en": "Transition metal with variable oxidation states that often forms colored compounds and complexes.",
+    "ko": "다양한 산화수를 가지며 흔히 색을 띤 화합물과 착물을 만드는 전이 금속이다.",
+    "vi": "Kim loại chuyển tiếp có nhiều số oxi hóa, thường tạo hợp chất và phức chất có màu."
+   }
+  },
+  {
+   "atomic_number": 23,
+   "symbol": "V",
+   "name": {
+    "en": "Vanadium",
+    "ko": "바나듐",
+    "vi": "Vanađi"
+   },
+   "atomic_mass": 50.941,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 4,
+   "group": 5,
+   "block": "d",
+   "electron_configuration": "[Ar] 4s2 3d3",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d3",
+   "shells": [
+    2,
+    8,
+    11,
+    2
+   ],
+   "mass_number_common": 51,
+   "oxidation_states": [
+    5
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 6.0,
+   "melting_point_k": 2183.15,
+   "boiling_point_k": 3680.15,
+   "electronegativity_pauling": 1.63,
+   "discovery": {
+    "year": 1830,
+    "ancient": false,
+    "by": "Nils Sefström"
+   },
+   "chemical_properties": {
+    "en": "Transition metal with variable oxidation states that often forms colored compounds and complexes.",
+    "ko": "다양한 산화수를 가지며 흔히 색을 띤 화합물과 착물을 만드는 전이 금속이다.",
+    "vi": "Kim loại chuyển tiếp có nhiều số oxi hóa, thường tạo hợp chất và phức chất có màu."
+   }
+  },
+  {
+   "atomic_number": 24,
+   "symbol": "Cr",
+   "name": {
+    "en": "Chromium",
+    "ko": "크로뮴",
+    "vi": "Crom"
+   },
+   "atomic_mass": 51.996,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 4,
+   "group": 6,
+   "block": "d",
+   "electron_configuration": "[Ar] 4s1 3d5",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s1 3d5",
+   "shells": [
+    2,
+    8,
+    13,
+    1
+   ],
+   "mass_number_common": 52,
+   "oxidation_states": [
+    3,
+    6
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 7.15,
+   "melting_point_k": 2180.15,
+   "boiling_point_k": 2944.15,
+   "electronegativity_pauling": 1.66,
+   "discovery": {
+    "year": 1797,
+    "ancient": false,
+    "by": "Louis Vauquelin"
+   },
+   "chemical_properties": {
+    "en": "Transition metal with variable oxidation states that often forms colored compounds and complexes.",
+    "ko": "다양한 산화수를 가지며 흔히 색을 띤 화합물과 착물을 만드는 전이 금속이다.",
+    "vi": "Kim loại chuyển tiếp có nhiều số oxi hóa, thường tạo hợp chất và phức chất có màu."
+   }
+  },
+  {
+   "atomic_number": 25,
+   "symbol": "Mn",
+   "name": {
+    "en": "Manganese",
+    "ko": "망가니즈",
+    "vi": "Mangan"
+   },
+   "atomic_mass": 54.938,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 4,
+   "group": 7,
+   "block": "d",
+   "electron_configuration": "[Ar] 4s2 3d5",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d5",
+   "shells": [
+    2,
+    8,
+    13,
+    2
+   ],
+   "mass_number_common": 55,
+   "oxidation_states": [
+    2,
+    4,
+    7
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 7.3,
+   "melting_point_k": 1519.15,
+   "boiling_point_k": 2334.15,
+   "electronegativity_pauling": 1.55,
+   "discovery": {
+    "year": 1774,
+    "ancient": false,
+    "by": "Johann Gahn"
+   },
+   "chemical_properties": {
+    "en": "Transition metal with variable oxidation states that often forms colored compounds and complexes.",
+    "ko": "다양한 산화수를 가지며 흔히 색을 띤 화합물과 착물을 만드는 전이 금속이다.",
+    "vi": "Kim loại chuyển tiếp có nhiều số oxi hóa, thường tạo hợp chất và phức chất có màu."
+   }
+  },
+  {
+   "atomic_number": 26,
+   "symbol": "Fe",
+   "name": {
+    "en": "Iron",
+    "ko": "철",
+    "vi": "Sắt"
+   },
+   "atomic_mass": 55.845,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 4,
+   "group": 8,
+   "block": "d",
+   "electron_configuration": "[Ar] 4s2 3d6",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d6",
+   "shells": [
+    2,
+    8,
+    14,
+    2
+   ],
+   "mass_number_common": 56,
+   "oxidation_states": [
+    2,
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 7.87,
+   "melting_point_k": 1811.15,
+   "boiling_point_k": 3134.15,
+   "electronegativity_pauling": 1.83,
+   "discovery": {
+    "year": null,
+    "ancient": true,
+    "by": null
+   },
+   "chemical_properties": {
+    "en": "Common structural metal that rusts (forms hydrated Fe2O3) in moist air; main oxidation states +2 and +3.",
+    "ko": "습한 공기에서 녹(수화된 Fe2O3)이 스는 대표적 구조용 금속으로, 주요 산화수는 +2와 +3이다.",
+    "vi": "Kim loại kết cấu phổ biến, bị gỉ (Fe2O3 ngậm nước) trong không khí ẩm; số oxi hóa chính +2 và +3."
+   }
+  },
+  {
+   "atomic_number": 27,
+   "symbol": "Co",
+   "name": {
+    "en": "Cobalt",
+    "ko": "코발트",
+    "vi": "Coban"
+   },
+   "atomic_mass": 58.933,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 4,
+   "group": 9,
+   "block": "d",
+   "electron_configuration": "[Ar] 4s2 3d7",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d7",
+   "shells": [
+    2,
+    8,
+    15,
+    2
+   ],
+   "mass_number_common": 59,
+   "oxidation_states": [
+    2,
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 8.86,
+   "melting_point_k": 1768.15,
+   "boiling_point_k": 3200.15,
+   "electronegativity_pauling": 1.88,
+   "discovery": {
+    "year": 1739,
+    "ancient": false,
+    "by": "George Brandt"
+   },
+   "chemical_properties": {
+    "en": "Transition metal with variable oxidation states that often forms colored compounds and complexes.",
+    "ko": "다양한 산화수를 가지며 흔히 색을 띤 화합물과 착물을 만드는 전이 금속이다.",
+    "vi": "Kim loại chuyển tiếp có nhiều số oxi hóa, thường tạo hợp chất và phức chất có màu."
+   }
+  },
+  {
+   "atomic_number": 28,
+   "symbol": "Ni",
+   "name": {
+    "en": "Nickel",
+    "ko": "니켈",
+    "vi": "Niken"
+   },
+   "atomic_mass": 58.693,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 4,
+   "group": 10,
+   "block": "d",
+   "electron_configuration": "[Ar] 4s2 3d8",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d8",
+   "shells": [
+    2,
+    8,
+    16,
+    2
+   ],
+   "mass_number_common": 58,
+   "oxidation_states": [
+    2
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 8.9,
+   "melting_point_k": 1728.15,
+   "boiling_point_k": 3186.15,
+   "electronegativity_pauling": 1.91,
+   "discovery": {
+    "year": 1751,
+    "ancient": false,
+    "by": "Axel Cronstedt"
+   },
+   "chemical_properties": {
+    "en": "Transition metal with variable oxidation states that often forms colored compounds and complexes.",
+    "ko": "다양한 산화수를 가지며 흔히 색을 띤 화합물과 착물을 만드는 전이 금속이다.",
+    "vi": "Kim loại chuyển tiếp có nhiều số oxi hóa, thường tạo hợp chất và phức chất có màu."
+   }
+  },
+  {
+   "atomic_number": 29,
+   "symbol": "Cu",
+   "name": {
+    "en": "Copper",
+    "ko": "구리",
+    "vi": "Đồng"
+   },
+   "atomic_mass": 63.546,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 4,
+   "group": 11,
+   "block": "d",
+   "electron_configuration": "[Ar] 4s1 3d10",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s1 3d10",
+   "shells": [
+    2,
+    8,
+    18,
+    1
+   ],
+   "mass_number_common": 63,
+   "oxidation_states": [
+    1,
+    2
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 8.96,
+   "melting_point_k": 1357.77,
+   "boiling_point_k": 2833.15,
+   "electronegativity_pauling": 1.9,
+   "discovery": {
+    "year": null,
+    "ancient": true,
+    "by": null
+   },
+   "chemical_properties": {
+    "en": "Excellent electrical conductor that slowly forms a green patina; forms blue Cu2+ compounds.",
+    "ko": "전기 전도성이 뛰어나며 천천히 녹청이 생기고, 파란색 Cu2+ 화합물을 만든다.",
+    "vi": "Dẫn điện rất tốt, dần tạo lớp gỉ xanh; tạo các hợp chất Cu2+ màu xanh lam."
+   }
+  },
+  {
+   "atomic_number": 30,
+   "symbol": "Zn",
+   "name": {
+    "en": "Zinc",
+    "ko": "아연",
+    "vi": "Kẽm"
+   },
+   "atomic_mass": 65.38,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 4,
+   "group": 12,
+   "block": "d",
+   "electron_configuration": "[Ar] 4s2 3d10",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10",
+   "shells": [
+    2,
+    8,
+    18,
+    2
+   ],
+   "mass_number_common": 64,
+   "oxidation_states": [
+    2
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 7.134,
+   "melting_point_k": 692.68,
+   "boiling_point_k": 1180.15,
+   "electronegativity_pauling": 1.65,
+   "discovery": {
+    "year": null,
+    "ancient": true,
+    "by": null
+   },
+   "chemical_properties": {
+    "en": "Metal used to galvanize steel against corrosion; reacts with acids to release hydrogen.",
+    "ko": "강철의 부식 방지(아연 도금)에 쓰이며 산과 반응하여 수소를 낸다.",
+    "vi": "Kim loại dùng mạ thép chống ăn mòn; tác dụng với axit giải phóng hiđro."
+   }
+  },
+  {
+   "atomic_number": 31,
+   "symbol": "Ga",
+   "name": {
+    "en": "Gallium",
+    "ko": "갈륨",
+    "vi": "Gali"
+   },
+   "atomic_mass": 69.723,
+   "atomic_mass_is_estimate": false,
+   "category": "post_transition_metal",
+   "period": 4,
+   "group": 13,
+   "block": "p",
+   "electron_configuration": "[Ar] 4s2 3d10 4p1",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p1",
+   "shells": [
+    2,
+    8,
+    18,
+    3
+   ],
+   "mass_number_common": 69,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 5.91,
+   "melting_point_k": 302.91,
+   "boiling_point_k": 2502.15,
+   "electronegativity_pauling": 1.81,
+   "discovery": {
+    "year": 1875,
+    "ancient": false,
+    "by": "Paul Émile Lecoq de Boisbaudran"
+   },
+   "chemical_properties": {
+    "en": "Relatively soft metal with low melting point whose oxides are often amphoteric.",
+    "ko": "녹는점이 비교적 낮고 무른 금속으로, 산화물은 흔히 양쪽성을 띤다.",
+    "vi": "Kim loại tương đối mềm, nhiệt độ nóng chảy thấp, oxit thường lưỡng tính."
+   }
+  },
+  {
+   "atomic_number": 32,
+   "symbol": "Ge",
+   "name": {
+    "en": "Germanium",
+    "ko": "저마늄",
+    "vi": "Gemani"
+   },
+   "atomic_mass": 72.63,
+   "atomic_mass_is_estimate": false,
+   "category": "metalloid",
+   "period": 4,
+   "group": 14,
+   "block": "p",
+   "electron_configuration": "[Ar] 4s2 3d10 4p2",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p2",
+   "shells": [
+    2,
+    8,
+    18,
+    4
+   ],
+   "mass_number_common": 74,
+   "oxidation_states": [
+    -4,
+    2,
+    4
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 5.3234,
+   "melting_point_k": 1211.4,
+   "boiling_point_k": 3106.15,
+   "electronegativity_pauling": 2.01,
+   "discovery": {
+    "year": 1886,
+    "ancient": false,
+    "by": "Clemens Winkler"
+   },
+   "chemical_properties": {
+    "en": "Metalloid with properties between metals and nonmetals; often a semiconductor.",
+    "ko": "금속과 비금속의 중간 성질을 가진 준금속으로, 흔히 반도체이다.",
+    "vi": "Á kim có tính chất trung gian giữa kim loại và phi kim; thường là chất bán dẫn."
+   }
+  },
+  {
+   "atomic_number": 33,
+   "symbol": "As",
+   "name": {
+    "en": "Arsenic",
+    "ko": "비소",
+    "vi": "Asen"
+   },
+   "atomic_mass": 74.922,
+   "atomic_mass_is_estimate": false,
+   "category": "metalloid",
+   "period": 4,
+   "group": 15,
+   "block": "p",
+   "electron_configuration": "[Ar] 4s2 3d10 4p3",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p3",
+   "shells": [
+    2,
+    8,
+    18,
+    5
+   ],
+   "mass_number_common": 75,
+   "oxidation_states": [
+    -3,
+    3,
+    5
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 5.75,
+   "melting_point_k": 1090.15,
+   "boiling_point_k": 889.15,
+   "electronegativity_pauling": 2.18,
+   "discovery": {
+    "year": null,
+    "ancient": true,
+    "by": null
+   },
+   "chemical_properties": {
+    "en": "Metalloid with properties between metals and nonmetals; often a semiconductor.",
+    "ko": "금속과 비금속의 중간 성질을 가진 준금속으로, 흔히 반도체이다.",
+    "vi": "Á kim có tính chất trung gian giữa kim loại và phi kim; thường là chất bán dẫn."
+   }
+  },
+  {
+   "atomic_number": 34,
+   "symbol": "Se",
+   "name": {
+    "en": "Selenium",
+    "ko": "셀레늄",
+    "vi": "Selen"
+   },
+   "atomic_mass": 78.971,
+   "atomic_mass_is_estimate": false,
+   "category": "nonmetal",
+   "period": 4,
+   "group": 16,
+   "block": "p",
+   "electron_configuration": "[Ar] 4s2 3d10 4p4",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p4",
+   "shells": [
+    2,
+    8,
+    18,
+    6
+   ],
+   "mass_number_common": 80,
+   "oxidation_states": [
+    -2,
+    2,
+    4,
+    6
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 4.809,
+   "melting_point_k": 494.0,
+   "boiling_point_k": 958.0,
+   "electronegativity_pauling": 2.55,
+   "discovery": {
+    "year": 1818,
+    "ancient": false,
+    "by": "Jöns Berzelius"
+   },
+   "chemical_properties": {
+    "en": "Nonmetal that forms covalent compounds and acidic oxides.",
+    "ko": "공유 결합 화합물과 산성 산화물을 만드는 비금속이다.",
+    "vi": "Phi kim tạo hợp chất cộng hóa trị và oxit axit."
+   }
+  },
+  {
+   "atomic_number": 35,
+   "symbol": "Br",
+   "name": {
+    "en": "Bromine",
+    "ko": "브로민",
+    "vi": "Brom"
+   },
+   "atomic_mass": 79.904,
+   "atomic_mass_is_estimate": false,
+   "category": "halogen",
+   "period": 4,
+   "group": 17,
+   "block": "p",
+   "electron_configuration": "[Ar] 4s2 3d10 4p5",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p5",
+   "shells": [
+    2,
+    8,
+    18,
+    7
+   ],
+   "mass_number_common": 79,
+   "oxidation_states": [
+    -1,
+    1,
+    3,
+    5
+   ],
+   "phase_stp": "liquid",
+   "density_g_cm3": 3.1028,
+   "melting_point_k": 265.95,
+   "boiling_point_k": 331.95,
+   "electronegativity_pauling": 2.96,
+   "discovery": {
+    "year": 1826,
+    "ancient": false,
+    "by": "Antoine J. Balard"
+   },
+   "chemical_properties": {
+    "en": "Red-brown volatile liquid nonmetal with a choking odor; a strong oxidizer.",
+    "ko": "자극적인 냄새가 나는 적갈색 휘발성 액체 비금속으로, 강한 산화제이다.",
+    "vi": "Phi kim lỏng màu nâu đỏ, dễ bay hơi, mùi hắc; chất oxi hóa mạnh."
+   }
+  },
+  {
+   "atomic_number": 36,
+   "symbol": "Kr",
+   "name": {
+    "en": "Krypton",
+    "ko": "크립톤",
+    "vi": "Kripton"
+   },
+   "atomic_mass": 83.798,
+   "atomic_mass_is_estimate": false,
+   "category": "noble_gas",
+   "period": 4,
+   "group": 18,
+   "block": "p",
+   "electron_configuration": "[Ar] 4s2 3d10 4p6",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6",
+   "shells": [
+    2,
+    8,
+    18,
+    8
+   ],
+   "mass_number_common": 84,
+   "oxidation_states": [
+    2
+   ],
+   "phase_stp": "gas",
+   "density_g_cm3": 0.003425,
+   "melting_point_k": 115.78,
+   "boiling_point_k": 119.73,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1898,
+    "ancient": false,
+    "by": "Sir William Ramsay; M.W. Travers"
+   },
+   "chemical_properties": {
+    "en": "Very unreactive noble gas with a full valence shell; forms few or no compounds.",
+    "ko": "원자가 껍질이 채워져 매우 안정한 비활성 기체로, 화합물을 거의 만들지 않는다.",
+    "vi": "Khí hiếm rất kém hoạt động do lớp vỏ hóa trị bão hòa; hầu như không tạo hợp chất."
+   }
+  },
+  {
+   "atomic_number": 37,
+   "symbol": "Rb",
+   "name": {
+    "en": "Rubidium",
+    "ko": "루비듐",
+    "vi": "Rubiđi"
+   },
+   "atomic_mass": 85.468,
+   "atomic_mass_is_estimate": false,
+   "category": "alkali_metal",
+   "period": 5,
+   "group": 1,
+   "block": "s",
+   "electron_configuration": "[Kr] 5s1",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s1",
+   "shells": [
+    2,
+    8,
+    18,
+    8,
+    1
+   ],
+   "mass_number_common": 85,
+   "oxidation_states": [
+    1
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 1.53,
+   "melting_point_k": 312.45,
+   "boiling_point_k": 961.15,
+   "electronegativity_pauling": 0.82,
+   "discovery": {
+    "year": 1861,
+    "ancient": false,
+    "by": "R. Bunsen; G. Kirchoff"
+   },
+   "chemical_properties": {
+    "en": "Soft, highly reactive alkali metal that reacts vigorously with water to form a hydroxide and hydrogen gas.",
+    "ko": "무르고 반응성이 매우 큰 알칼리 금속으로, 물과 격렬히 반응하여 수산화물과 수소 기체를 만든다.",
+    "vi": "Kim loại kiềm mềm, rất hoạt động, phản ứng mạnh với nước tạo hiđroxit và khí hiđro."
+   }
+  },
+  {
+   "atomic_number": 38,
+   "symbol": "Sr",
+   "name": {
+    "en": "Strontium",
+    "ko": "스트론튬",
+    "vi": "Stronti"
+   },
+   "atomic_mass": 87.62,
+   "atomic_mass_is_estimate": false,
+   "category": "alkaline_earth_metal",
+   "period": 5,
+   "group": 2,
+   "block": "s",
+   "electron_configuration": "[Kr] 5s2",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2",
+   "shells": [
+    2,
+    8,
+    18,
+    8,
+    2
+   ],
+   "mass_number_common": 88,
+   "oxidation_states": [
+    2
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 2.64,
+   "melting_point_k": 1050.15,
+   "boiling_point_k": 1650.15,
+   "electronegativity_pauling": 0.95,
+   "discovery": {
+    "year": 1790,
+    "ancient": false,
+    "by": "A. Crawford"
+   },
+   "chemical_properties": {
+    "en": "Reactive alkaline earth metal that forms +2 ions and basic oxides.",
+    "ko": "+2 이온과 염기성 산화물을 만드는 반응성 있는 알칼리 토금속이다.",
+    "vi": "Kim loại kiềm thổ hoạt động, tạo ion +2 và oxit bazơ."
+   }
+  },
+  {
+   "atomic_number": 39,
+   "symbol": "Y",
+   "name": {
+    "en": "Yttrium",
+    "ko": "이트륨",
+    "vi": "Ytri"
+   },
+   "atomic_mass": 88.906,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 5,
+   "group": 3,
+   "block": "d",
+   "electron_configuration": "[Kr] 5s2 4d1",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d1",
+   "shells": [
+    2,
+    8,
+    18,
+    9,
+    2
+   ],
+   "mass_number_common": 89,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 4.47,
+   "melting_point_k": 1795.15,
+   "boiling_point_k": 3618.15,
+   "electronegativity_pauling": 1.22,
+   "discovery": {
+    "year": 1789,
+    "ancient": false,
+    "by": "Johann Gadolin"
+   },
+   "chemical_properties": {
+    "en": "Transition metal with variable oxidation states that often forms colored compounds and complexes.",
+    "ko": "다양한 산화수를 가지며 흔히 색을 띤 화합물과 착물을 만드는 전이 금속이다.",
+    "vi": "Kim loại chuyển tiếp có nhiều số oxi hóa, thường tạo hợp chất và phức chất có màu."
+   }
+  },
+  {
+   "atomic_number": 40,
+   "symbol": "Zr",
+   "name": {
+    "en": "Zirconium",
+    "ko": "지르코늄",
+    "vi": "Zirconi"
+   },
+   "atomic_mass": 91.224,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 5,
+   "group": 4,
+   "block": "d",
+   "electron_configuration": "[Kr] 5s2 4d2",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d2",
+   "shells": [
+    2,
+    8,
+    18,
+    10,
+    2
+   ],
+   "mass_number_common": 90,
+   "oxidation_states": [
+    4
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 6.52,
+   "melting_point_k": 2127.15,
+   "boiling_point_k": 4679.15,
+   "electronegativity_pauling": 1.33,
+   "discovery": {
+    "year": 1789,
+    "ancient": false,
+    "by": "Martin Klaproth"
+   },
+   "chemical_properties": {
+    "en": "Transition metal with variable oxidation states that often forms colored compounds and complexes.",
+    "ko": "다양한 산화수를 가지며 흔히 색을 띤 화합물과 착물을 만드는 전이 금속이다.",
+    "vi": "Kim loại chuyển tiếp có nhiều số oxi hóa, thường tạo hợp chất và phức chất có màu."
+   }
+  },
+  {
+   "atomic_number": 41,
+   "symbol": "Nb",
+   "name": {
+    "en": "Niobium",
+    "ko": "나이오븀",
+    "vi": "Niobi"
+   },
+   "atomic_mass": 92.906,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 5,
+   "group": 5,
+   "block": "d",
+   "electron_configuration": "[Kr] 5s1 4d4",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s1 4d4",
+   "shells": [
+    2,
+    8,
+    18,
+    12,
+    1
+   ],
+   "mass_number_common": 93,
+   "oxidation_states": [
+    5
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 8.57,
+   "melting_point_k": 2750.15,
+   "boiling_point_k": 5014.15,
+   "electronegativity_pauling": 1.6,
+   "discovery": {
+    "year": 1801,
+    "ancient": false,
+    "by": "Charles Hatchet"
+   },
+   "chemical_properties": {
+    "en": "Transition metal with variable oxidation states that often forms colored compounds and complexes.",
+    "ko": "다양한 산화수를 가지며 흔히 색을 띤 화합물과 착물을 만드는 전이 금속이다.",
+    "vi": "Kim loại chuyển tiếp có nhiều số oxi hóa, thường tạo hợp chất và phức chất có màu."
+   }
+  },
+  {
+   "atomic_number": 42,
+   "symbol": "Mo",
+   "name": {
+    "en": "Molybdenum",
+    "ko": "몰리브데넘",
+    "vi": "Molipđen"
+   },
+   "atomic_mass": 95.95,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 5,
+   "group": 6,
+   "block": "d",
+   "electron_configuration": "[Kr] 5s1 4d5",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s1 4d5",
+   "shells": [
+    2,
+    8,
+    18,
+    13,
+    1
+   ],
+   "mass_number_common": 98,
+   "oxidation_states": [
+    4,
+    6
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 10.2,
+   "melting_point_k": 2895.15,
+   "boiling_point_k": 4912.15,
+   "electronegativity_pauling": 2.16,
+   "discovery": {
+    "year": 1778,
+    "ancient": false,
+    "by": "Carl Wilhelm Scheele"
+   },
+   "chemical_properties": {
+    "en": "Transition metal with variable oxidation states that often forms colored compounds and complexes.",
+    "ko": "다양한 산화수를 가지며 흔히 색을 띤 화합물과 착물을 만드는 전이 금속이다.",
+    "vi": "Kim loại chuyển tiếp có nhiều số oxi hóa, thường tạo hợp chất và phức chất có màu."
+   }
+  },
+  {
+   "atomic_number": 43,
+   "symbol": "Tc",
+   "name": {
+    "en": "Technetium",
+    "ko": "테크네튬",
+    "vi": "Tecneti"
+   },
+   "atomic_mass": 98.0,
+   "atomic_mass_is_estimate": true,
+   "category": "transition_metal",
+   "period": 5,
+   "group": 7,
+   "block": "d",
+   "electron_configuration": "[Kr] 5s2 4d5",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d5",
+   "shells": [
+    2,
+    8,
+    18,
+    13,
+    2
+   ],
+   "mass_number_common": 98,
+   "oxidation_states": [
+    4,
+    7
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 11.0,
+   "melting_point_k": 2430.15,
+   "boiling_point_k": 4535.15,
+   "electronegativity_pauling": 2.1,
+   "discovery": {
+    "year": 1937,
+    "ancient": false,
+    "by": "Carlo Perrier; Emilio Segrè"
+   },
+   "chemical_properties": {
+    "en": "Radioactive element with no stable isotopes; transition metal with variable oxidation states that often forms colored compounds and complexes.",
+    "ko": "안정 동위 원소가 없는 방사성 원소이다. 다양한 산화수를 가지며 흔히 색을 띤 화합물과 착물을 만드는 전이 금속이다.",
+    "vi": "Nguyên tố phóng xạ, không có đồng vị bền; kim loại chuyển tiếp có nhiều số oxi hóa, thường tạo hợp chất và phức chất có màu."
+   }
+  },
+  {
+   "atomic_number": 44,
+   "symbol": "Ru",
+   "name": {
+    "en": "Ruthenium",
+    "ko": "루테늄",
+    "vi": "Rutheni"
+   },
+   "atomic_mass": 101.07,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 5,
+   "group": 8,
+   "block": "d",
+   "electron_configuration": "[Kr] 5s1 4d7",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s1 4d7",
+   "shells": [
+    2,
+    8,
+    18,
+    15,
+    1
+   ],
+   "mass_number_common": 102,
+   "oxidation_states": [
+    3,
+    4
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 12.1,
+   "melting_point_k": 2606.15,
+   "boiling_point_k": 4420.15,
+   "electronegativity_pauling": 2.2,
+   "discovery": {
+    "year": 1844,
+    "ancient": false,
+    "by": "Karl Klaus"
+   },
+   "chemical_properties": {
+    "en": "Transition metal with variable oxidation states that often forms colored compounds and complexes.",
+    "ko": "다양한 산화수를 가지며 흔히 색을 띤 화합물과 착물을 만드는 전이 금속이다.",
+    "vi": "Kim loại chuyển tiếp có nhiều số oxi hóa, thường tạo hợp chất và phức chất có màu."
+   }
+  },
+  {
+   "atomic_number": 45,
+   "symbol": "Rh",
+   "name": {
+    "en": "Rhodium",
+    "ko": "로듐",
+    "vi": "Rhođi"
+   },
+   "atomic_mass": 102.91,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 5,
+   "group": 9,
+   "block": "d",
+   "electron_configuration": "[Kr] 5s1 4d8",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s1 4d8",
+   "shells": [
+    2,
+    8,
+    18,
+    16,
+    1
+   ],
+   "mass_number_common": 103,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 12.4,
+   "melting_point_k": 2236.15,
+   "boiling_point_k": 3968.15,
+   "electronegativity_pauling": 2.28,
+   "discovery": {
+    "year": 1803,
+    "ancient": false,
+    "by": "William Wollaston"
+   },
+   "chemical_properties": {
+    "en": "Transition metal with variable oxidation states that often forms colored compounds and complexes.",
+    "ko": "다양한 산화수를 가지며 흔히 색을 띤 화합물과 착물을 만드는 전이 금속이다.",
+    "vi": "Kim loại chuyển tiếp có nhiều số oxi hóa, thường tạo hợp chất và phức chất có màu."
+   }
+  },
+  {
+   "atomic_number": 46,
+   "symbol": "Pd",
+   "name": {
+    "en": "Palladium",
+    "ko": "팔라듐",
+    "vi": "Palađi"
+   },
+   "atomic_mass": 106.42,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 5,
+   "group": 10,
+   "block": "d",
+   "electron_configuration": "[Kr] 4d10",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 4d10",
+   "shells": [
+    2,
+    8,
+    18,
+    18
+   ],
+   "mass_number_common": 106,
+   "oxidation_states": [
+    2,
+    4
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 12.0,
+   "melting_point_k": 1827.95,
+   "boiling_point_k": 3236.15,
+   "electronegativity_pauling": 2.2,
+   "discovery": {
+    "year": 1803,
+    "ancient": false,
+    "by": "William Wollaston"
+   },
+   "chemical_properties": {
+    "en": "Transition metal with variable oxidation states that often forms colored compounds and complexes.",
+    "ko": "다양한 산화수를 가지며 흔히 색을 띤 화합물과 착물을 만드는 전이 금속이다.",
+    "vi": "Kim loại chuyển tiếp có nhiều số oxi hóa, thường tạo hợp chất và phức chất có màu."
+   }
+  },
+  {
+   "atomic_number": 47,
+   "symbol": "Ag",
+   "name": {
+    "en": "Silver",
+    "ko": "은",
+    "vi": "Bạc"
+   },
+   "atomic_mass": 107.87,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 5,
+   "group": 11,
+   "block": "d",
+   "electron_configuration": "[Kr] 5s1 4d10",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s1 4d10",
+   "shells": [
+    2,
+    8,
+    18,
+    18,
+    1
+   ],
+   "mass_number_common": 107,
+   "oxidation_states": [
+    1
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 10.5,
+   "melting_point_k": 1234.93,
+   "boiling_point_k": 2435.15,
+   "electronegativity_pauling": 1.93,
+   "discovery": {
+    "year": null,
+    "ancient": true,
+    "by": null
+   },
+   "chemical_properties": {
+    "en": "Noble metal with the highest electrical conductivity; tarnishes black with sulfur compounds.",
+    "ko": "전기 전도도가 가장 높은 귀금속으로, 황 화합물과 만나면 검게 변색된다.",
+    "vi": "Kim loại quý dẫn điện tốt nhất; bị xỉn đen khi gặp hợp chất lưu huỳnh."
+   }
+  },
+  {
+   "atomic_number": 48,
+   "symbol": "Cd",
+   "name": {
+    "en": "Cadmium",
+    "ko": "카드뮴",
+    "vi": "Cađimi"
+   },
+   "atomic_mass": 112.41,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 5,
+   "group": 12,
+   "block": "d",
+   "electron_configuration": "[Kr] 5s2 4d10",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10",
+   "shells": [
+    2,
+    8,
+    18,
+    18,
+    2
+   ],
+   "mass_number_common": 114,
+   "oxidation_states": [
+    2
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 8.69,
+   "melting_point_k": 594.22,
+   "boiling_point_k": 1040.15,
+   "electronegativity_pauling": 1.69,
+   "discovery": {
+    "year": 1817,
+    "ancient": false,
+    "by": "Fredrich Stromeyer"
+   },
+   "chemical_properties": {
+    "en": "Transition metal with variable oxidation states that often forms colored compounds and complexes.",
+    "ko": "다양한 산화수를 가지며 흔히 색을 띤 화합물과 착물을 만드는 전이 금속이다.",
+    "vi": "Kim loại chuyển tiếp có nhiều số oxi hóa, thường tạo hợp chất và phức chất có màu."
+   }
+  },
+  {
+   "atomic_number": 49,
+   "symbol": "In",
+   "name": {
+    "en": "Indium",
+    "ko": "인듐",
+    "vi": "Indi"
+   },
+   "atomic_mass": 114.82,
+   "atomic_mass_is_estimate": false,
+   "category": "post_transition_metal",
+   "period": 5,
+   "group": 13,
+   "block": "p",
+   "electron_configuration": "[Kr] 5s2 4d10 5p1",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p1",
+   "shells": [
+    2,
+    8,
+    18,
+    18,
+    3
+   ],
+   "mass_number_common": 115,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 7.31,
+   "melting_point_k": 429.75,
+   "boiling_point_k": 2300.15,
+   "electronegativity_pauling": 1.78,
+   "discovery": {
+    "year": 1863,
+    "ancient": false,
+    "by": "Ferdinand Reich; T. Richter"
+   },
+   "chemical_properties": {
+    "en": "Relatively soft metal with low melting point whose oxides are often amphoteric.",
+    "ko": "녹는점이 비교적 낮고 무른 금속으로, 산화물은 흔히 양쪽성을 띤다.",
+    "vi": "Kim loại tương đối mềm, nhiệt độ nóng chảy thấp, oxit thường lưỡng tính."
+   }
+  },
+  {
+   "atomic_number": 50,
+   "symbol": "Sn",
+   "name": {
+    "en": "Tin",
+    "ko": "주석",
+    "vi": "Thiếc"
+   },
+   "atomic_mass": 118.71,
+   "atomic_mass_is_estimate": false,
+   "category": "post_transition_metal",
+   "period": 5,
+   "group": 14,
+   "block": "p",
+   "electron_configuration": "[Kr] 5s2 4d10 5p2",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p2",
+   "shells": [
+    2,
+    8,
+    18,
+    18,
+    4
+   ],
+   "mass_number_common": 120,
+   "oxidation_states": [
+    -4,
+    2,
+    4
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 7.287,
+   "melting_point_k": 505.08,
+   "boiling_point_k": 2875.0,
+   "electronegativity_pauling": 1.96,
+   "discovery": {
+    "year": null,
+    "ancient": true,
+    "by": null
+   },
+   "chemical_properties": {
+    "en": "Relatively soft metal with low melting point whose oxides are often amphoteric.",
+    "ko": "녹는점이 비교적 낮고 무른 금속으로, 산화물은 흔히 양쪽성을 띤다.",
+    "vi": "Kim loại tương đối mềm, nhiệt độ nóng chảy thấp, oxit thường lưỡng tính."
+   }
+  },
+  {
+   "atomic_number": 51,
+   "symbol": "Sb",
+   "name": {
+    "en": "Antimony",
+    "ko": "안티모니",
+    "vi": "Antimon"
+   },
+   "atomic_mass": 121.76,
+   "atomic_mass_is_estimate": false,
+   "category": "metalloid",
+   "period": 5,
+   "group": 15,
+   "block": "p",
+   "electron_configuration": "[Kr] 5s2 4d10 5p3",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p3",
+   "shells": [
+    2,
+    8,
+    18,
+    18,
+    5
+   ],
+   "mass_number_common": 121,
+   "oxidation_states": [
+    -3,
+    3,
+    5
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 6.68,
+   "melting_point_k": 903.78,
+   "boiling_point_k": 1860.15,
+   "electronegativity_pauling": 2.05,
+   "discovery": {
+    "year": null,
+    "ancient": true,
+    "by": null
+   },
+   "chemical_properties": {
+    "en": "Metalloid with properties between metals and nonmetals; often a semiconductor.",
+    "ko": "금속과 비금속의 중간 성질을 가진 준금속으로, 흔히 반도체이다.",
+    "vi": "Á kim có tính chất trung gian giữa kim loại và phi kim; thường là chất bán dẫn."
+   }
+  },
+  {
+   "atomic_number": 52,
+   "symbol": "Te",
+   "name": {
+    "en": "Tellurium",
+    "ko": "텔루륨",
+    "vi": "Telu"
+   },
+   "atomic_mass": 127.6,
+   "atomic_mass_is_estimate": false,
+   "category": "metalloid",
+   "period": 5,
+   "group": 16,
+   "block": "p",
+   "electron_configuration": "[Kr] 5s2 4d10 5p4",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p4",
+   "shells": [
+    2,
+    8,
+    18,
+    18,
+    6
+   ],
+   "mass_number_common": 130,
+   "oxidation_states": [
+    -2,
+    2,
+    4,
+    6
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 6.232,
+   "melting_point_k": 722.66,
+   "boiling_point_k": 1261.15,
+   "electronegativity_pauling": 2.1,
+   "discovery": {
+    "year": 1782,
+    "ancient": false,
+    "by": "Franz Müller von Reichenstein"
+   },
+   "chemical_properties": {
+    "en": "Metalloid with properties between metals and nonmetals; often a semiconductor.",
+    "ko": "금속과 비금속의 중간 성질을 가진 준금속으로, 흔히 반도체이다.",
+    "vi": "Á kim có tính chất trung gian giữa kim loại và phi kim; thường là chất bán dẫn."
+   }
+  },
+  {
+   "atomic_number": 53,
+   "symbol": "I",
+   "name": {
+    "en": "Iodine",
+    "ko": "아이오딘",
+    "vi": "Iot"
+   },
+   "atomic_mass": 126.9,
+   "atomic_mass_is_estimate": false,
+   "category": "halogen",
+   "period": 5,
+   "group": 17,
+   "block": "p",
+   "electron_configuration": "[Kr] 5s2 4d10 5p5",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p5",
+   "shells": [
+    2,
+    8,
+    18,
+    18,
+    7
+   ],
+   "mass_number_common": 127,
+   "oxidation_states": [
+    -1,
+    1,
+    3,
+    5,
+    7
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 4.933,
+   "melting_point_k": 386.85,
+   "boiling_point_k": 457.55,
+   "electronegativity_pauling": 2.66,
+   "discovery": {
+    "year": 1811,
+    "ancient": false,
+    "by": "Bernard Courtois"
+   },
+   "chemical_properties": {
+    "en": "Dark solid that sublimes to violet vapor; turns starch blue-black.",
+    "ko": "승화하여 보라색 증기가 되는 짙은 색 고체로, 녹말을 청흑색으로 변화시킨다.",
+    "vi": "Chất rắn màu tím đen, thăng hoa thành hơi màu tím; làm hồ tinh bột hóa xanh đen."
+   }
+  },
+  {
+   "atomic_number": 54,
+   "symbol": "Xe",
+   "name": {
+    "en": "Xenon",
+    "ko": "제논",
+    "vi": "Xenon"
+   },
+   "atomic_mass": 131.29,
+   "atomic_mass_is_estimate": false,
+   "category": "noble_gas",
+   "period": 5,
+   "group": 18,
+   "block": "p",
+   "electron_configuration": "[Kr] 5s2 4d10 5p6",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6",
+   "shells": [
+    2,
+    8,
+    18,
+    18,
+    8
+   ],
+   "mass_number_common": 132,
+   "oxidation_states": [
+    2,
+    4,
+    6
+   ],
+   "phase_stp": "gas",
+   "density_g_cm3": 0.005366,
+   "melting_point_k": 161.4,
+   "boiling_point_k": 165.05,
+   "electronegativity_pauling": 2.6,
+   "discovery": {
+    "year": 1898,
+    "ancient": false,
+    "by": "Sir William Ramsay; M. W. Travers"
+   },
+   "chemical_properties": {
+    "en": "Very unreactive noble gas with a full valence shell; forms few or no compounds.",
+    "ko": "원자가 껍질이 채워져 매우 안정한 비활성 기체로, 화합물을 거의 만들지 않는다.",
+    "vi": "Khí hiếm rất kém hoạt động do lớp vỏ hóa trị bão hòa; hầu như không tạo hợp chất."
+   }
+  },
+  {
+   "atomic_number": 55,
+   "symbol": "Cs",
+   "name": {
+    "en": "Cesium",
+    "ko": "세슘",
+    "vi": "Xesi"
+   },
+   "atomic_mass": 132.91,
+   "atomic_mass_is_estimate": false,
+   "category": "alkali_metal",
+   "period": 6,
+   "group": 1,
+   "block": "s",
+   "electron_configuration": "[Xe] 6s1",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s1",
+   "shells": [
+    2,
+    8,
+    18,
+    18,
+    8,
+    1
+   ],
+   "mass_number_common": 133,
+   "oxidation_states": [
+    1
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 1.873,
+   "melting_point_k": 301.65,
+   "boiling_point_k": 944.15,
+   "electronegativity_pauling": 0.79,
+   "discovery": {
+    "year": 1860,
+    "ancient": false,
+    "by": "Gustov Kirchoff; Robert Bunsen"
+   },
+   "chemical_properties": {
+    "en": "Soft, highly reactive alkali metal that reacts vigorously with water to form a hydroxide and hydrogen gas.",
+    "ko": "무르고 반응성이 매우 큰 알칼리 금속으로, 물과 격렬히 반응하여 수산화물과 수소 기체를 만든다.",
+    "vi": "Kim loại kiềm mềm, rất hoạt động, phản ứng mạnh với nước tạo hiđroxit và khí hiđro."
+   }
+  },
+  {
+   "atomic_number": 56,
+   "symbol": "Ba",
+   "name": {
+    "en": "Barium",
+    "ko": "바륨",
+    "vi": "Bari"
+   },
+   "atomic_mass": 137.33,
+   "atomic_mass_is_estimate": false,
+   "category": "alkaline_earth_metal",
+   "period": 6,
+   "group": 2,
+   "block": "s",
+   "electron_configuration": "[Xe] 6s2",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2",
+   "shells": [
+    2,
+    8,
+    18,
+    18,
+    8,
+    2
+   ],
+   "mass_number_common": 138,
+   "oxidation_states": [
+    2
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 3.62,
+   "melting_point_k": 1000.15,
+   "boiling_point_k": 2118.15,
+   "electronegativity_pauling": 0.89,
+   "discovery": {
+    "year": 1808,
+    "ancient": false,
+    "by": "Sir Humphrey Davy"
+   },
+   "chemical_properties": {
+    "en": "Reactive alkaline earth metal that forms +2 ions and basic oxides.",
+    "ko": "+2 이온과 염기성 산화물을 만드는 반응성 있는 알칼리 토금속이다.",
+    "vi": "Kim loại kiềm thổ hoạt động, tạo ion +2 và oxit bazơ."
+   }
+  },
+  {
+   "atomic_number": 57,
+   "symbol": "La",
+   "name": {
+    "en": "Lanthanum",
+    "ko": "란타넘",
+    "vi": "Lantan"
+   },
+   "atomic_mass": 138.91,
+   "atomic_mass_is_estimate": false,
+   "category": "lanthanide",
+   "period": 6,
+   "group": null,
+   "block": "d",
+   "electron_configuration": "[Xe] 6s2 5d1",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 5d1",
+   "shells": [
+    2,
+    8,
+    18,
+    18,
+    9,
+    2
+   ],
+   "mass_number_common": 139,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 6.15,
+   "melting_point_k": 1193.15,
+   "boiling_point_k": 3737.15,
+   "electronegativity_pauling": 1.1,
+   "discovery": {
+    "year": 1839,
+    "ancient": false,
+    "by": "Carl Mosander"
+   },
+   "chemical_properties": {
+    "en": "Reactive lanthanide (rare-earth) metal that typically forms +3 ions and tarnishes in air.",
+    "ko": "주로 +3 이온을 만들고 공기 중에서 변색되는 반응성 있는 란타넘족(희토류) 금속이다.",
+    "vi": "Kim loại họ lantan (đất hiếm) hoạt động, thường tạo ion +3 và bị xỉn trong không khí."
+   }
+  },
+  {
+   "atomic_number": 58,
+   "symbol": "Ce",
+   "name": {
+    "en": "Cerium",
+    "ko": "세륨",
+    "vi": "Xeri"
+   },
+   "atomic_mass": 140.12,
+   "atomic_mass_is_estimate": false,
+   "category": "lanthanide",
+   "period": 6,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Xe] 6s2 4f1 5d1",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f1 5d1",
+   "shells": [
+    2,
+    8,
+    18,
+    19,
+    9,
+    2
+   ],
+   "mass_number_common": 140,
+   "oxidation_states": [
+    3,
+    4
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 6.77,
+   "melting_point_k": 1072.15,
+   "boiling_point_k": 3716.15,
+   "electronegativity_pauling": 1.12,
+   "discovery": {
+    "year": 1803,
+    "ancient": false,
+    "by": "W. von Hisinger; J. Berzelius; M. Klaproth"
+   },
+   "chemical_properties": {
+    "en": "Reactive lanthanide (rare-earth) metal that typically forms +3 ions and tarnishes in air.",
+    "ko": "주로 +3 이온을 만들고 공기 중에서 변색되는 반응성 있는 란타넘족(희토류) 금속이다.",
+    "vi": "Kim loại họ lantan (đất hiếm) hoạt động, thường tạo ion +3 và bị xỉn trong không khí."
+   }
+  },
+  {
+   "atomic_number": 59,
+   "symbol": "Pr",
+   "name": {
+    "en": "Praseodymium",
+    "ko": "프라세오디뮴",
+    "vi": "Praseođim"
+   },
+   "atomic_mass": 140.91,
+   "atomic_mass_is_estimate": false,
+   "category": "lanthanide",
+   "period": 6,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Xe] 6s2 4f3",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f3",
+   "shells": [
+    2,
+    8,
+    18,
+    21,
+    8,
+    2
+   ],
+   "mass_number_common": 141,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 6.773,
+   "melting_point_k": 1204.15,
+   "boiling_point_k": 3793.15,
+   "electronegativity_pauling": 1.13,
+   "discovery": {
+    "year": 1885,
+    "ancient": false,
+    "by": "C.F. Aver von Welsbach"
+   },
+   "chemical_properties": {
+    "en": "Reactive lanthanide (rare-earth) metal that typically forms +3 ions and tarnishes in air.",
+    "ko": "주로 +3 이온을 만들고 공기 중에서 변색되는 반응성 있는 란타넘족(희토류) 금속이다.",
+    "vi": "Kim loại họ lantan (đất hiếm) hoạt động, thường tạo ion +3 và bị xỉn trong không khí."
+   }
+  },
+  {
+   "atomic_number": 60,
+   "symbol": "Nd",
+   "name": {
+    "en": "Neodymium",
+    "ko": "네오디뮴",
+    "vi": "Neođim"
+   },
+   "atomic_mass": 144.24,
+   "atomic_mass_is_estimate": false,
+   "category": "lanthanide",
+   "period": 6,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Xe] 6s2 4f4",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f4",
+   "shells": [
+    2,
+    8,
+    18,
+    22,
+    8,
+    2
+   ],
+   "mass_number_common": 142,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 7.01,
+   "melting_point_k": 1289.15,
+   "boiling_point_k": 3347.15,
+   "electronegativity_pauling": 1.14,
+   "discovery": {
+    "year": 1925,
+    "ancient": false,
+    "by": "C.F. Aver von Welsbach"
+   },
+   "chemical_properties": {
+    "en": "Reactive lanthanide (rare-earth) metal that typically forms +3 ions and tarnishes in air.",
+    "ko": "주로 +3 이온을 만들고 공기 중에서 변색되는 반응성 있는 란타넘족(희토류) 금속이다.",
+    "vi": "Kim loại họ lantan (đất hiếm) hoạt động, thường tạo ion +3 và bị xỉn trong không khí."
+   }
+  },
+  {
+   "atomic_number": 61,
+   "symbol": "Pm",
+   "name": {
+    "en": "Promethium",
+    "ko": "프로메튬",
+    "vi": "Prometi"
+   },
+   "atomic_mass": 145.0,
+   "atomic_mass_is_estimate": true,
+   "category": "lanthanide",
+   "period": 6,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Xe] 6s2 4f5",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f5",
+   "shells": [
+    2,
+    8,
+    18,
+    23,
+    8,
+    2
+   ],
+   "mass_number_common": 145,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 7.26,
+   "melting_point_k": 1315.15,
+   "boiling_point_k": null,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1945,
+    "ancient": false,
+    "by": "J.A. Marinsky; L.E. Glendenin; C.D. Coryell"
+   },
+   "chemical_properties": {
+    "en": "Radioactive element with no stable isotopes; reactive lanthanide (rare-earth) metal that typically forms +3 ions and tarnishes in air.",
+    "ko": "안정 동위 원소가 없는 방사성 원소이다. 주로 +3 이온을 만들고 공기 중에서 변색되는 반응성 있는 란타넘족(희토류) 금속이다.",
+    "vi": "Nguyên tố phóng xạ, không có đồng vị bền; kim loại họ lantan (đất hiếm) hoạt động, thường tạo ion +3 và bị xỉn trong không khí."
+   }
+  },
+  {
+   "atomic_number": 62,
+   "symbol": "Sm",
+   "name": {
+    "en": "Samarium",
+    "ko": "사마륨",
+    "vi": "Samari"
+   },
+   "atomic_mass": 150.36,
+   "atomic_mass_is_estimate": false,
+   "category": "lanthanide",
+   "period": 6,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Xe] 6s2 4f6",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f6",
+   "shells": [
+    2,
+    8,
+    18,
+    24,
+    8,
+    2
+   ],
+   "mass_number_common": 152,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 7.52,
+   "melting_point_k": 1345.15,
+   "boiling_point_k": 2067.15,
+   "electronegativity_pauling": 1.17,
+   "discovery": {
+    "year": 1879,
+    "ancient": false,
+    "by": "Paul Émile Lecoq de Boisbaudran"
+   },
+   "chemical_properties": {
+    "en": "Reactive lanthanide (rare-earth) metal that typically forms +3 ions and tarnishes in air.",
+    "ko": "주로 +3 이온을 만들고 공기 중에서 변색되는 반응성 있는 란타넘족(희토류) 금속이다.",
+    "vi": "Kim loại họ lantan (đất hiếm) hoạt động, thường tạo ion +3 và bị xỉn trong không khí."
+   }
+  },
+  {
+   "atomic_number": 63,
+   "symbol": "Eu",
+   "name": {
+    "en": "Europium",
+    "ko": "유로퓸",
+    "vi": "Europi"
+   },
+   "atomic_mass": 151.96,
+   "atomic_mass_is_estimate": false,
+   "category": "lanthanide",
+   "period": 6,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Xe] 6s2 4f7",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f7",
+   "shells": [
+    2,
+    8,
+    18,
+    25,
+    8,
+    2
+   ],
+   "mass_number_common": 153,
+   "oxidation_states": [
+    2,
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 5.24,
+   "melting_point_k": 1095.15,
+   "boiling_point_k": 1802.15,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1901,
+    "ancient": false,
+    "by": "Eugène Demarçay"
+   },
+   "chemical_properties": {
+    "en": "Reactive lanthanide (rare-earth) metal that typically forms +3 ions and tarnishes in air.",
+    "ko": "주로 +3 이온을 만들고 공기 중에서 변색되는 반응성 있는 란타넘족(희토류) 금속이다.",
+    "vi": "Kim loại họ lantan (đất hiếm) hoạt động, thường tạo ion +3 và bị xỉn trong không khí."
+   }
+  },
+  {
+   "atomic_number": 64,
+   "symbol": "Gd",
+   "name": {
+    "en": "Gadolinium",
+    "ko": "가돌리늄",
+    "vi": "Gađolini"
+   },
+   "atomic_mass": 157.25,
+   "atomic_mass_is_estimate": false,
+   "category": "lanthanide",
+   "period": 6,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Xe] 6s2 4f7 5d1",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f7 5d1",
+   "shells": [
+    2,
+    8,
+    18,
+    25,
+    9,
+    2
+   ],
+   "mass_number_common": 158,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 7.9,
+   "melting_point_k": 1586.15,
+   "boiling_point_k": 3546.15,
+   "electronegativity_pauling": 1.2,
+   "discovery": {
+    "year": 1880,
+    "ancient": false,
+    "by": "Jean de Marignac"
+   },
+   "chemical_properties": {
+    "en": "Reactive lanthanide (rare-earth) metal that typically forms +3 ions and tarnishes in air.",
+    "ko": "주로 +3 이온을 만들고 공기 중에서 변색되는 반응성 있는 란타넘족(희토류) 금속이다.",
+    "vi": "Kim loại họ lantan (đất hiếm) hoạt động, thường tạo ion +3 và bị xỉn trong không khí."
+   }
+  },
+  {
+   "atomic_number": 65,
+   "symbol": "Tb",
+   "name": {
+    "en": "Terbium",
+    "ko": "터븀",
+    "vi": "Tecbi"
+   },
+   "atomic_mass": 158.93,
+   "atomic_mass_is_estimate": false,
+   "category": "lanthanide",
+   "period": 6,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Xe] 6s2 4f9",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f9",
+   "shells": [
+    2,
+    8,
+    18,
+    27,
+    8,
+    2
+   ],
+   "mass_number_common": 159,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 8.23,
+   "melting_point_k": 1632.15,
+   "boiling_point_k": 3503.15,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1843,
+    "ancient": false,
+    "by": "Carl Mosander"
+   },
+   "chemical_properties": {
+    "en": "Reactive lanthanide (rare-earth) metal that typically forms +3 ions and tarnishes in air.",
+    "ko": "주로 +3 이온을 만들고 공기 중에서 변색되는 반응성 있는 란타넘족(희토류) 금속이다.",
+    "vi": "Kim loại họ lantan (đất hiếm) hoạt động, thường tạo ion +3 và bị xỉn trong không khí."
+   }
+  },
+  {
+   "atomic_number": 66,
+   "symbol": "Dy",
+   "name": {
+    "en": "Dysprosium",
+    "ko": "디스프로슘",
+    "vi": "Đysprosi"
+   },
+   "atomic_mass": 162.5,
+   "atomic_mass_is_estimate": false,
+   "category": "lanthanide",
+   "period": 6,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Xe] 6s2 4f10",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f10",
+   "shells": [
+    2,
+    8,
+    18,
+    28,
+    8,
+    2
+   ],
+   "mass_number_common": 164,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 8.55,
+   "melting_point_k": 1685.15,
+   "boiling_point_k": 2840.15,
+   "electronegativity_pauling": 1.22,
+   "discovery": {
+    "year": 1886,
+    "ancient": false,
+    "by": "Paul Émile Lecoq de Boisbaudran"
+   },
+   "chemical_properties": {
+    "en": "Reactive lanthanide (rare-earth) metal that typically forms +3 ions and tarnishes in air.",
+    "ko": "주로 +3 이온을 만들고 공기 중에서 변색되는 반응성 있는 란타넘족(희토류) 금속이다.",
+    "vi": "Kim loại họ lantan (đất hiếm) hoạt động, thường tạo ion +3 và bị xỉn trong không khí."
+   }
+  },
+  {
+   "atomic_number": 67,
+   "symbol": "Ho",
+   "name": {
+    "en": "Holmium",
+    "ko": "홀뮴",
+    "vi": "Honmi"
+   },
+   "atomic_mass": 164.93,
+   "atomic_mass_is_estimate": false,
+   "category": "lanthanide",
+   "period": 6,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Xe] 6s2 4f11",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f11",
+   "shells": [
+    2,
+    8,
+    18,
+    29,
+    8,
+    2
+   ],
+   "mass_number_common": 165,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 8.8,
+   "melting_point_k": 1745.15,
+   "boiling_point_k": 2973.15,
+   "electronegativity_pauling": 1.23,
+   "discovery": {
+    "year": 1878,
+    "ancient": false,
+    "by": "J.L. Soret"
+   },
+   "chemical_properties": {
+    "en": "Reactive lanthanide (rare-earth) metal that typically forms +3 ions and tarnishes in air.",
+    "ko": "주로 +3 이온을 만들고 공기 중에서 변색되는 반응성 있는 란타넘족(희토류) 금속이다.",
+    "vi": "Kim loại họ lantan (đất hiếm) hoạt động, thường tạo ion +3 và bị xỉn trong không khí."
+   }
+  },
+  {
+   "atomic_number": 68,
+   "symbol": "Er",
+   "name": {
+    "en": "Erbium",
+    "ko": "어븀",
+    "vi": "Ecbi"
+   },
+   "atomic_mass": 167.26,
+   "atomic_mass_is_estimate": false,
+   "category": "lanthanide",
+   "period": 6,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Xe] 6s2 4f12",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f12",
+   "shells": [
+    2,
+    8,
+    18,
+    30,
+    8,
+    2
+   ],
+   "mass_number_common": 166,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 9.07,
+   "melting_point_k": 1802.15,
+   "boiling_point_k": 3141.15,
+   "electronegativity_pauling": 1.24,
+   "discovery": {
+    "year": 1843,
+    "ancient": false,
+    "by": "Carl Mosander"
+   },
+   "chemical_properties": {
+    "en": "Reactive lanthanide (rare-earth) metal that typically forms +3 ions and tarnishes in air.",
+    "ko": "주로 +3 이온을 만들고 공기 중에서 변색되는 반응성 있는 란타넘족(희토류) 금속이다.",
+    "vi": "Kim loại họ lantan (đất hiếm) hoạt động, thường tạo ion +3 và bị xỉn trong không khí."
+   }
+  },
+  {
+   "atomic_number": 69,
+   "symbol": "Tm",
+   "name": {
+    "en": "Thulium",
+    "ko": "툴륨",
+    "vi": "Tuli"
+   },
+   "atomic_mass": 168.93,
+   "atomic_mass_is_estimate": false,
+   "category": "lanthanide",
+   "period": 6,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Xe] 6s2 4f13",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f13",
+   "shells": [
+    2,
+    8,
+    18,
+    31,
+    8,
+    2
+   ],
+   "mass_number_common": 169,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 9.321,
+   "melting_point_k": 1818.15,
+   "boiling_point_k": 2223.15,
+   "electronegativity_pauling": 1.25,
+   "discovery": {
+    "year": 1879,
+    "ancient": false,
+    "by": "Per Theodor Cleve"
+   },
+   "chemical_properties": {
+    "en": "Reactive lanthanide (rare-earth) metal that typically forms +3 ions and tarnishes in air.",
+    "ko": "주로 +3 이온을 만들고 공기 중에서 변색되는 반응성 있는 란타넘족(희토류) 금속이다.",
+    "vi": "Kim loại họ lantan (đất hiếm) hoạt động, thường tạo ion +3 và bị xỉn trong không khí."
+   }
+  },
+  {
+   "atomic_number": 70,
+   "symbol": "Yb",
+   "name": {
+    "en": "Ytterbium",
+    "ko": "이터븀",
+    "vi": "Ytecbi"
+   },
+   "atomic_mass": 173.04,
+   "atomic_mass_is_estimate": false,
+   "category": "lanthanide",
+   "period": 6,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Xe] 6s2 4f14",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    8,
+    2
+   ],
+   "mass_number_common": 174,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 6.9,
+   "melting_point_k": 1097.15,
+   "boiling_point_k": 1469.15,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1878,
+    "ancient": false,
+    "by": "Jean de Marignac"
+   },
+   "chemical_properties": {
+    "en": "Reactive lanthanide (rare-earth) metal that typically forms +3 ions and tarnishes in air.",
+    "ko": "주로 +3 이온을 만들고 공기 중에서 변색되는 반응성 있는 란타넘족(희토류) 금속이다.",
+    "vi": "Kim loại họ lantan (đất hiếm) hoạt động, thường tạo ion +3 và bị xỉn trong không khí."
+   }
+  },
+  {
+   "atomic_number": 71,
+   "symbol": "Lu",
+   "name": {
+    "en": "Lutetium",
+    "ko": "루테튬",
+    "vi": "Luteti"
+   },
+   "atomic_mass": 174.97,
+   "atomic_mass_is_estimate": false,
+   "category": "lanthanide",
+   "period": 6,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Xe] 6s2 4f14 5d1",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d1",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    9,
+    2
+   ],
+   "mass_number_common": 175,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 9.84,
+   "melting_point_k": 1936.15,
+   "boiling_point_k": 3675.15,
+   "electronegativity_pauling": 1.0,
+   "discovery": {
+    "year": 1907,
+    "ancient": false,
+    "by": "Georges Urbain"
+   },
+   "chemical_properties": {
+    "en": "Reactive lanthanide (rare-earth) metal that typically forms +3 ions and tarnishes in air.",
+    "ko": "주로 +3 이온을 만들고 공기 중에서 변색되는 반응성 있는 란타넘족(희토류) 금속이다.",
+    "vi": "Kim loại họ lantan (đất hiếm) hoạt động, thường tạo ion +3 và bị xỉn trong không khí."
+   }
+  },
+  {
+   "atomic_number": 72,
+   "symbol": "Hf",
+   "name": {
+    "en": "Hafnium",
+    "ko": "하프늄",
+    "vi": "Hafini"
+   },
+   "atomic_mass": 178.49,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 6,
+   "group": 4,
+   "block": "d",
+   "electron_configuration": "[Xe] 6s2 4f14 5d2",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    10,
+    2
+   ],
+   "mass_number_common": 180,
+   "oxidation_states": [
+    4
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 13.3,
+   "melting_point_k": 2506.15,
+   "boiling_point_k": 4873.15,
+   "electronegativity_pauling": 1.3,
+   "discovery": {
+    "year": 1923,
+    "ancient": false,
+    "by": "Dirk Coster; Georg von Hevesy"
+   },
+   "chemical_properties": {
+    "en": "Transition metal with variable oxidation states that often forms colored compounds and complexes.",
+    "ko": "다양한 산화수를 가지며 흔히 색을 띤 화합물과 착물을 만드는 전이 금속이다.",
+    "vi": "Kim loại chuyển tiếp có nhiều số oxi hóa, thường tạo hợp chất và phức chất có màu."
+   }
+  },
+  {
+   "atomic_number": 73,
+   "symbol": "Ta",
+   "name": {
+    "en": "Tantalum",
+    "ko": "탄탈럼",
+    "vi": "Tantan"
+   },
+   "atomic_mass": 180.95,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 6,
+   "group": 5,
+   "block": "d",
+   "electron_configuration": "[Xe] 6s2 4f14 5d3",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d3",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    11,
+    2
+   ],
+   "mass_number_common": 181,
+   "oxidation_states": [
+    5
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 16.4,
+   "melting_point_k": 3290.15,
+   "boiling_point_k": 5728.15,
+   "electronegativity_pauling": 1.5,
+   "discovery": {
+    "year": 1802,
+    "ancient": false,
+    "by": "Anders Ekeberg"
+   },
+   "chemical_properties": {
+    "en": "Transition metal with variable oxidation states that often forms colored compounds and complexes.",
+    "ko": "다양한 산화수를 가지며 흔히 색을 띤 화합물과 착물을 만드는 전이 금속이다.",
+    "vi": "Kim loại chuyển tiếp có nhiều số oxi hóa, thường tạo hợp chất và phức chất có màu."
+   }
+  },
+  {
+   "atomic_number": 74,
+   "symbol": "W",
+   "name": {
+    "en": "Tungsten",
+    "ko": "텅스텐",
+    "vi": "Vonfram"
+   },
+   "atomic_mass": 183.84,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 6,
+   "group": 6,
+   "block": "d",
+   "electron_configuration": "[Xe] 6s2 4f14 5d4",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d4",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    12,
+    2
+   ],
+   "mass_number_common": 184,
+   "oxidation_states": [
+    4,
+    6
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 19.3,
+   "melting_point_k": 3687.15,
+   "boiling_point_k": 5828.15,
+   "electronegativity_pauling": 1.7,
+   "discovery": {
+    "year": 1783,
+    "ancient": false,
+    "by": "Fausto; Juan José de Elhuyar"
+   },
+   "chemical_properties": {
+    "en": "Transition metal with variable oxidation states that often forms colored compounds and complexes.",
+    "ko": "다양한 산화수를 가지며 흔히 색을 띤 화합물과 착물을 만드는 전이 금속이다.",
+    "vi": "Kim loại chuyển tiếp có nhiều số oxi hóa, thường tạo hợp chất và phức chất có màu."
+   }
+  },
+  {
+   "atomic_number": 75,
+   "symbol": "Re",
+   "name": {
+    "en": "Rhenium",
+    "ko": "레늄",
+    "vi": "Reni"
+   },
+   "atomic_mass": 186.21,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 6,
+   "group": 7,
+   "block": "d",
+   "electron_configuration": "[Xe] 6s2 4f14 5d5",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d5",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    13,
+    2
+   ],
+   "mass_number_common": 187,
+   "oxidation_states": [
+    4
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 20.8,
+   "melting_point_k": 3458.15,
+   "boiling_point_k": 5863.15,
+   "electronegativity_pauling": 1.9,
+   "discovery": {
+    "year": 1925,
+    "ancient": false,
+    "by": "Walter Noddack; Ida Tacke; Otto Berg"
+   },
+   "chemical_properties": {
+    "en": "Transition metal with variable oxidation states that often forms colored compounds and complexes.",
+    "ko": "다양한 산화수를 가지며 흔히 색을 띤 화합물과 착물을 만드는 전이 금속이다.",
+    "vi": "Kim loại chuyển tiếp có nhiều số oxi hóa, thường tạo hợp chất và phức chất có màu."
+   }
+  },
+  {
+   "atomic_number": 76,
+   "symbol": "Os",
+   "name": {
+    "en": "Osmium",
+    "ko": "오스뮴",
+    "vi": "Osimi"
+   },
+   "atomic_mass": 190.23,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 6,
+   "group": 8,
+   "block": "d",
+   "electron_configuration": "[Xe] 6s2 4f14 5d6",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d6",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    14,
+    2
+   ],
+   "mass_number_common": 192,
+   "oxidation_states": [
+    4
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 22.5872,
+   "melting_point_k": 3306.15,
+   "boiling_point_k": 5281.15,
+   "electronegativity_pauling": 2.2,
+   "discovery": {
+    "year": 1804,
+    "ancient": false,
+    "by": "Smithson Tenant"
+   },
+   "chemical_properties": {
+    "en": "Transition metal with variable oxidation states that often forms colored compounds and complexes.",
+    "ko": "다양한 산화수를 가지며 흔히 색을 띤 화합물과 착물을 만드는 전이 금속이다.",
+    "vi": "Kim loại chuyển tiếp có nhiều số oxi hóa, thường tạo hợp chất và phức chất có màu."
+   }
+  },
+  {
+   "atomic_number": 77,
+   "symbol": "Ir",
+   "name": {
+    "en": "Iridium",
+    "ko": "이리듐",
+    "vi": "Iriđi"
+   },
+   "atomic_mass": 192.22,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 6,
+   "group": 9,
+   "block": "d",
+   "electron_configuration": "[Xe] 6s2 4f14 5d7",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d7",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    15,
+    2
+   ],
+   "mass_number_common": 193,
+   "oxidation_states": [
+    3,
+    4
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 22.5622,
+   "melting_point_k": 2719.15,
+   "boiling_point_k": 4701.15,
+   "electronegativity_pauling": 2.2,
+   "discovery": {
+    "year": 1804,
+    "ancient": false,
+    "by": "S.Tenant; A.F.Fourcory; L.N.Vauquelin; H.V.Collet-Descoltils"
+   },
+   "chemical_properties": {
+    "en": "Transition metal with variable oxidation states that often forms colored compounds and complexes.",
+    "ko": "다양한 산화수를 가지며 흔히 색을 띤 화합물과 착물을 만드는 전이 금속이다.",
+    "vi": "Kim loại chuyển tiếp có nhiều số oxi hóa, thường tạo hợp chất và phức chất có màu."
+   }
+  },
+  {
+   "atomic_number": 78,
+   "symbol": "Pt",
+   "name": {
+    "en": "Platinum",
+    "ko": "백금",
+    "vi": "Platin"
+   },
+   "atomic_mass": 195.08,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 6,
+   "group": 10,
+   "block": "d",
+   "electron_configuration": "[Xe] 6s1 4f14 5d9",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s1 4f14 5d9",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    17,
+    1
+   ],
+   "mass_number_common": 195,
+   "oxidation_states": [
+    2,
+    4
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 21.5,
+   "melting_point_k": 2041.35,
+   "boiling_point_k": 4098.15,
+   "electronegativity_pauling": 2.2,
+   "discovery": {
+    "year": 1735,
+    "ancient": false,
+    "by": "Julius Scaliger"
+   },
+   "chemical_properties": {
+    "en": "Transition metal with variable oxidation states that often forms colored compounds and complexes.",
+    "ko": "다양한 산화수를 가지며 흔히 색을 띤 화합물과 착물을 만드는 전이 금속이다.",
+    "vi": "Kim loại chuyển tiếp có nhiều số oxi hóa, thường tạo hợp chất và phức chất có màu."
+   }
+  },
+  {
+   "atomic_number": 79,
+   "symbol": "Au",
+   "name": {
+    "en": "Gold",
+    "ko": "금",
+    "vi": "Vàng"
+   },
+   "atomic_mass": 196.97,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 6,
+   "group": 11,
+   "block": "d",
+   "electron_configuration": "[Xe] 6s1 4f14 5d10",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s1 4f14 5d10",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    1
+   ],
+   "mass_number_common": 197,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 19.3,
+   "melting_point_k": 1337.33,
+   "boiling_point_k": 3109.15,
+   "electronegativity_pauling": 2.4,
+   "discovery": {
+    "year": null,
+    "ancient": true,
+    "by": null
+   },
+   "chemical_properties": {
+    "en": "Very unreactive noble metal that does not tarnish; dissolves only in aqua regia.",
+    "ko": "변색되지 않는 매우 안정한 귀금속으로, 왕수에만 녹는다.",
+    "vi": "Kim loại quý rất kém hoạt động, không bị xỉn; chỉ tan trong nước cường toan."
+   }
+  },
+  {
+   "atomic_number": 80,
+   "symbol": "Hg",
+   "name": {
+    "en": "Mercury",
+    "ko": "수은",
+    "vi": "Thủy ngân"
+   },
+   "atomic_mass": 200.59,
+   "atomic_mass_is_estimate": false,
+   "category": "transition_metal",
+   "period": 6,
+   "group": 12,
+   "block": "d",
+   "electron_configuration": "[Xe] 6s2 4f14 5d10",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    2
+   ],
+   "mass_number_common": 202,
+   "oxidation_states": [
+    1,
+    2
+   ],
+   "phase_stp": "liquid",
+   "density_g_cm3": 13.5336,
+   "melting_point_k": 234.32,
+   "boiling_point_k": 629.77,
+   "electronegativity_pauling": 1.9,
+   "discovery": {
+    "year": null,
+    "ancient": true,
+    "by": null
+   },
+   "chemical_properties": {
+    "en": "Only metal that is liquid at room temperature; its vapor and compounds are toxic.",
+    "ko": "상온에서 액체인 유일한 금속으로, 증기와 화합물은 독성이 있다.",
+    "vi": "Kim loại duy nhất ở thể lỏng ở nhiệt độ phòng; hơi và hợp chất của nó độc."
+   }
+  },
+  {
+   "atomic_number": 81,
+   "symbol": "Tl",
+   "name": {
+    "en": "Thallium",
+    "ko": "탈륨",
+    "vi": "Tali"
+   },
+   "atomic_mass": 204.38,
+   "atomic_mass_is_estimate": false,
+   "category": "post_transition_metal",
+   "period": 6,
+   "group": 13,
+   "block": "p",
+   "electron_configuration": "[Xe] 6s2 4f14 5d10 6p1",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p1",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    3
+   ],
+   "mass_number_common": 205,
+   "oxidation_states": [
+    1,
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 11.8,
+   "melting_point_k": 577.15,
+   "boiling_point_k": 1746.15,
+   "electronegativity_pauling": 1.8,
+   "discovery": {
+    "year": 1861,
+    "ancient": false,
+    "by": "Sir William Crookes"
+   },
+   "chemical_properties": {
+    "en": "Relatively soft metal with low melting point whose oxides are often amphoteric.",
+    "ko": "녹는점이 비교적 낮고 무른 금속으로, 산화물은 흔히 양쪽성을 띤다.",
+    "vi": "Kim loại tương đối mềm, nhiệt độ nóng chảy thấp, oxit thường lưỡng tính."
+   }
+  },
+  {
+   "atomic_number": 82,
+   "symbol": "Pb",
+   "name": {
+    "en": "Lead",
+    "ko": "납",
+    "vi": "Chì"
+   },
+   "atomic_mass": 207.2,
+   "atomic_mass_is_estimate": false,
+   "category": "post_transition_metal",
+   "period": 6,
+   "group": 14,
+   "block": "p",
+   "electron_configuration": "[Xe] 6s2 4f14 5d10 6p2",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    4
+   ],
+   "mass_number_common": 208,
+   "oxidation_states": [
+    2,
+    4
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 11.3,
+   "melting_point_k": 600.61,
+   "boiling_point_k": 2022.15,
+   "electronegativity_pauling": 1.8,
+   "discovery": {
+    "year": null,
+    "ancient": true,
+    "by": null
+   },
+   "chemical_properties": {
+    "en": "Dense, soft metal resistant to corrosion; toxic to humans.",
+    "ko": "부식에 강한 밀도가 크고 무른 금속으로, 사람에게 유독하다.",
+    "vi": "Kim loại nặng, mềm, chống ăn mòn; độc đối với con người."
+   }
+  },
+  {
+   "atomic_number": 83,
+   "symbol": "Bi",
+   "name": {
+    "en": "Bismuth",
+    "ko": "비스무트",
+    "vi": "Bitmut"
+   },
+   "atomic_mass": 208.98,
+   "atomic_mass_is_estimate": false,
+   "category": "post_transition_metal",
+   "period": 6,
+   "group": 15,
+   "block": "p",
+   "electron_configuration": "[Xe] 6s2 4f14 5d10 6p3",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p3",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    5
+   ],
+   "mass_number_common": 209,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 9.79,
+   "melting_point_k": 544.55,
+   "boiling_point_k": 1837.15,
+   "electronegativity_pauling": 1.9,
+   "discovery": {
+    "year": null,
+    "ancient": true,
+    "by": null
+   },
+   "chemical_properties": {
+    "en": "Relatively soft metal with low melting point whose oxides are often amphoteric.",
+    "ko": "녹는점이 비교적 낮고 무른 금속으로, 산화물은 흔히 양쪽성을 띤다.",
+    "vi": "Kim loại tương đối mềm, nhiệt độ nóng chảy thấp, oxit thường lưỡng tính."
+   }
+  },
+  {
+   "atomic_number": 84,
+   "symbol": "Po",
+   "name": {
+    "en": "Polonium",
+    "ko": "폴로늄",
+    "vi": "Poloni"
+   },
+   "atomic_mass": 209.0,
+   "atomic_mass_is_estimate": true,
+   "category": "post_transition_metal",
+   "period": 6,
+   "group": 16,
+   "block": "p",
+   "electron_configuration": "[Xe] 6s2 4f14 5d10 6p4",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p4",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    6
+   ],
+   "mass_number_common": 209,
+   "oxidation_states": [
+    -2,
+    2,
+    4
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 9.2,
+   "melting_point_k": 527.15,
+   "boiling_point_k": 1235.15,
+   "electronegativity_pauling": 2.0,
+   "discovery": {
+    "year": 1898,
+    "ancient": false,
+    "by": "Pierre; Marie Curie"
+   },
+   "chemical_properties": {
+    "en": "Radioactive element with no stable isotopes; relatively soft metal with low melting point whose oxides are often amphoteric.",
+    "ko": "안정 동위 원소가 없는 방사성 원소이다. 녹는점이 비교적 낮고 무른 금속으로, 산화물은 흔히 양쪽성을 띤다.",
+    "vi": "Nguyên tố phóng xạ, không có đồng vị bền; kim loại tương đối mềm, nhiệt độ nóng chảy thấp, oxit thường lưỡng tính."
+   }
+  },
+  {
+   "atomic_number": 85,
+   "symbol": "At",
+   "name": {
+    "en": "Astatine",
+    "ko": "아스타틴",
+    "vi": "Atatin"
+   },
+   "atomic_mass": 210.0,
+   "atomic_mass_is_estimate": true,
+   "category": "halogen",
+   "period": 6,
+   "group": 17,
+   "block": "p",
+   "electron_configuration": "[Xe] 6s2 4f14 5d10 6p5",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p5",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    7
+   ],
+   "mass_number_common": 210,
+   "oxidation_states": [
+    -1,
+    1
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 7.0,
+   "melting_point_k": 575.15,
+   "boiling_point_k": null,
+   "electronegativity_pauling": 2.2,
+   "discovery": {
+    "year": 1940,
+    "ancient": false,
+    "by": "D.R.Corson; K.R.MacKenzie; E.Segré"
+   },
+   "chemical_properties": {
+    "en": "Radioactive element with no stable isotopes; reactive halogen that gains one electron to form halide (−1) salts with metals.",
+    "ko": "안정 동위 원소가 없는 방사성 원소이다. 전자 하나를 얻어 금속과 할로젠화물(−1) 염을 만드는 반응성 있는 할로젠이다.",
+    "vi": "Nguyên tố phóng xạ, không có đồng vị bền; halogen hoạt động, nhận một electron tạo muối halogenua (−1) với kim loại."
+   }
+  },
+  {
+   "atomic_number": 86,
+   "symbol": "Rn",
+   "name": {
+    "en": "Radon",
+    "ko": "라돈",
+    "vi": "Rađon"
+   },
+   "atomic_mass": 222.0,
+   "atomic_mass_is_estimate": true,
+   "category": "noble_gas",
+   "period": 6,
+   "group": 18,
+   "block": "p",
+   "electron_configuration": "[Xe] 6s2 4f14 5d10 6p6",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    8
+   ],
+   "mass_number_common": 222,
+   "oxidation_states": [],
+   "phase_stp": "gas",
+   "density_g_cm3": 0.009074,
+   "melting_point_k": 202.15,
+   "boiling_point_k": 211.45,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1898,
+    "ancient": false,
+    "by": "Fredrich Ernst Dorn"
+   },
+   "chemical_properties": {
+    "en": "Radioactive element with no stable isotopes; very unreactive noble gas with a full valence shell; forms few or no compounds.",
+    "ko": "안정 동위 원소가 없는 방사성 원소이다. 원자가 껍질이 채워져 매우 안정한 비활성 기체로, 화합물을 거의 만들지 않는다.",
+    "vi": "Nguyên tố phóng xạ, không có đồng vị bền; khí hiếm rất kém hoạt động do lớp vỏ hóa trị bão hòa; hầu như không tạo hợp chất."
+   }
+  },
+  {
+   "atomic_number": 87,
+   "symbol": "Fr",
+   "name": {
+    "en": "Francium",
+    "ko": "프랑슘",
+    "vi": "Franxi"
+   },
+   "atomic_mass": 223.0,
+   "atomic_mass_is_estimate": true,
+   "category": "alkali_metal",
+   "period": 7,
+   "group": 1,
+   "block": "s",
+   "electron_configuration": "[Rn] 7s1",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s1",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    8,
+    1
+   ],
+   "mass_number_common": 223,
+   "oxidation_states": [
+    1
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 1.87,
+   "melting_point_k": 294.15,
+   "boiling_point_k": null,
+   "electronegativity_pauling": 0.7,
+   "discovery": {
+    "year": 1939,
+    "ancient": false,
+    "by": "Marguerite Derey"
+   },
+   "chemical_properties": {
+    "en": "Radioactive element with no stable isotopes; soft, highly reactive alkali metal that reacts vigorously with water to form a hydroxide and hydrogen gas.",
+    "ko": "안정 동위 원소가 없는 방사성 원소이다. 무르고 반응성이 매우 큰 알칼리 금속으로, 물과 격렬히 반응하여 수산화물과 수소 기체를 만든다.",
+    "vi": "Nguyên tố phóng xạ, không có đồng vị bền; kim loại kiềm mềm, rất hoạt động, phản ứng mạnh với nước tạo hiđroxit và khí hiđro."
+   }
+  },
+  {
+   "atomic_number": 88,
+   "symbol": "Ra",
+   "name": {
+    "en": "Radium",
+    "ko": "라듐",
+    "vi": "Rađi"
+   },
+   "atomic_mass": 226.0,
+   "atomic_mass_is_estimate": true,
+   "category": "alkaline_earth_metal",
+   "period": 7,
+   "group": 2,
+   "block": "s",
+   "electron_configuration": "[Rn] 7s2",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    8,
+    2
+   ],
+   "mass_number_common": 226,
+   "oxidation_states": [
+    2
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 5.0,
+   "melting_point_k": 969.15,
+   "boiling_point_k": null,
+   "electronegativity_pauling": 0.9,
+   "discovery": {
+    "year": 1898,
+    "ancient": false,
+    "by": "Pierre; Marie Curie"
+   },
+   "chemical_properties": {
+    "en": "Radioactive element with no stable isotopes; reactive alkaline earth metal that forms +2 ions and basic oxides.",
+    "ko": "안정 동위 원소가 없는 방사성 원소이다. +2 이온과 염기성 산화물을 만드는 반응성 있는 알칼리 토금속이다.",
+    "vi": "Nguyên tố phóng xạ, không có đồng vị bền; kim loại kiềm thổ hoạt động, tạo ion +2 và oxit bazơ."
+   }
+  },
+  {
+   "atomic_number": 89,
+   "symbol": "Ac",
+   "name": {
+    "en": "Actinium",
+    "ko": "악티늄",
+    "vi": "Actini"
+   },
+   "atomic_mass": 227.0,
+   "atomic_mass_is_estimate": true,
+   "category": "actinide",
+   "period": 7,
+   "group": null,
+   "block": "d",
+   "electron_configuration": "[Rn] 7s2 6d1",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 6d1",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    9,
+    2
+   ],
+   "mass_number_common": 227,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 10.0,
+   "melting_point_k": 1323.15,
+   "boiling_point_k": 3473.15,
+   "electronegativity_pauling": 1.1,
+   "discovery": {
+    "year": 1899,
+    "ancient": false,
+    "by": "André Debierne"
+   },
+   "chemical_properties": {
+    "en": "Radioactive actinide metal; handle only under strict radiation safety controls.",
+    "ko": "방사성 악티늄족 금속으로, 엄격한 방사선 안전 관리 하에서만 다룬다.",
+    "vi": "Kim loại họ actini có tính phóng xạ; chỉ được xử lý dưới kiểm soát an toàn bức xạ nghiêm ngặt."
+   }
+  },
+  {
+   "atomic_number": 90,
+   "symbol": "Th",
+   "name": {
+    "en": "Thorium",
+    "ko": "토륨",
+    "vi": "Thori"
+   },
+   "atomic_mass": 232.04,
+   "atomic_mass_is_estimate": false,
+   "category": "actinide",
+   "period": 7,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Rn] 7s2 6d2",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 6d2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    10,
+    2
+   ],
+   "mass_number_common": 232,
+   "oxidation_states": [
+    4
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 11.7,
+   "melting_point_k": 2023.15,
+   "boiling_point_k": 5058.15,
+   "electronegativity_pauling": 1.3,
+   "discovery": {
+    "year": 1828,
+    "ancient": false,
+    "by": "Jöns Berzelius"
+   },
+   "chemical_properties": {
+    "en": "Radioactive actinide metal; handle only under strict radiation safety controls.",
+    "ko": "방사성 악티늄족 금속으로, 엄격한 방사선 안전 관리 하에서만 다룬다.",
+    "vi": "Kim loại họ actini có tính phóng xạ; chỉ được xử lý dưới kiểm soát an toàn bức xạ nghiêm ngặt."
+   }
+  },
+  {
+   "atomic_number": 91,
+   "symbol": "Pa",
+   "name": {
+    "en": "Protactinium",
+    "ko": "프로트악티늄",
+    "vi": "Protactini"
+   },
+   "atomic_mass": 231.04,
+   "atomic_mass_is_estimate": false,
+   "category": "actinide",
+   "period": 7,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Rn] 7s2 5f2 6d1",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f2 6d1",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    20,
+    9,
+    2
+   ],
+   "mass_number_common": 231,
+   "oxidation_states": [
+    5
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 15.4,
+   "melting_point_k": 1845.15,
+   "boiling_point_k": null,
+   "electronegativity_pauling": 1.5,
+   "discovery": {
+    "year": 1917,
+    "ancient": false,
+    "by": "Fredrich Soddy; John Cranston; Otto Hahn; Lise Meitner"
+   },
+   "chemical_properties": {
+    "en": "Radioactive actinide metal; handle only under strict radiation safety controls.",
+    "ko": "방사성 악티늄족 금속으로, 엄격한 방사선 안전 관리 하에서만 다룬다.",
+    "vi": "Kim loại họ actini có tính phóng xạ; chỉ được xử lý dưới kiểm soát an toàn bức xạ nghiêm ngặt."
+   }
+  },
+  {
+   "atomic_number": 92,
+   "symbol": "U",
+   "name": {
+    "en": "Uranium",
+    "ko": "우라늄",
+    "vi": "Urani"
+   },
+   "atomic_mass": 238.03,
+   "atomic_mass_is_estimate": false,
+   "category": "actinide",
+   "period": 7,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Rn] 7s2 5f3 6d1",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f3 6d1",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    21,
+    9,
+    2
+   ],
+   "mass_number_common": 238,
+   "oxidation_states": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 19.1,
+   "melting_point_k": 1408.15,
+   "boiling_point_k": 4404.15,
+   "electronegativity_pauling": 1.7,
+   "discovery": {
+    "year": 1789,
+    "ancient": false,
+    "by": "Martin Klaproth"
+   },
+   "chemical_properties": {
+    "en": "Dense radioactive metal; uranium-235 undergoes nuclear fission and is used as nuclear fuel.",
+    "ko": "밀도가 큰 방사성 금속으로, 우라늄-235는 핵분열을 하여 핵연료로 쓰인다.",
+    "vi": "Kim loại phóng xạ nặng; urani-235 phân hạch hạt nhân, dùng làm nhiên liệu hạt nhân."
+   }
+  },
+  {
+   "atomic_number": 93,
+   "symbol": "Np",
+   "name": {
+    "en": "Neptunium",
+    "ko": "넵투늄",
+    "vi": "Neptuni"
+   },
+   "atomic_mass": 237.0,
+   "atomic_mass_is_estimate": true,
+   "category": "actinide",
+   "period": 7,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Rn] 7s2 5f4 6d1",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f4 6d1",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    22,
+    9,
+    2
+   ],
+   "mass_number_common": 237,
+   "oxidation_states": [
+    5
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 20.2,
+   "melting_point_k": 917.15,
+   "boiling_point_k": null,
+   "electronegativity_pauling": 1.3,
+   "discovery": {
+    "year": 1940,
+    "ancient": false,
+    "by": "E.M. McMillan; P.H. Abelson"
+   },
+   "chemical_properties": {
+    "en": "Radioactive actinide metal; handle only under strict radiation safety controls.",
+    "ko": "방사성 악티늄족 금속으로, 엄격한 방사선 안전 관리 하에서만 다룬다.",
+    "vi": "Kim loại họ actini có tính phóng xạ; chỉ được xử lý dưới kiểm soát an toàn bức xạ nghiêm ngặt."
+   }
+  },
+  {
+   "atomic_number": 94,
+   "symbol": "Pu",
+   "name": {
+    "en": "Plutonium",
+    "ko": "플루토늄",
+    "vi": "Plutoni"
+   },
+   "atomic_mass": 244.0,
+   "atomic_mass_is_estimate": true,
+   "category": "actinide",
+   "period": 7,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Rn] 7s2 5f6",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f6",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    24,
+    8,
+    2
+   ],
+   "mass_number_common": 244,
+   "oxidation_states": [
+    4
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 19.7,
+   "melting_point_k": 913.15,
+   "boiling_point_k": 3501.15,
+   "electronegativity_pauling": 1.3,
+   "discovery": {
+    "year": 1940,
+    "ancient": false,
+    "by": "G.T.Seaborg; J.W.Kennedy; E.M.McMillan; A.C.Wohl"
+   },
+   "chemical_properties": {
+    "en": "Radioactive actinide metal; handle only under strict radiation safety controls.",
+    "ko": "방사성 악티늄족 금속으로, 엄격한 방사선 안전 관리 하에서만 다룬다.",
+    "vi": "Kim loại họ actini có tính phóng xạ; chỉ được xử lý dưới kiểm soát an toàn bức xạ nghiêm ngặt."
+   }
+  },
+  {
+   "atomic_number": 95,
+   "symbol": "Am",
+   "name": {
+    "en": "Americium",
+    "ko": "아메리슘",
+    "vi": "Americi"
+   },
+   "atomic_mass": 243.0,
+   "atomic_mass_is_estimate": true,
+   "category": "actinide",
+   "period": 7,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Rn] 7s2 5f7",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f7",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    25,
+    8,
+    2
+   ],
+   "mass_number_common": 243,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 12.0,
+   "melting_point_k": 1449.15,
+   "boiling_point_k": null,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1945,
+    "ancient": false,
+    "by": "G.T.Seaborg; R.A.James; L.O.Morgan; A.Ghiorso"
+   },
+   "chemical_properties": {
+    "en": "Radioactive actinide metal; handle only under strict radiation safety controls.",
+    "ko": "방사성 악티늄족 금속으로, 엄격한 방사선 안전 관리 하에서만 다룬다.",
+    "vi": "Kim loại họ actini có tính phóng xạ; chỉ được xử lý dưới kiểm soát an toàn bức xạ nghiêm ngặt."
+   }
+  },
+  {
+   "atomic_number": 96,
+   "symbol": "Cm",
+   "name": {
+    "en": "Curium",
+    "ko": "퀴륨",
+    "vi": "Curi"
+   },
+   "atomic_mass": 247.0,
+   "atomic_mass_is_estimate": true,
+   "category": "actinide",
+   "period": 7,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Rn] 7s2 5f7 6d1",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f7 6d1",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    25,
+    9,
+    2
+   ],
+   "mass_number_common": 247,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 13.51,
+   "melting_point_k": 1618.15,
+   "boiling_point_k": null,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1944,
+    "ancient": false,
+    "by": "G.T.Seaborg; R.A.James; A.Ghiorso"
+   },
+   "chemical_properties": {
+    "en": "Radioactive actinide metal; handle only under strict radiation safety controls.",
+    "ko": "방사성 악티늄족 금속으로, 엄격한 방사선 안전 관리 하에서만 다룬다.",
+    "vi": "Kim loại họ actini có tính phóng xạ; chỉ được xử lý dưới kiểm soát an toàn bức xạ nghiêm ngặt."
+   }
+  },
+  {
+   "atomic_number": 97,
+   "symbol": "Bk",
+   "name": {
+    "en": "Berkelium",
+    "ko": "버클륨",
+    "vi": "Beckeli"
+   },
+   "atomic_mass": 247.0,
+   "atomic_mass_is_estimate": true,
+   "category": "actinide",
+   "period": 7,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Rn] 7s2 5f9",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f9",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    27,
+    8,
+    2
+   ],
+   "mass_number_common": 247,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 14.78,
+   "melting_point_k": 1259.15,
+   "boiling_point_k": null,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1949,
+    "ancient": false,
+    "by": "G.T.Seaborg; S.G.Tompson; A.Ghiorso"
+   },
+   "chemical_properties": {
+    "en": "Radioactive actinide metal; handle only under strict radiation safety controls.",
+    "ko": "방사성 악티늄족 금속으로, 엄격한 방사선 안전 관리 하에서만 다룬다.",
+    "vi": "Kim loại họ actini có tính phóng xạ; chỉ được xử lý dưới kiểm soát an toàn bức xạ nghiêm ngặt."
+   }
+  },
+  {
+   "atomic_number": 98,
+   "symbol": "Cf",
+   "name": {
+    "en": "Californium",
+    "ko": "캘리포늄",
+    "vi": "Californi"
+   },
+   "atomic_mass": 251.0,
+   "atomic_mass_is_estimate": true,
+   "category": "actinide",
+   "period": 7,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Rn] 7s2 5f10",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f10",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    28,
+    8,
+    2
+   ],
+   "mass_number_common": 251,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 15.1,
+   "melting_point_k": 1173.15,
+   "boiling_point_k": null,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1950,
+    "ancient": false,
+    "by": "G.T.Seaborg; S.G.Tompson; A.Ghiorso; K.Street Jr."
+   },
+   "chemical_properties": {
+    "en": "Radioactive actinide metal; handle only under strict radiation safety controls.",
+    "ko": "방사성 악티늄족 금속으로, 엄격한 방사선 안전 관리 하에서만 다룬다.",
+    "vi": "Kim loại họ actini có tính phóng xạ; chỉ được xử lý dưới kiểm soát an toàn bức xạ nghiêm ngặt."
+   }
+  },
+  {
+   "atomic_number": 99,
+   "symbol": "Es",
+   "name": {
+    "en": "Einsteinium",
+    "ko": "아인슈타이늄",
+    "vi": "Einsteini"
+   },
+   "atomic_mass": 252.0,
+   "atomic_mass_is_estimate": true,
+   "category": "actinide",
+   "period": 7,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Rn] 7s2 5f11",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f11",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    29,
+    8,
+    2
+   ],
+   "mass_number_common": 252,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "solid",
+   "density_g_cm3": 8.84,
+   "melting_point_k": 1133.15,
+   "boiling_point_k": null,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1952,
+    "ancient": false,
+    "by": "Argonne; Los Alamos; U of Calif"
+   },
+   "chemical_properties": {
+    "en": "Radioactive actinide metal; handle only under strict radiation safety controls.",
+    "ko": "방사성 악티늄족 금속으로, 엄격한 방사선 안전 관리 하에서만 다룬다.",
+    "vi": "Kim loại họ actini có tính phóng xạ; chỉ được xử lý dưới kiểm soát an toàn bức xạ nghiêm ngặt."
+   }
+  },
+  {
+   "atomic_number": 100,
+   "symbol": "Fm",
+   "name": {
+    "en": "Fermium",
+    "ko": "페르뮴",
+    "vi": "Fermi"
+   },
+   "atomic_mass": 257.0,
+   "atomic_mass_is_estimate": true,
+   "category": "actinide",
+   "period": 7,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Rn] 7s2 5f12",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f12",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    30,
+    8,
+    2
+   ],
+   "mass_number_common": 257,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "unknown",
+   "density_g_cm3": null,
+   "melting_point_k": null,
+   "boiling_point_k": null,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1953,
+    "ancient": false,
+    "by": "Argonne; Los Alamos; U of Calif"
+   },
+   "chemical_properties": {
+    "en": "Synthetic, extremely short-lived element; its chemistry is largely unknown.",
+    "ko": "인공적으로 합성된 매우 수명이 짧은 원소로, 화학적 성질은 대부분 알려져 있지 않다.",
+    "vi": "Nguyên tố nhân tạo, tồn tại cực ngắn; tính chất hóa học phần lớn chưa được biết."
+   }
+  },
+  {
+   "atomic_number": 101,
+   "symbol": "Md",
+   "name": {
+    "en": "Mendelevium",
+    "ko": "멘델레븀",
+    "vi": "Menđelevi"
+   },
+   "atomic_mass": 258.0,
+   "atomic_mass_is_estimate": true,
+   "category": "actinide",
+   "period": 7,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Rn] 7s2 5f13",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f13",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    31,
+    8,
+    2
+   ],
+   "mass_number_common": 258,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "unknown",
+   "density_g_cm3": null,
+   "melting_point_k": null,
+   "boiling_point_k": null,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1955,
+    "ancient": false,
+    "by": "G.T.Seaborg; S.G.Tompson; A.Ghiorso; K.Street Jr."
+   },
+   "chemical_properties": {
+    "en": "Synthetic, extremely short-lived element; its chemistry is largely unknown.",
+    "ko": "인공적으로 합성된 매우 수명이 짧은 원소로, 화학적 성질은 대부분 알려져 있지 않다.",
+    "vi": "Nguyên tố nhân tạo, tồn tại cực ngắn; tính chất hóa học phần lớn chưa được biết."
+   }
+  },
+  {
+   "atomic_number": 102,
+   "symbol": "No",
+   "name": {
+    "en": "Nobelium",
+    "ko": "노벨륨",
+    "vi": "Nobeli"
+   },
+   "atomic_mass": 259.0,
+   "atomic_mass_is_estimate": true,
+   "category": "actinide",
+   "period": 7,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Rn] 7s2 5f14",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f14",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    8,
+    2
+   ],
+   "mass_number_common": 259,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "unknown",
+   "density_g_cm3": null,
+   "melting_point_k": null,
+   "boiling_point_k": null,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1957,
+    "ancient": false,
+    "by": "Nobel Institute for Physics"
+   },
+   "chemical_properties": {
+    "en": "Synthetic, extremely short-lived element; its chemistry is largely unknown.",
+    "ko": "인공적으로 합성된 매우 수명이 짧은 원소로, 화학적 성질은 대부분 알려져 있지 않다.",
+    "vi": "Nguyên tố nhân tạo, tồn tại cực ngắn; tính chất hóa học phần lớn chưa được biết."
+   }
+  },
+  {
+   "atomic_number": 103,
+   "symbol": "Lr",
+   "name": {
+    "en": "Lawrencium",
+    "ko": "로렌슘",
+    "vi": "Lawrenci"
+   },
+   "atomic_mass": 266.0,
+   "atomic_mass_is_estimate": true,
+   "category": "actinide",
+   "period": 7,
+   "group": null,
+   "block": "f",
+   "electron_configuration": "[Rn] 7s2 5f14 7p1",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f14 7p1",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    8,
+    3
+   ],
+   "mass_number_common": 266,
+   "oxidation_states": [
+    3
+   ],
+   "phase_stp": "unknown",
+   "density_g_cm3": null,
+   "melting_point_k": null,
+   "boiling_point_k": null,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1961,
+    "ancient": false,
+    "by": "A.Ghiorso; T.Sikkeland; A.E.Larsh; R.M.Latimer"
+   },
+   "chemical_properties": {
+    "en": "Synthetic, extremely short-lived element; its chemistry is largely unknown.",
+    "ko": "인공적으로 합성된 매우 수명이 짧은 원소로, 화학적 성질은 대부분 알려져 있지 않다.",
+    "vi": "Nguyên tố nhân tạo, tồn tại cực ngắn; tính chất hóa học phần lớn chưa được biết."
+   }
+  },
+  {
+   "atomic_number": 104,
+   "symbol": "Rf",
+   "name": {
+    "en": "Rutherfordium",
+    "ko": "러더포듐",
+    "vi": "Rutherfordi"
+   },
+   "atomic_mass": 267.0,
+   "atomic_mass_is_estimate": true,
+   "category": "transition_metal",
+   "period": 7,
+   "group": 4,
+   "block": "d",
+   "electron_configuration": "[Rn] 7s2 5f14 6d2",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f14 6d2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    10,
+    2
+   ],
+   "mass_number_common": 267,
+   "oxidation_states": [
+    4
+   ],
+   "phase_stp": "unknown",
+   "density_g_cm3": null,
+   "melting_point_k": null,
+   "boiling_point_k": null,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1969,
+    "ancient": false,
+    "by": "A. Ghiorso; et al"
+   },
+   "chemical_properties": {
+    "en": "Synthetic, extremely short-lived element; its chemistry is largely unknown.",
+    "ko": "인공적으로 합성된 매우 수명이 짧은 원소로, 화학적 성질은 대부분 알려져 있지 않다.",
+    "vi": "Nguyên tố nhân tạo, tồn tại cực ngắn; tính chất hóa học phần lớn chưa được biết."
+   }
+  },
+  {
+   "atomic_number": 105,
+   "symbol": "Db",
+   "name": {
+    "en": "Dubnium",
+    "ko": "더브늄",
+    "vi": "Dubni"
+   },
+   "atomic_mass": 268.0,
+   "atomic_mass_is_estimate": true,
+   "category": "transition_metal",
+   "period": 7,
+   "group": 5,
+   "block": "d",
+   "electron_configuration": "[Rn] 7s2 5f14 6d3",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f14 6d3",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    11,
+    2
+   ],
+   "mass_number_common": 268,
+   "oxidation_states": [],
+   "phase_stp": "unknown",
+   "density_g_cm3": null,
+   "melting_point_k": null,
+   "boiling_point_k": null,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1970,
+    "ancient": false,
+    "by": "A. Ghiorso; et al"
+   },
+   "chemical_properties": {
+    "en": "Synthetic, extremely short-lived element; its chemistry is largely unknown.",
+    "ko": "인공적으로 합성된 매우 수명이 짧은 원소로, 화학적 성질은 대부분 알려져 있지 않다.",
+    "vi": "Nguyên tố nhân tạo, tồn tại cực ngắn; tính chất hóa học phần lớn chưa được biết."
+   }
+  },
+  {
+   "atomic_number": 106,
+   "symbol": "Sg",
+   "name": {
+    "en": "Seaborgium",
+    "ko": "시보귬",
+    "vi": "Seaborgi"
+   },
+   "atomic_mass": 269.0,
+   "atomic_mass_is_estimate": true,
+   "category": "transition_metal",
+   "period": 7,
+   "group": 6,
+   "block": "d",
+   "electron_configuration": "[Rn] 7s2 5f14 6d4",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f14 6d4",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    12,
+    2
+   ],
+   "mass_number_common": 269,
+   "oxidation_states": [],
+   "phase_stp": "unknown",
+   "density_g_cm3": null,
+   "melting_point_k": null,
+   "boiling_point_k": null,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1974,
+    "ancient": false,
+    "by": "Soviet Nuclear Research/ U. of Cal at Berkeley"
+   },
+   "chemical_properties": {
+    "en": "Synthetic, extremely short-lived element; its chemistry is largely unknown.",
+    "ko": "인공적으로 합성된 매우 수명이 짧은 원소로, 화학적 성질은 대부분 알려져 있지 않다.",
+    "vi": "Nguyên tố nhân tạo, tồn tại cực ngắn; tính chất hóa học phần lớn chưa được biết."
+   }
+  },
+  {
+   "atomic_number": 107,
+   "symbol": "Bh",
+   "name": {
+    "en": "Bohrium",
+    "ko": "보륨",
+    "vi": "Bohri"
+   },
+   "atomic_mass": 270.0,
+   "atomic_mass_is_estimate": true,
+   "category": "transition_metal",
+   "period": 7,
+   "group": 7,
+   "block": "d",
+   "electron_configuration": "[Rn] 7s2 5f14 6d5",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f14 6d5",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    13,
+    2
+   ],
+   "mass_number_common": 270,
+   "oxidation_states": [],
+   "phase_stp": "unknown",
+   "density_g_cm3": null,
+   "melting_point_k": null,
+   "boiling_point_k": null,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1976,
+    "ancient": false,
+    "by": "Heavy Ion Research Laboratory (HIRL)"
+   },
+   "chemical_properties": {
+    "en": "Synthetic, extremely short-lived element; its chemistry is largely unknown.",
+    "ko": "인공적으로 합성된 매우 수명이 짧은 원소로, 화학적 성질은 대부분 알려져 있지 않다.",
+    "vi": "Nguyên tố nhân tạo, tồn tại cực ngắn; tính chất hóa học phần lớn chưa được biết."
+   }
+  },
+  {
+   "atomic_number": 108,
+   "symbol": "Hs",
+   "name": {
+    "en": "Hassium",
+    "ko": "하슘",
+    "vi": "Hassi"
+   },
+   "atomic_mass": 269.0,
+   "atomic_mass_is_estimate": true,
+   "category": "transition_metal",
+   "period": 7,
+   "group": 8,
+   "block": "d",
+   "electron_configuration": "[Rn] 7s2 5f14 6d6",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f14 6d6",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    14,
+    2
+   ],
+   "mass_number_common": 269,
+   "oxidation_states": [],
+   "phase_stp": "unknown",
+   "density_g_cm3": null,
+   "melting_point_k": null,
+   "boiling_point_k": null,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1984,
+    "ancient": false,
+    "by": "Heavy Ion Research Laboratory (HIRL)"
+   },
+   "chemical_properties": {
+    "en": "Synthetic, extremely short-lived element; its chemistry is largely unknown.",
+    "ko": "인공적으로 합성된 매우 수명이 짧은 원소로, 화학적 성질은 대부분 알려져 있지 않다.",
+    "vi": "Nguyên tố nhân tạo, tồn tại cực ngắn; tính chất hóa học phần lớn chưa được biết."
+   }
+  },
+  {
+   "atomic_number": 109,
+   "symbol": "Mt",
+   "name": {
+    "en": "Meitnerium",
+    "ko": "마이트너륨",
+    "vi": "Meitneri"
+   },
+   "atomic_mass": 278.0,
+   "atomic_mass_is_estimate": true,
+   "category": "transition_metal",
+   "period": 7,
+   "group": 9,
+   "block": "d",
+   "electron_configuration": "[Rn] 7s2 5f14 6d7",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f14 6d7",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    15,
+    2
+   ],
+   "mass_number_common": 278,
+   "oxidation_states": [],
+   "phase_stp": "unknown",
+   "density_g_cm3": null,
+   "melting_point_k": null,
+   "boiling_point_k": null,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1982,
+    "ancient": false,
+    "by": "Heavy Ion Research Laboratory (HIRL)"
+   },
+   "chemical_properties": {
+    "en": "Synthetic, extremely short-lived element; its chemistry is largely unknown.",
+    "ko": "인공적으로 합성된 매우 수명이 짧은 원소로, 화학적 성질은 대부분 알려져 있지 않다.",
+    "vi": "Nguyên tố nhân tạo, tồn tại cực ngắn; tính chất hóa học phần lớn chưa được biết."
+   }
+  },
+  {
+   "atomic_number": 110,
+   "symbol": "Ds",
+   "name": {
+    "en": "Darmstadtium",
+    "ko": "다름슈타튬",
+    "vi": "Darmstadti"
+   },
+   "atomic_mass": 281.0,
+   "atomic_mass_is_estimate": true,
+   "category": "transition_metal",
+   "period": 7,
+   "group": 10,
+   "block": "d",
+   "electron_configuration": "[Rn] 7s1 5f14 6d9",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s1 5f14 6d9",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    17,
+    1
+   ],
+   "mass_number_common": 281,
+   "oxidation_states": [],
+   "phase_stp": "unknown",
+   "density_g_cm3": null,
+   "melting_point_k": null,
+   "boiling_point_k": null,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1994,
+    "ancient": false,
+    "by": "Heavy Ion Research Laboratory (HIRL)"
+   },
+   "chemical_properties": {
+    "en": "Synthetic, extremely short-lived element; its chemistry is largely unknown.",
+    "ko": "인공적으로 합성된 매우 수명이 짧은 원소로, 화학적 성질은 대부분 알려져 있지 않다.",
+    "vi": "Nguyên tố nhân tạo, tồn tại cực ngắn; tính chất hóa học phần lớn chưa được biết."
+   }
+  },
+  {
+   "atomic_number": 111,
+   "symbol": "Rg",
+   "name": {
+    "en": "Roentgenium",
+    "ko": "뢴트게늄",
+    "vi": "Roentgeni"
+   },
+   "atomic_mass": 282.0,
+   "atomic_mass_is_estimate": true,
+   "category": "transition_metal",
+   "period": 7,
+   "group": 11,
+   "block": "d",
+   "electron_configuration": "[Rn] 7s1 5f14 6d10",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s1 5f14 6d10",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    18,
+    1
+   ],
+   "mass_number_common": 282,
+   "oxidation_states": [],
+   "phase_stp": "unknown",
+   "density_g_cm3": null,
+   "melting_point_k": null,
+   "boiling_point_k": null,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1994,
+    "ancient": false,
+    "by": "Heavy Ion Research Laboratory (HIRL)"
+   },
+   "chemical_properties": {
+    "en": "Synthetic, extremely short-lived element; its chemistry is largely unknown.",
+    "ko": "인공적으로 합성된 매우 수명이 짧은 원소로, 화학적 성질은 대부분 알려져 있지 않다.",
+    "vi": "Nguyên tố nhân tạo, tồn tại cực ngắn; tính chất hóa học phần lớn chưa được biết."
+   }
+  },
+  {
+   "atomic_number": 112,
+   "symbol": "Cn",
+   "name": {
+    "en": "Copernicium",
+    "ko": "코페르니슘",
+    "vi": "Copernixi"
+   },
+   "atomic_mass": 285.0,
+   "atomic_mass_is_estimate": true,
+   "category": "transition_metal",
+   "period": 7,
+   "group": 12,
+   "block": "d",
+   "electron_configuration": "[Rn] 7s2 5f14 6d10",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f14 6d10",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    18,
+    2
+   ],
+   "mass_number_common": 285,
+   "oxidation_states": [],
+   "phase_stp": "unknown",
+   "density_g_cm3": null,
+   "melting_point_k": null,
+   "boiling_point_k": null,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1996,
+    "ancient": false,
+    "by": "GSI Helmholtz Centre for Heavy Ion Research"
+   },
+   "chemical_properties": {
+    "en": "Synthetic, extremely short-lived element; its chemistry is largely unknown.",
+    "ko": "인공적으로 합성된 매우 수명이 짧은 원소로, 화학적 성질은 대부분 알려져 있지 않다.",
+    "vi": "Nguyên tố nhân tạo, tồn tại cực ngắn; tính chất hóa học phần lớn chưa được biết."
+   }
+  },
+  {
+   "atomic_number": 113,
+   "symbol": "Nh",
+   "name": {
+    "en": "Nihonium",
+    "ko": "니호늄",
+    "vi": "Nihoni"
+   },
+   "atomic_mass": 286.0,
+   "atomic_mass_is_estimate": true,
+   "category": "post_transition_metal",
+   "period": 7,
+   "group": 13,
+   "block": "p",
+   "electron_configuration": "[Rn] 7s2 5f14 6d10 7p1",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f14 6d10 7p1",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    18,
+    3
+   ],
+   "mass_number_common": 286,
+   "oxidation_states": [],
+   "phase_stp": "unknown",
+   "density_g_cm3": null,
+   "melting_point_k": null,
+   "boiling_point_k": null,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 2015,
+    "ancient": false,
+    "by": "RIKEN"
+   },
+   "chemical_properties": {
+    "en": "Synthetic, extremely short-lived element; its chemistry is largely unknown.",
+    "ko": "인공적으로 합성된 매우 수명이 짧은 원소로, 화학적 성질은 대부분 알려져 있지 않다.",
+    "vi": "Nguyên tố nhân tạo, tồn tại cực ngắn; tính chất hóa học phần lớn chưa được biết."
+   }
+  },
+  {
+   "atomic_number": 114,
+   "symbol": "Fl",
+   "name": {
+    "en": "Flerovium",
+    "ko": "플레로븀",
+    "vi": "Flerovi"
+   },
+   "atomic_mass": 289.0,
+   "atomic_mass_is_estimate": true,
+   "category": "post_transition_metal",
+   "period": 7,
+   "group": 14,
+   "block": "p",
+   "electron_configuration": "[Rn] 7s2 5f14 6d10 7p2",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f14 6d10 7p2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    18,
+    4
+   ],
+   "mass_number_common": 289,
+   "oxidation_states": [],
+   "phase_stp": "unknown",
+   "density_g_cm3": null,
+   "melting_point_k": null,
+   "boiling_point_k": null,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 1998,
+    "ancient": false,
+    "by": "Joint Institute for Nuclear Research"
+   },
+   "chemical_properties": {
+    "en": "Synthetic, extremely short-lived element; its chemistry is largely unknown.",
+    "ko": "인공적으로 합성된 매우 수명이 짧은 원소로, 화학적 성질은 대부분 알려져 있지 않다.",
+    "vi": "Nguyên tố nhân tạo, tồn tại cực ngắn; tính chất hóa học phần lớn chưa được biết."
+   }
+  },
+  {
+   "atomic_number": 115,
+   "symbol": "Mc",
+   "name": {
+    "en": "Moscovium",
+    "ko": "모스코븀",
+    "vi": "Moscovi"
+   },
+   "atomic_mass": 290.0,
+   "atomic_mass_is_estimate": true,
+   "category": "post_transition_metal",
+   "period": 7,
+   "group": 15,
+   "block": "p",
+   "electron_configuration": "[Rn] 7s2 5f14 6d10 7p3",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f14 6d10 7p3",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    18,
+    5
+   ],
+   "mass_number_common": 290,
+   "oxidation_states": [],
+   "phase_stp": "unknown",
+   "density_g_cm3": null,
+   "melting_point_k": null,
+   "boiling_point_k": null,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 2003,
+    "ancient": false,
+    "by": "Joint Institute for Nuclear Research"
+   },
+   "chemical_properties": {
+    "en": "Synthetic, extremely short-lived element; its chemistry is largely unknown.",
+    "ko": "인공적으로 합성된 매우 수명이 짧은 원소로, 화학적 성질은 대부분 알려져 있지 않다.",
+    "vi": "Nguyên tố nhân tạo, tồn tại cực ngắn; tính chất hóa học phần lớn chưa được biết."
+   }
+  },
+  {
+   "atomic_number": 116,
+   "symbol": "Lv",
+   "name": {
+    "en": "Livermorium",
+    "ko": "리버모륨",
+    "vi": "Livermori"
+   },
+   "atomic_mass": 293.0,
+   "atomic_mass_is_estimate": true,
+   "category": "post_transition_metal",
+   "period": 7,
+   "group": 16,
+   "block": "p",
+   "electron_configuration": "[Rn] 7s2 5f14 6d10 7p4",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f14 6d10 7p4",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    18,
+    6
+   ],
+   "mass_number_common": 293,
+   "oxidation_states": [],
+   "phase_stp": "unknown",
+   "density_g_cm3": null,
+   "melting_point_k": null,
+   "boiling_point_k": null,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 2000,
+    "ancient": false,
+    "by": "Lawrence Livermore National Laboratory"
+   },
+   "chemical_properties": {
+    "en": "Synthetic, extremely short-lived element; its chemistry is largely unknown.",
+    "ko": "인공적으로 합성된 매우 수명이 짧은 원소로, 화학적 성질은 대부분 알려져 있지 않다.",
+    "vi": "Nguyên tố nhân tạo, tồn tại cực ngắn; tính chất hóa học phần lớn chưa được biết."
+   }
+  },
+  {
+   "atomic_number": 117,
+   "symbol": "Ts",
+   "name": {
+    "en": "Tennessine",
+    "ko": "테네신",
+    "vi": "Tennessin"
+   },
+   "atomic_mass": 294.0,
+   "atomic_mass_is_estimate": true,
+   "category": "halogen",
+   "period": 7,
+   "group": 17,
+   "block": "p",
+   "electron_configuration": "[Rn] 7s2 5f14 6d10 7p5",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f14 6d10 7p5",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    18,
+    7
+   ],
+   "mass_number_common": 294,
+   "oxidation_states": [],
+   "phase_stp": "unknown",
+   "density_g_cm3": null,
+   "melting_point_k": null,
+   "boiling_point_k": null,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 2010,
+    "ancient": false,
+    "by": "Joint Institute for Nuclear Research/Oak Ridge National Laboratory"
+   },
+   "chemical_properties": {
+    "en": "Synthetic, extremely short-lived element; its chemistry is largely unknown.",
+    "ko": "인공적으로 합성된 매우 수명이 짧은 원소로, 화학적 성질은 대부분 알려져 있지 않다.",
+    "vi": "Nguyên tố nhân tạo, tồn tại cực ngắn; tính chất hóa học phần lớn chưa được biết."
+   }
+  },
+  {
+   "atomic_number": 118,
+   "symbol": "Og",
+   "name": {
+    "en": "Oganesson",
+    "ko": "오가네손",
+    "vi": "Oganesson"
+   },
+   "atomic_mass": 294.0,
+   "atomic_mass_is_estimate": true,
+   "category": "noble_gas",
+   "period": 7,
+   "group": 18,
+   "block": "p",
+   "electron_configuration": "[Rn] 7s2 5f14 6d10 7p6",
+   "electron_configuration_full": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f14 6d10 7p6",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    18,
+    8
+   ],
+   "mass_number_common": 294,
+   "oxidation_states": [],
+   "phase_stp": "unknown",
+   "density_g_cm3": null,
+   "melting_point_k": null,
+   "boiling_point_k": null,
+   "electronegativity_pauling": null,
+   "discovery": {
+    "year": 2002,
+    "ancient": false,
+    "by": "Joint Institute for Nuclear Research"
+   },
+   "chemical_properties": {
+    "en": "Synthetic, extremely short-lived element; its chemistry is largely unknown.",
+    "ko": "인공적으로 합성된 매우 수명이 짧은 원소로, 화학적 성질은 대부분 알려져 있지 않다.",
+    "vi": "Nguyên tố nhân tạo, tồn tại cực ngắn; tính chất hóa học phần lớn chưa được biết."
+   }
+  }
+ ]
+}

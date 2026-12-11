@@ -1,0 +1,2423 @@
+{
+ "version": "1.0",
+ "questions": [
+  {
+   "id": "q_atom_001",
+   "topic": "atomic_structure",
+   "level": "middle_school",
+   "difficulty": "easy",
+   "type": "multiple_choice",
+   "question": {
+    "en": "Which particle in an atom has a positive charge?",
+    "ko": "원자에서 양(+)전하를 띠는 입자는 무엇인가요?",
+    "vi": "Hạt nào trong nguyên tử mang điện tích dương?"
+   },
+   "options": {
+    "en": [
+     "Electron",
+     "Neutron",
+     "Proton",
+     "Photon"
+    ],
+    "ko": [
+     "전자",
+     "중성자",
+     "양성자",
+     "광자"
+    ],
+    "vi": [
+     "Electron",
+     "Nơtron",
+     "Proton",
+     "Photon"
+    ]
+   },
+   "answer_index": 2,
+   "explanation": {
+    "en": "Protons carry a positive charge, electrons a negative charge, and neutrons no charge.",
+    "ko": "양성자는 양전하, 전자는 음전하를 띠고 중성자는 전하가 없습니다.",
+    "vi": "Proton mang điện dương, electron mang điện âm, nơtron không mang điện."
+   },
+   "misconception_tag": "confuses_proton_with_electron_charge"
+  },
+  {
+   "id": "q_atom_002",
+   "topic": "atomic_structure",
+   "level": "middle_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "How many neutrons are in an atom of sodium-23 (atomic number 11)?",
+    "ko": "나트륨-23(원자 번호 11) 원자에는 중성자가 몇 개 있나요?",
+    "vi": "Nguyên tử natri-23 (số hiệu nguyên tử 11) có bao nhiêu nơtron?"
+   },
+   "options": {
+    "en": [
+     "12",
+     "11",
+     "23",
+     "34"
+    ],
+    "ko": [
+     "12",
+     "11",
+     "23",
+     "34"
+    ],
+    "vi": [
+     "12",
+     "11",
+     "23",
+     "34"
+    ]
+   },
+   "answer_index": 0,
+   "explanation": {
+    "en": "Neutrons = mass number - atomic number = 23 - 11 = 12.",
+    "ko": "중성자 수 = 질량수 - 원자 번호 = 23 - 11 = 12입니다.",
+    "vi": "Số nơtron = số khối - số hiệu nguyên tử = 23 - 11 = 12."
+   },
+   "misconception_tag": "uses_mass_number_as_neutron_count"
+  },
+  {
+   "id": "q_atom_003",
+   "topic": "atomic_structure",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "Carbon-12 and carbon-14 are isotopes. What is different between them?",
+    "ko": "탄소-12와 탄소-14는 동위 원소입니다. 둘 사이에 다른 것은 무엇인가요?",
+    "vi": "Cacbon-12 và cacbon-14 là đồng vị. Chúng khác nhau ở điểm nào?"
+   },
+   "options": {
+    "en": [
+     "Number of protons",
+     "Number of electrons in the neutral atom",
+     "Atomic number",
+     "Number of neutrons"
+    ],
+    "ko": [
+     "양성자 수",
+     "중성 원자의 전자 수",
+     "원자 번호",
+     "중성자 수"
+    ],
+    "vi": [
+     "Số proton",
+     "Số electron của nguyên tử trung hòa",
+     "Số hiệu nguyên tử",
+     "Số nơtron"
+    ]
+   },
+   "answer_index": 3,
+   "explanation": {
+    "en": "Isotopes have the same number of protons (same element) but different numbers of neutrons: C-12 has 6 neutrons and C-14 has 8.",
+    "ko": "동위 원소는 양성자 수(같은 원소)는 같고 중성자 수가 다릅니다. C-12는 중성자 6개, C-14는 8개입니다.",
+    "vi": "Đồng vị có cùng số proton (cùng nguyên tố) nhưng khác số nơtron: C-12 có 6 nơtron, C-14 có 8 nơtron."
+   },
+   "misconception_tag": "thinks_isotopes_differ_in_protons"
+  },
+  {
+   "id": "q_atom_004",
+   "topic": "atomic_structure",
+   "level": "high_school",
+   "difficulty": "hard",
+   "type": "multiple_choice",
+   "question": {
+    "en": "How many electrons does the Mg²⁺ ion have? (Mg: Z = 12)",
+    "ko": "Mg²⁺ 이온의 전자 수는 몇 개인가요? (Mg: Z = 12)",
+    "vi": "Ion Mg²⁺ có bao nhiêu electron? (Mg: Z = 12)"
+   },
+   "options": {
+    "en": [
+     "12",
+     "10",
+     "14",
+     "2"
+    ],
+    "ko": [
+     "12",
+     "10",
+     "14",
+     "2"
+    ],
+    "vi": [
+     "12",
+     "10",
+     "14",
+     "2"
+    ]
+   },
+   "answer_index": 1,
+   "explanation": {
+    "en": "Mg has 12 electrons when neutral; a 2+ charge means it lost 2 electrons, leaving 10. The proton count stays 12.",
+    "ko": "중성 Mg는 전자가 12개이고, 2+ 전하는 전자 2개를 잃었다는 뜻이므로 10개가 남습니다. 양성자 수는 12개 그대로입니다.",
+    "vi": "Mg trung hòa có 12 electron; điện tích 2+ nghĩa là đã mất 2 electron, còn 10. Số proton vẫn là 12."
+   },
+   "misconception_tag": "thinks_ions_change_protons"
+  },
+  {
+   "id": "q_atom_005",
+   "topic": "atomic_structure",
+   "level": "university",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "Why is the standard atomic weight of chlorine (35.45) not a whole number?",
+    "ko": "염소의 표준 원자량(35.45)이 정수가 아닌 이유는 무엇인가요?",
+    "vi": "Vì sao nguyên tử khối chuẩn của clo (35,45) không phải là số nguyên?"
+   },
+   "options": {
+    "en": [
+     "Chlorine atoms contain half a neutron",
+     "Electrons contribute about 0.45 u",
+     "It is an abundance-weighted average of Cl-35 and Cl-37",
+     "It is rounded incorrectly on most tables"
+    ],
+    "ko": [
+     "염소 원자에 중성자가 반 개 있어서",
+     "전자가 약 0.45 u를 기여해서",
+     "Cl-35와 Cl-37의 존재비 가중 평균이어서",
+     "대부분의 표에서 잘못 반올림되어서"
+    ],
+    "vi": [
+     "Nguyên tử clo chứa nửa nơtron",
+     "Electron đóng góp khoảng 0,45 u",
+     "Đó là trung bình theo độ phổ biến của Cl-35 và Cl-37",
+     "Hầu hết các bảng làm tròn sai"
+    ]
+   },
+   "answer_index": 2,
+   "explanation": {
+    "en": "Natural chlorine is about 76% Cl-35 and 24% Cl-37; the weighted average of their masses is about 35.45.",
+    "ko": "자연의 염소는 약 76%가 Cl-35, 24%가 Cl-37이며, 두 질량의 가중 평균이 약 35.45입니다.",
+    "vi": "Clo tự nhiên gồm khoảng 76% Cl-35 và 24% Cl-37; trung bình có trọng số của khối lượng chúng là khoảng 35,45."
+   },
+   "misconception_tag": "assumes_atomic_mass_is_integer"
+  },
+  {
+   "id": "q_pt_001",
+   "topic": "periodic_table",
+   "level": "middle_school",
+   "difficulty": "easy",
+   "type": "multiple_choice",
+   "question": {
+    "en": "What are the vertical columns of the periodic table called?",
+    "ko": "주기율표의 세로줄을 무엇이라고 하나요?",
+    "vi": "Các cột dọc của bảng tuần hoàn được gọi là gì?"
+   },
+   "options": {
+    "en": [
+     "Periods",
+     "Groups",
+     "Shells",
+     "Blocks"
+    ],
+    "ko": [
+     "주기",
+     "족",
+     "껍질",
+     "구역"
+    ],
+    "vi": [
+     "Chu kì",
+     "Nhóm",
+     "Lớp",
+     "Khối"
+    ]
+   },
+   "answer_index": 1,
+   "explanation": {
+    "en": "Columns are groups; rows are periods.",
+    "ko": "세로줄은 족, 가로줄은 주기입니다.",
+    "vi": "Cột dọc là nhóm; hàng ngang là chu kì."
+   },
+   "misconception_tag": "confuses_groups_and_periods"
+  },
+  {
+   "id": "q_pt_002",
+   "topic": "periodic_table",
+   "level": "middle_school",
+   "difficulty": "easy",
+   "type": "multiple_choice",
+   "question": {
+    "en": "The modern periodic table is arranged in order of increasing...",
+    "ko": "현대 주기율표는 무엇이 커지는 순서로 배열되어 있나요?",
+    "vi": "Bảng tuần hoàn hiện đại được sắp xếp theo chiều tăng dần của..."
+   },
+   "options": {
+    "en": [
+     "atomic mass",
+     "number of neutrons",
+     "density",
+     "atomic number"
+    ],
+    "ko": [
+     "원자량",
+     "중성자 수",
+     "밀도",
+     "원자 번호"
+    ],
+    "vi": [
+     "nguyên tử khối",
+     "số nơtron",
+     "khối lượng riêng",
+     "số hiệu nguyên tử"
+    ]
+   },
+   "answer_index": 3,
+   "explanation": {
+    "en": "Elements are ordered by atomic number (number of protons). Te (127.60) comes before I (126.90) even though it is heavier.",
+    "ko": "원소는 원자 번호(양성자 수) 순으로 배열됩니다. Te(127.60)는 I(126.90)보다 무겁지만 앞에 옵니다.",
+    "vi": "Các nguyên tố được sắp xếp theo số hiệu nguyên tử (số proton). Te (127,60) đứng trước I (126,90) dù nặng hơn."
+   },
+   "misconception_tag": "thinks_table_ordered_by_mass"
+  },
+  {
+   "id": "q_pt_003",
+   "topic": "periodic_table",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "Which atom has the smallest atomic radius?",
+    "ko": "원자 반지름이 가장 작은 원자는 무엇인가요?",
+    "vi": "Nguyên tử nào có bán kính nhỏ nhất?"
+   },
+   "options": {
+    "en": [
+     "Cl",
+     "Na",
+     "Mg",
+     "Al"
+    ],
+    "ko": [
+     "Cl",
+     "Na",
+     "Mg",
+     "Al"
+    ],
+    "vi": [
+     "Cl",
+     "Na",
+     "Mg",
+     "Al"
+    ]
+   },
+   "answer_index": 0,
+   "explanation": {
+    "en": "Across period 3, nuclear charge increases while electrons enter the same shell, so the radius decreases: Na > Mg > Al > Cl.",
+    "ko": "3주기에서 오른쪽으로 갈수록 핵전하는 커지고 전자는 같은 껍질에 들어가므로 반지름이 작아집니다: Na > Mg > Al > Cl.",
+    "vi": "Trong chu kì 3, điện tích hạt nhân tăng trong khi electron vào cùng một lớp nên bán kính giảm: Na > Mg > Al > Cl."
+   },
+   "misconception_tag": "thinks_more_electrons_means_larger_atom_across_period"
+  },
+  {
+   "id": "q_pt_004",
+   "topic": "periodic_table",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "Which element has chemical properties most similar to sodium?",
+    "ko": "나트륨과 화학적 성질이 가장 비슷한 원소는 무엇인가요?",
+    "vi": "Nguyên tố nào có tính chất hóa học giống natri nhất?"
+   },
+   "options": {
+    "en": [
+     "Magnesium",
+     "Neon",
+     "Potassium",
+     "Chlorine"
+    ],
+    "ko": [
+     "마그네슘",
+     "네온",
+     "칼륨",
+     "염소"
+    ],
+    "vi": [
+     "Magie",
+     "Neon",
+     "Kali",
+     "Clo"
+    ]
+   },
+   "answer_index": 2,
+   "explanation": {
+    "en": "Potassium is in group 1 with sodium; both have one valence electron. Elements next to each other in a period are not necessarily similar.",
+    "ko": "칼륨은 나트륨과 같은 1족으로 원자가 전자가 1개입니다. 같은 주기에서 옆에 있다고 성질이 비슷한 것은 아닙니다.",
+    "vi": "Kali cùng nhóm 1 với natri; cả hai có một electron hóa trị. Các nguyên tố cạnh nhau trong chu kì không nhất thiết giống nhau."
+   },
+   "misconception_tag": "ignores_valence_electron_similarity"
+  },
+  {
+   "id": "q_pt_005",
+   "topic": "periodic_table",
+   "level": "university",
+   "difficulty": "hard",
+   "type": "multiple_choice",
+   "question": {
+    "en": "Why is the first ionization energy of oxygen lower than that of nitrogen?",
+    "ko": "산소의 제1 이온화 에너지가 질소보다 낮은 이유는 무엇인가요?",
+    "vi": "Vì sao năng lượng ion hóa thứ nhất của oxi thấp hơn của nitơ?"
+   },
+   "options": {
+    "en": [
+     "Oxygen has a smaller nuclear charge",
+     "Oxygen's fourth 2p electron is paired, and electron-electron repulsion makes it easier to remove",
+     "Oxygen's valence electron is in the 3s subshell",
+     "Oxygen has a larger atomic radius than nitrogen"
+    ],
+    "ko": [
+     "산소의 핵전하가 더 작아서",
+     "산소의 네 번째 2p 전자는 짝을 이루어 전자 간 반발 때문에 떼어 내기 쉬워서",
+     "산소의 원자가 전자가 3s 부껍질에 있어서",
+     "산소의 원자 반지름이 질소보다 커서"
+    ],
+    "vi": [
+     "Oxi có điện tích hạt nhân nhỏ hơn",
+     "Electron 2p thứ tư của oxi bị ghép đôi, lực đẩy electron-electron làm nó dễ bị tách hơn",
+     "Electron hóa trị của oxi ở phân lớp 3s",
+     "Oxi có bán kính nguyên tử lớn hơn nitơ"
+    ]
+   },
+   "answer_index": 1,
+   "explanation": {
+    "en": "N (2p³) has three unpaired 2p electrons; in O (2p⁴) one orbital holds a pair, and the extra repulsion lowers the energy needed to remove one electron.",
+    "ko": "N(2p³)은 2p 전자 3개가 모두 홀전자이지만, O(2p⁴)는 한 오비탈에 전자쌍이 있어 추가 반발로 전자를 떼어 내는 데 필요한 에너지가 낮아집니다.",
+    "vi": "N (2p³) có ba electron 2p độc thân; ở O (2p⁴) một orbital chứa cặp electron, lực đẩy thêm làm giảm năng lượng cần để tách một electron."
+   },
+   "misconception_tag": "applies_trend_without_exceptions"
+  },
+  {
+   "id": "q_ec_001",
+   "topic": "electron_configuration",
+   "level": "middle_school",
+   "difficulty": "easy",
+   "type": "multiple_choice",
+   "question": {
+    "en": "How are the 11 electrons of sodium arranged in shells?",
+    "ko": "나트륨의 전자 11개는 껍질에 어떻게 배치되나요?",
+    "vi": "11 electron của natri được sắp xếp vào các lớp như thế nào?"
+   },
+   "options": {
+    "en": [
+     "2, 8, 1",
+     "2, 9",
+     "8, 3",
+     "2, 2, 7"
+    ],
+    "ko": [
+     "2, 8, 1",
+     "2, 9",
+     "8, 3",
+     "2, 2, 7"
+    ],
+    "vi": [
+     "2, 8, 1",
+     "2, 9",
+     "8, 3",
+     "2, 2, 7"
+    ]
+   },
+   "answer_index": 0,
+   "explanation": {
+    "en": "The first shell holds 2 and the second holds 8, leaving 1 electron in the third shell.",
+    "ko": "첫 번째 껍질에 2개, 두 번째 껍질에 8개가 들어가고 남은 1개가 세 번째 껍질에 들어갑니다.",
+    "vi": "Lớp thứ nhất chứa 2, lớp thứ hai chứa 8, còn 1 electron ở lớp thứ ba."
+   },
+   "misconception_tag": "wrong_shell_capacity"
+  },
+  {
+   "id": "q_ec_002",
+   "topic": "electron_configuration",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "What is the ground-state electron configuration of chlorine (Z = 17)?",
+    "ko": "염소(Z = 17)의 바닥상태 전자 배치는 무엇인가요?",
+    "vi": "Cấu hình electron ở trạng thái cơ bản của clo (Z = 17) là gì?"
+   },
+   "options": {
+    "en": [
+     "1s² 2s² 2p⁶ 3s² 3p⁶",
+     "1s² 2s² 2p⁸ 3s² 3p³",
+     "1s² 2s² 2p⁶ 3p⁷",
+     "1s² 2s² 2p⁶ 3s² 3p⁵"
+    ],
+    "ko": [
+     "1s² 2s² 2p⁶ 3s² 3p⁶",
+     "1s² 2s² 2p⁸ 3s² 3p³",
+     "1s² 2s² 2p⁶ 3p⁷",
+     "1s² 2s² 2p⁶ 3s² 3p⁵"
+    ],
+    "vi": [
+     "1s² 2s² 2p⁶ 3s² 3p⁶",
+     "1s² 2s² 2p⁸ 3s² 3p³",
+     "1s² 2s² 2p⁶ 3p⁷",
+     "1s² 2s² 2p⁶ 3s² 3p⁵"
+    ]
+   },
+   "answer_index": 3,
+   "explanation": {
+    "en": "2 + 2 + 6 + 2 + 5 = 17. A p subshell holds at most 6 electrons, and 3s fills before 3p.",
+    "ko": "2 + 2 + 6 + 2 + 5 = 17입니다. p 부껍질은 최대 6개를 수용하고, 3s가 3p보다 먼저 채워집니다.",
+    "vi": "2 + 2 + 6 + 2 + 5 = 17. Phân lớp p chứa tối đa 6 electron, và 3s được điền trước 3p."
+   },
+   "misconception_tag": "miscounts_subshell_electrons"
+  },
+  {
+   "id": "q_ec_003",
+   "topic": "electron_configuration",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "How many unpaired electrons does a ground-state nitrogen atom (1s² 2s² 2p³) have?",
+    "ko": "바닥상태 질소 원자(1s² 2s² 2p³)의 홀전자는 몇 개인가요?",
+    "vi": "Nguyên tử nitơ ở trạng thái cơ bản (1s² 2s² 2p³) có bao nhiêu electron độc thân?"
+   },
+   "options": {
+    "en": [
+     "1",
+     "3",
+     "5",
+     "0"
+    ],
+    "ko": [
+     "1",
+     "3",
+     "5",
+     "0"
+    ],
+    "vi": [
+     "1",
+     "3",
+     "5",
+     "0"
+    ]
+   },
+   "answer_index": 1,
+   "explanation": {
+    "en": "By Hund's rule the three 2p electrons occupy three separate 2p orbitals with parallel spins, so there are 3 unpaired electrons.",
+    "ko": "훈트 규칙에 따라 2p 전자 3개는 서로 다른 2p 오비탈 3개에 스핀이 평행하게 들어가므로 홀전자는 3개입니다.",
+    "vi": "Theo quy tắc Hund, ba electron 2p chiếm ba orbital 2p riêng biệt với spin song song, nên có 3 electron độc thân."
+   },
+   "misconception_tag": "pairs_electrons_before_hund"
+  },
+  {
+   "id": "q_ec_004",
+   "topic": "electron_configuration",
+   "level": "university",
+   "difficulty": "hard",
+   "type": "multiple_choice",
+   "question": {
+    "en": "What is the electron configuration of Fe²⁺ (Fe: Z = 26, [Ar] 3d⁶ 4s²)?",
+    "ko": "Fe²⁺의 전자 배치는 무엇인가요? (Fe: Z = 26, [Ar] 3d⁶ 4s²)",
+    "vi": "Cấu hình electron của Fe²⁺ là gì? (Fe: Z = 26, [Ar] 3d⁶ 4s²)"
+   },
+   "options": {
+    "en": [
+     "[Ar] 3d⁴ 4s²",
+     "[Ar] 3d⁵ 4s¹",
+     "[Ar] 3d⁶",
+     "[Ar] 3d⁸"
+    ],
+    "ko": [
+     "[Ar] 3d⁴ 4s²",
+     "[Ar] 3d⁵ 4s¹",
+     "[Ar] 3d⁶",
+     "[Ar] 3d⁸"
+    ],
+    "vi": [
+     "[Ar] 3d⁴ 4s²",
+     "[Ar] 3d⁵ 4s¹",
+     "[Ar] 3d⁶",
+     "[Ar] 3d⁸"
+    ]
+   },
+   "answer_index": 2,
+   "explanation": {
+    "en": "When transition metals form cations, the 4s electrons are removed first, so Fe²⁺ is [Ar] 3d⁶.",
+    "ko": "전이 금속이 양이온이 될 때는 4s 전자가 먼저 제거되므로 Fe²⁺는 [Ar] 3d⁶입니다.",
+    "vi": "Khi kim loại chuyển tiếp tạo cation, electron 4s bị tách trước, nên Fe²⁺ là [Ar] 3d⁶."
+   },
+   "misconception_tag": "removes_3d_before_4s"
+  },
+  {
+   "id": "q_bond_001",
+   "topic": "chemical_bonding",
+   "level": "middle_school",
+   "difficulty": "easy",
+   "type": "multiple_choice",
+   "question": {
+    "en": "Which substance contains ionic bonds?",
+    "ko": "이온 결합을 가진 물질은 무엇인가요?",
+    "vi": "Chất nào có liên kết ion?"
+   },
+   "options": {
+    "en": [
+     "H₂O",
+     "NaCl",
+     "CH₄",
+     "O₂"
+    ],
+    "ko": [
+     "H₂O",
+     "NaCl",
+     "CH₄",
+     "O₂"
+    ],
+    "vi": [
+     "H₂O",
+     "NaCl",
+     "CH₄",
+     "O₂"
+    ]
+   },
+   "answer_index": 1,
+   "explanation": {
+    "en": "NaCl is formed from a metal (Na) and a nonmetal (Cl) that transfer an electron to form Na⁺ and Cl⁻. The others share electrons (covalent).",
+    "ko": "NaCl은 금속(Na)과 비금속(Cl)이 전자를 주고받아 Na⁺와 Cl⁻를 만든 것입니다. 나머지는 전자를 공유합니다(공유 결합).",
+    "vi": "NaCl tạo từ kim loại (Na) và phi kim (Cl) trao đổi electron tạo Na⁺ và Cl⁻. Các chất còn lại dùng chung electron (cộng hóa trị)."
+   },
+   "misconception_tag": "confuses_ionic_and_covalent"
+  },
+  {
+   "id": "q_bond_002",
+   "topic": "chemical_bonding",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "Which bond is the most polar?",
+    "ko": "다음 중 극성이 가장 큰 결합은 무엇인가요?",
+    "vi": "Liên kết nào phân cực nhất?"
+   },
+   "options": {
+    "en": [
+     "H-F",
+     "H-H",
+     "C-H",
+     "Cl-Cl"
+    ],
+    "ko": [
+     "H-F",
+     "H-H",
+     "C-H",
+     "Cl-Cl"
+    ],
+    "vi": [
+     "H-F",
+     "H-H",
+     "C-H",
+     "Cl-Cl"
+    ]
+   },
+   "answer_index": 0,
+   "explanation": {
+    "en": "H-F has the largest electronegativity difference (3.98 - 2.20 = 1.78). H-H and Cl-Cl are nonpolar; C-H is only slightly polar.",
+    "ko": "H-F는 전기 음성도 차이가 가장 큽니다(3.98 - 2.20 = 1.78). H-H와 Cl-Cl은 무극성이고 C-H는 극성이 매우 작습니다.",
+    "vi": "H-F có hiệu độ âm điện lớn nhất (3,98 - 2,20 = 1,78). H-H và Cl-Cl không phân cực; C-H phân cực rất yếu."
+   },
+   "misconception_tag": "thinks_all_covalent_bonds_nonpolar"
+  },
+  {
+   "id": "q_bond_003",
+   "topic": "chemical_bonding",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "Which statement about bond energy is correct?",
+    "ko": "결합 에너지에 대한 설명으로 옳은 것은 무엇인가요?",
+    "vi": "Phát biểu nào về năng lượng liên kết là đúng?"
+   },
+   "options": {
+    "en": [
+     "Breaking bonds releases energy",
+     "Forming bonds requires energy",
+     "Bond breaking and forming involve no energy change",
+     "Breaking bonds requires energy, and forming bonds releases energy"
+    ],
+    "ko": [
+     "결합이 끊어질 때 에너지가 방출된다",
+     "결합이 형성될 때 에너지가 필요하다",
+     "결합의 생성과 끊어짐에는 에너지 변화가 없다",
+     "결합을 끊을 때 에너지가 필요하고, 결합이 형성될 때 에너지가 방출된다"
+    ],
+    "vi": [
+     "Phá vỡ liên kết giải phóng năng lượng",
+     "Hình thành liên kết cần năng lượng",
+     "Phá vỡ và hình thành liên kết không kèm biến đổi năng lượng",
+     "Phá vỡ liên kết cần năng lượng, hình thành liên kết giải phóng năng lượng"
+    ]
+   },
+   "answer_index": 3,
+   "explanation": {
+    "en": "Bond breaking is always endothermic; bond formation is always exothermic. Whether a reaction releases energy depends on the balance of both.",
+    "ko": "결합 끊기는 항상 흡열, 결합 형성은 항상 발열입니다. 반응 전체가 에너지를 방출하는지는 둘의 차이에 달려 있습니다.",
+    "vi": "Phá vỡ liên kết luôn thu nhiệt; hình thành liên kết luôn tỏa nhiệt. Phản ứng tỏa hay thu năng lượng tùy thuộc vào sự chênh lệch giữa hai quá trình."
+   },
+   "misconception_tag": "thinks_bond_breaking_releases_energy"
+  },
+  {
+   "id": "q_bond_004",
+   "topic": "chemical_bonding",
+   "level": "university",
+   "difficulty": "hard",
+   "type": "multiple_choice",
+   "question": {
+    "en": "Which theory correctly predicts that O₂ is paramagnetic?",
+    "ko": "O₂가 상자성임을 올바르게 예측하는 이론은 무엇인가요?",
+    "vi": "Thuyết nào dự đoán đúng O₂ có tính thuận từ?"
+   },
+   "options": {
+    "en": [
+     "Simple Lewis structure with a double bond",
+     "VSEPR theory",
+     "Molecular orbital theory",
+     "The octet rule"
+    ],
+    "ko": [
+     "이중 결합을 가진 단순 루이스 구조",
+     "전자쌍 반발 이론",
+     "분자 오비탈 이론",
+     "옥텟 규칙"
+    ],
+    "vi": [
+     "Công thức Lewis đơn giản có liên kết đôi",
+     "Thuyết VSEPR",
+     "Thuyết orbital phân tử",
+     "Quy tắc bát tử"
+    ]
+   },
+   "answer_index": 2,
+   "explanation": {
+    "en": "MO theory places two unpaired electrons in degenerate π* orbitals of O₂, explaining its paramagnetism; the Lewis structure shows all electrons paired.",
+    "ko": "분자 오비탈 이론은 O₂의 축퇴된 π* 오비탈에 홀전자 2개를 배치하여 상자성을 설명합니다. 루이스 구조는 모든 전자가 짝지어진 것으로 나타냅니다.",
+    "vi": "Thuyết MO đặt hai electron độc thân vào các orbital π* suy biến của O₂, giải thích tính thuận từ; công thức Lewis cho thấy mọi electron đều ghép đôi."
+   },
+   "misconception_tag": "relies_only_on_lewis_structure"
+  },
+  {
+   "id": "q_geo_001",
+   "topic": "molecular_geometry",
+   "level": "middle_school",
+   "difficulty": "easy",
+   "type": "multiple_choice",
+   "question": {
+    "en": "What is the shape of a water (H₂O) molecule?",
+    "ko": "물(H₂O) 분자의 모양은 무엇인가요?",
+    "vi": "Phân tử nước (H₂O) có hình dạng gì?"
+   },
+   "options": {
+    "en": [
+     "Linear",
+     "Tetrahedral",
+     "Bent",
+     "Trigonal planar"
+    ],
+    "ko": [
+     "직선형",
+     "정사면체",
+     "굽은 형",
+     "평면 삼각형"
+    ],
+    "vi": [
+     "Thẳng",
+     "Tứ diện",
+     "Gấp khúc",
+     "Tam giác phẳng"
+    ]
+   },
+   "answer_index": 2,
+   "explanation": {
+    "en": "Oxygen has 2 bonding pairs and 2 lone pairs, so the molecule is bent (about 104.5°).",
+    "ko": "산소에는 공유 전자쌍 2개와 비공유 전자쌍 2개가 있어 분자가 굽은 형(약 104.5°)입니다.",
+    "vi": "Oxi có 2 cặp electron liên kết và 2 cặp tự do nên phân tử có dạng gấp khúc (khoảng 104,5°)."
+   },
+   "misconception_tag": "ignores_lone_pairs_in_shape"
+  },
+  {
+   "id": "q_geo_002",
+   "topic": "molecular_geometry",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "What is the molecular shape of NH₃?",
+    "ko": "NH₃의 분자 모양은 무엇인가요?",
+    "vi": "Phân tử NH₃ có hình dạng gì?"
+   },
+   "options": {
+    "en": [
+     "Trigonal pyramidal",
+     "Trigonal planar",
+     "Tetrahedral",
+     "Bent"
+    ],
+    "ko": [
+     "삼각뿔형",
+     "평면 삼각형",
+     "정사면체",
+     "굽은 형"
+    ],
+    "vi": [
+     "Chóp tam giác",
+     "Tam giác phẳng",
+     "Tứ diện",
+     "Gấp khúc"
+    ]
+   },
+   "answer_index": 0,
+   "explanation": {
+    "en": "N has 3 bonding pairs and 1 lone pair: the electron-domain geometry is tetrahedral, but the molecular shape (atoms only) is trigonal pyramidal.",
+    "ko": "N에는 공유 전자쌍 3개와 비공유 전자쌍 1개가 있습니다. 전자 영역 구조는 정사면체이지만, 원자만 본 분자 모양은 삼각뿔형입니다.",
+    "vi": "N có 3 cặp liên kết và 1 cặp tự do: hình học vùng electron là tứ diện, nhưng hình dạng phân tử (chỉ xét nguyên tử) là chóp tam giác."
+   },
+   "misconception_tag": "confuses_electron_and_molecular_geometry"
+  },
+  {
+   "id": "q_geo_003",
+   "topic": "molecular_geometry",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "Why is CO₂ a nonpolar molecule?",
+    "ko": "CO₂가 무극성 분자인 이유는 무엇인가요?",
+    "vi": "Vì sao CO₂ là phân tử không phân cực?"
+   },
+   "options": {
+    "en": [
+     "C and O have the same electronegativity",
+     "It has no covalent bonds",
+     "It has lone pairs on carbon",
+     "Its linear shape makes the two bond dipoles cancel"
+    ],
+    "ko": [
+     "C와 O의 전기 음성도가 같아서",
+     "공유 결합이 없어서",
+     "탄소에 비공유 전자쌍이 있어서",
+     "직선형이라 두 결합 쌍극자가 상쇄되어서"
+    ],
+    "vi": [
+     "C và O có cùng độ âm điện",
+     "Nó không có liên kết cộng hóa trị",
+     "Cacbon có cặp electron tự do",
+     "Hình dạng thẳng làm hai momen lưỡng cực liên kết triệt tiêu nhau"
+    ]
+   },
+   "answer_index": 3,
+   "explanation": {
+    "en": "Each C=O bond is polar, but the molecule is linear (180°), so the bond dipoles point in opposite directions and cancel.",
+    "ko": "각 C=O 결합은 극성이지만 분자가 직선형(180°)이라 결합 쌍극자가 반대 방향으로 상쇄됩니다.",
+    "vi": "Mỗi liên kết C=O phân cực, nhưng phân tử thẳng (180°) nên các momen lưỡng cực ngược chiều và triệt tiêu."
+   },
+   "misconception_tag": "polar_bonds_imply_polar_molecule"
+  },
+  {
+   "id": "q_geo_004",
+   "topic": "molecular_geometry",
+   "level": "university",
+   "difficulty": "hard",
+   "type": "multiple_choice",
+   "question": {
+    "en": "According to VSEPR, what is the molecular geometry of XeF₄?",
+    "ko": "VSEPR에 따르면 XeF₄의 분자 구조는 무엇인가요?",
+    "vi": "Theo VSEPR, XeF₄ có hình học phân tử gì?"
+   },
+   "options": {
+    "en": [
+     "Tetrahedral",
+     "Square planar",
+     "Octahedral",
+     "Seesaw"
+    ],
+    "ko": [
+     "정사면체",
+     "평면 사각형",
+     "정팔면체",
+     "시소형"
+    ],
+    "vi": [
+     "Tứ diện",
+     "Vuông phẳng",
+     "Bát diện",
+     "Cái bập bênh"
+    ]
+   },
+   "answer_index": 1,
+   "explanation": {
+    "en": "Xe has 4 bonding pairs and 2 lone pairs (6 domains, octahedral electron geometry); the lone pairs sit opposite each other, giving a square planar molecule.",
+    "ko": "Xe에는 공유 전자쌍 4개와 비공유 전자쌍 2개(전자 영역 6개, 정팔면체 전자 구조)가 있으며, 비공유 전자쌍이 서로 반대편에 위치하여 평면 사각형 분자가 됩니다.",
+    "vi": "Xe có 4 cặp liên kết và 2 cặp tự do (6 vùng, hình học electron bát diện); hai cặp tự do nằm đối diện nhau nên phân tử vuông phẳng."
+   },
+   "misconception_tag": "names_shape_by_electron_domains"
+  },
+  {
+   "id": "q_mm_001",
+   "topic": "molar_mass",
+   "level": "middle_school",
+   "difficulty": "easy",
+   "type": "multiple_choice",
+   "question": {
+    "en": "What is the molar mass of water, H₂O? (H = 1.008, O = 15.999)",
+    "ko": "물(H₂O)의 몰 질량은 얼마인가요? (H = 1.008, O = 15.999)",
+    "vi": "Khối lượng mol của nước H₂O là bao nhiêu? (H = 1,008; O = 15,999)"
+   },
+   "options": {
+    "en": [
+     "17.007 g/mol",
+     "18.015 g/mol",
+     "33.006 g/mol",
+     "16.000 g/mol"
+    ],
+    "ko": [
+     "17.007 g/mol",
+     "18.015 g/mol",
+     "33.006 g/mol",
+     "16.000 g/mol"
+    ],
+    "vi": [
+     "17,007 g/mol",
+     "18,015 g/mol",
+     "33,006 g/mol",
+     "16,000 g/mol"
+    ]
+   },
+   "answer_index": 1,
+   "explanation": {
+    "en": "2(1.008) + 15.999 = 18.015 g/mol. 17.007 forgets the subscript 2.",
+    "ko": "2(1.008) + 15.999 = 18.015 g/mol입니다. 17.007은 아래 첨자 2를 빠뜨린 값입니다.",
+    "vi": "2(1,008) + 15,999 = 18,015 g/mol. Giá trị 17,007 là quên chỉ số 2."
+   },
+   "misconception_tag": "ignores_subscripts"
+  },
+  {
+   "id": "q_mm_002",
+   "topic": "molar_mass",
+   "level": "high_school",
+   "difficulty": "easy",
+   "type": "multiple_choice",
+   "question": {
+    "en": "What is the molar mass of CO₂? (C = 12.011, O = 15.999)",
+    "ko": "CO₂의 몰 질량은 얼마인가요? (C = 12.011, O = 15.999)",
+    "vi": "Khối lượng mol của CO₂ là bao nhiêu? (C = 12,011; O = 15,999)"
+   },
+   "options": {
+    "en": [
+     "28.010 g/mol",
+     "40.010 g/mol",
+     "44.009 g/mol",
+     "56.020 g/mol"
+    ],
+    "ko": [
+     "28.010 g/mol",
+     "40.010 g/mol",
+     "44.009 g/mol",
+     "56.020 g/mol"
+    ],
+    "vi": [
+     "28,010 g/mol",
+     "40,010 g/mol",
+     "44,009 g/mol",
+     "56,020 g/mol"
+    ]
+   },
+   "answer_index": 2,
+   "explanation": {
+    "en": "12.011 + 2(15.999) = 44.009 g/mol. 28.010 is the molar mass of CO (one O).",
+    "ko": "12.011 + 2(15.999) = 44.009 g/mol입니다. 28.010은 산소가 하나인 CO의 몰 질량입니다.",
+    "vi": "12,011 + 2(15,999) = 44,009 g/mol. 28,010 là khối lượng mol của CO (một O)."
+   },
+   "misconception_tag": "ignores_subscripts"
+  },
+  {
+   "id": "q_mm_003",
+   "topic": "molar_mass",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "What is the molar mass of sulfuric acid, H₂SO₄? (H = 1.008, S = 32.06, O = 15.999)",
+    "ko": "황산(H₂SO₄)의 몰 질량은 얼마인가요? (H = 1.008, S = 32.06, O = 15.999)",
+    "vi": "Khối lượng mol của axit sunfuric H₂SO₄ là bao nhiêu? (H = 1,008; S = 32,06; O = 15,999)"
+   },
+   "options": {
+    "en": [
+     "98.072 g/mol",
+     "49.067 g/mol",
+     "82.073 g/mol",
+     "97.064 g/mol"
+    ],
+    "ko": [
+     "98.072 g/mol",
+     "49.067 g/mol",
+     "82.073 g/mol",
+     "97.064 g/mol"
+    ],
+    "vi": [
+     "98,072 g/mol",
+     "49,067 g/mol",
+     "82,073 g/mol",
+     "97,064 g/mol"
+    ]
+   },
+   "answer_index": 0,
+   "explanation": {
+    "en": "2(1.008) + 32.06 + 4(15.999) = 2.016 + 32.06 + 63.996 = 98.072 g/mol.",
+    "ko": "2(1.008) + 32.06 + 4(15.999) = 2.016 + 32.06 + 63.996 = 98.072 g/mol입니다.",
+    "vi": "2(1,008) + 32,06 + 4(15,999) = 2,016 + 32,06 + 63,996 = 98,072 g/mol."
+   },
+   "misconception_tag": "multiplies_subscripts_incorrectly"
+  },
+  {
+   "id": "q_mm_004",
+   "topic": "molar_mass",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "What is the molar mass of glucose, C₆H₁₂O₆? (C = 12.011, H = 1.008, O = 15.999)",
+    "ko": "포도당(C₆H₁₂O₆)의 몰 질량은 얼마인가요? (C = 12.011, H = 1.008, O = 15.999)",
+    "vi": "Khối lượng mol của glucozơ C₆H₁₂O₆ là bao nhiêu? (C = 12,011; H = 1,008; O = 15,999)"
+   },
+   "options": {
+    "en": [
+     "29.018 g/mol",
+     "174.102 g/mol",
+     "168.156 g/mol",
+     "180.156 g/mol"
+    ],
+    "ko": [
+     "29.018 g/mol",
+     "174.102 g/mol",
+     "168.156 g/mol",
+     "180.156 g/mol"
+    ],
+    "vi": [
+     "29,018 g/mol",
+     "174,102 g/mol",
+     "168,156 g/mol",
+     "180,156 g/mol"
+    ]
+   },
+   "answer_index": 3,
+   "explanation": {
+    "en": "6(12.011) + 12(1.008) + 6(15.999) = 72.066 + 12.096 + 95.994 = 180.156 g/mol.",
+    "ko": "6(12.011) + 12(1.008) + 6(15.999) = 72.066 + 12.096 + 95.994 = 180.156 g/mol입니다.",
+    "vi": "6(12,011) + 12(1,008) + 6(15,999) = 72,066 + 12,096 + 95,994 = 180,156 g/mol."
+   },
+   "misconception_tag": "ignores_subscripts"
+  },
+  {
+   "id": "q_mm_005",
+   "topic": "molar_mass",
+   "level": "university",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "In high-resolution mass spectrometry, which mass should be compared with the peak of a single isotopic species?",
+    "ko": "고분해능 질량 분석에서 단일 동위 원소 화학종의 피크와 비교해야 하는 질량은 무엇인가요?",
+    "vi": "Trong khối phổ độ phân giải cao, nên so sánh pic của một dạng đồng vị đơn với khối lượng nào?"
+   },
+   "options": {
+    "en": [
+     "The average molar mass from standard atomic weights",
+     "The monoisotopic (exact) mass",
+     "The mass number rounded to an integer",
+     "The molar mass divided by the Avogadro constant only"
+    ],
+    "ko": [
+     "표준 원자량으로 계산한 평균 몰 질량",
+     "단일 동위 원소(정확한) 질량",
+     "정수로 반올림한 질량수",
+     "몰 질량을 아보가드로 상수로만 나눈 값"
+    ],
+    "vi": [
+     "Khối lượng mol trung bình từ nguyên tử khối chuẩn",
+     "Khối lượng đơn đồng vị (chính xác)",
+     "Số khối làm tròn thành số nguyên",
+     "Khối lượng mol chỉ chia cho hằng số Avogadro"
+    ]
+   },
+   "answer_index": 1,
+   "explanation": {
+    "en": "Each mass-spectrometry peak corresponds to a specific isotopic composition, so monoisotopic masses (e.g., ¹H 1.00783, ¹²C 12.00000, ¹⁶O 15.99491) are used, not abundance-averaged atomic weights.",
+    "ko": "질량 분석의 각 피크는 특정 동위 원소 조성에 해당하므로 존재비 평균 원자량이 아니라 단일 동위 원소 질량(예: ¹H 1.00783, ¹²C 12.00000, ¹⁶O 15.99491)을 사용합니다.",
+    "vi": "Mỗi pic khối phổ ứng với một thành phần đồng vị xác định, nên dùng khối lượng đơn đồng vị (ví dụ ¹H 1,00783; ¹²C 12,00000; ¹⁶O 15,99491) chứ không dùng nguyên tử khối trung bình."
+   },
+   "misconception_tag": "uses_average_mass_for_isotopologue"
+  },
+  {
+   "id": "q_mole_001",
+   "topic": "mole_concept",
+   "level": "middle_school",
+   "difficulty": "easy",
+   "type": "multiple_choice",
+   "question": {
+    "en": "One mole of any substance contains the same...",
+    "ko": "어떤 물질이든 1몰에는 같은 무엇이 들어 있나요?",
+    "vi": "Một mol của bất kì chất nào đều chứa cùng..."
+   },
+   "options": {
+    "en": [
+     "mass",
+     "volume",
+     "number of particles",
+     "density"
+    ],
+    "ko": [
+     "질량",
+     "부피",
+     "입자 수",
+     "밀도"
+    ],
+    "vi": [
+     "khối lượng",
+     "thể tích",
+     "số hạt",
+     "khối lượng riêng"
+    ]
+   },
+   "answer_index": 2,
+   "explanation": {
+    "en": "One mole always contains 6.022 × 10²³ entities, but its mass and volume depend on the substance.",
+    "ko": "1몰에는 항상 6.022 × 10²³개의 입자가 있지만, 질량과 부피는 물질마다 다릅니다.",
+    "vi": "Một mol luôn chứa 6,022 × 10²³ hạt, nhưng khối lượng và thể tích phụ thuộc vào chất."
+   },
+   "misconception_tag": "thinks_mole_is_mass_unit"
+  },
+  {
+   "id": "q_mole_002",
+   "topic": "mole_concept",
+   "level": "high_school",
+   "difficulty": "easy",
+   "type": "multiple_choice",
+   "question": {
+    "en": "How many moles of water are in 36.03 g of H₂O? (M = 18.015 g/mol)",
+    "ko": "H₂O 36.03 g은 몇 몰인가요? (M = 18.015 g/mol)",
+    "vi": "36,03 g H₂O là bao nhiêu mol? (M = 18,015 g/mol)"
+   },
+   "options": {
+    "en": [
+     "2.000 mol",
+     "0.5000 mol",
+     "649.1 mol",
+     "18.02 mol"
+    ],
+    "ko": [
+     "2.000 mol",
+     "0.5000 mol",
+     "649.1 mol",
+     "18.02 mol"
+    ],
+    "vi": [
+     "2,000 mol",
+     "0,5000 mol",
+     "649,1 mol",
+     "18,02 mol"
+    ]
+   },
+   "answer_index": 0,
+   "explanation": {
+    "en": "n = m / M = 36.03 / 18.015 = 2.000 mol. Multiplying (649.1) or inverting (0.5000) the ratio is incorrect.",
+    "ko": "n = m / M = 36.03 / 18.015 = 2.000 mol입니다. 곱하거나(649.1) 거꾸로 나누면(0.5000) 틀립니다.",
+    "vi": "n = m / M = 36,03 / 18,015 = 2,000 mol. Nhân (649,1) hoặc chia ngược (0,5000) là sai."
+   },
+   "misconception_tag": "multiplies_instead_of_divides"
+  },
+  {
+   "id": "q_mole_003",
+   "topic": "mole_concept",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "How many molecules are in 0.250 mol of CO₂? (NA = 6.022 × 10²³ mol⁻¹)",
+    "ko": "CO₂ 0.250 mol에는 분자가 몇 개 있나요? (NA = 6.022 × 10²³ mol⁻¹)",
+    "vi": "0,250 mol CO₂ chứa bao nhiêu phân tử? (NA = 6,022 × 10²³ mol⁻¹)"
+   },
+   "options": {
+    "en": [
+     "0.250 molecules",
+     "2.41 × 10²⁴",
+     "4.15 × 10⁻²⁵",
+     "1.51 × 10²³"
+    ],
+    "ko": [
+     "0.250개",
+     "2.41 × 10²⁴개",
+     "4.15 × 10⁻²⁵개",
+     "1.51 × 10²³개"
+    ],
+    "vi": [
+     "0,250 phân tử",
+     "2,41 × 10²⁴",
+     "4,15 × 10⁻²⁵",
+     "1,51 × 10²³"
+    ]
+   },
+   "answer_index": 3,
+   "explanation": {
+    "en": "N = n × NA = 0.250 × 6.022 × 10²³ = 1.51 × 10²³ molecules.",
+    "ko": "N = n × NA = 0.250 × 6.022 × 10²³ = 1.51 × 10²³개입니다.",
+    "vi": "N = n × NA = 0,250 × 6,022 × 10²³ = 1,51 × 10²³ phân tử."
+   },
+   "misconception_tag": "confuses_moles_with_particles"
+  },
+  {
+   "id": "q_mole_004",
+   "topic": "mole_concept",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "How many moles of oxygen atoms are in 1.0 mol of CO₂?",
+    "ko": "CO₂ 1.0 mol에는 산소 원자가 몇 몰 있나요?",
+    "vi": "1,0 mol CO₂ chứa bao nhiêu mol nguyên tử oxi?"
+   },
+   "options": {
+    "en": [
+     "1.0 mol",
+     "2.0 mol",
+     "3.0 mol",
+     "0.5 mol"
+    ],
+    "ko": [
+     "1.0 mol",
+     "2.0 mol",
+     "3.0 mol",
+     "0.5 mol"
+    ],
+    "vi": [
+     "1,0 mol",
+     "2,0 mol",
+     "3,0 mol",
+     "0,5 mol"
+    ]
+   },
+   "answer_index": 1,
+   "explanation": {
+    "en": "Each CO₂ molecule contains 2 O atoms, so 1.0 mol CO₂ contains 2.0 mol O atoms (3.0 mol is the total number of atoms).",
+    "ko": "CO₂ 분자 하나에 O 원자가 2개 있으므로 CO₂ 1.0 mol에는 O 원자가 2.0 mol 있습니다(3.0 mol은 전체 원자 수).",
+    "vi": "Mỗi phân tử CO₂ có 2 nguyên tử O, nên 1,0 mol CO₂ chứa 2,0 mol nguyên tử O (3,0 mol là tổng số nguyên tử)."
+   },
+   "misconception_tag": "ignores_atoms_per_molecule"
+  },
+  {
+   "id": "q_mole_005",
+   "topic": "mole_concept",
+   "level": "university",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "Under the 2019 SI definition, the mole is defined by...",
+    "ko": "2019년 SI 정의에서 몰은 무엇으로 정의되나요?",
+    "vi": "Theo định nghĩa SI 2019, mol được định nghĩa bằng..."
+   },
+   "options": {
+    "en": [
+     "the number of atoms in exactly 12 g of carbon-12",
+     "the mass of the international prototype kilogram",
+     "fixing the Avogadro constant at exactly 6.02214076 × 10²³ mol⁻¹",
+     "the volume of 22.4 L of an ideal gas at STP"
+    ],
+    "ko": [
+     "정확히 12 g의 탄소-12에 들어 있는 원자 수",
+     "국제 킬로그램 원기의 질량",
+     "아보가드로 상수를 정확히 6.02214076 × 10²³ mol⁻¹로 고정",
+     "표준 상태 이상 기체 22.4 L의 부피"
+    ],
+    "vi": [
+     "số nguyên tử trong đúng 12 g cacbon-12",
+     "khối lượng của kilôgam mẫu quốc tế",
+     "cố định hằng số Avogadro đúng bằng 6,02214076 × 10²³ mol⁻¹",
+     "thể tích 22,4 L khí lí tưởng ở đktc"
+    ]
+   },
+   "answer_index": 2,
+   "explanation": {
+    "en": "Since 20 May 2019, NA is fixed exactly; the old carbon-12 definition was retired, so M(¹²C) is now only very nearly 12 g/mol.",
+    "ko": "2019년 5월 20일부터 NA가 정확히 고정되었으며, 이전의 탄소-12 정의는 폐기되어 M(¹²C)은 이제 12 g/mol에 매우 가까운 값일 뿐입니다.",
+    "vi": "Từ 20/5/2019, NA được cố định chính xác; định nghĩa cũ theo cacbon-12 bị bỏ, nên M(¹²C) giờ chỉ rất gần 12 g/mol."
+   },
+   "misconception_tag": "outdated_mole_definition"
+  },
+  {
+   "id": "q_conc_001",
+   "topic": "molar_concentration",
+   "level": "middle_school",
+   "difficulty": "easy",
+   "type": "multiple_choice",
+   "question": {
+    "en": "Adding more water to a salt solution (without adding salt) makes the solution...",
+    "ko": "소금물에 소금은 넣지 않고 물만 더 넣으면 용액은 어떻게 되나요?",
+    "vi": "Thêm nước vào dung dịch muối (không thêm muối) làm dung dịch..."
+   },
+   "options": {
+    "en": [
+     "more concentrated",
+     "contain more salt",
+     "contain less salt",
+     "more dilute"
+    ],
+    "ko": [
+     "더 진해진다",
+     "소금의 양이 늘어난다",
+     "소금의 양이 줄어든다",
+     "더 묽어진다"
+    ],
+    "vi": [
+     "đặc hơn",
+     "chứa nhiều muối hơn",
+     "chứa ít muối hơn",
+     "loãng hơn"
+    ]
+   },
+   "answer_index": 3,
+   "explanation": {
+    "en": "The amount of salt stays the same but the volume increases, so the concentration decreases (more dilute).",
+    "ko": "소금의 양은 그대로이고 부피만 늘어나므로 농도가 낮아집니다(묽어짐).",
+    "vi": "Lượng muối không đổi nhưng thể tích tăng, nên nồng độ giảm (loãng hơn)."
+   },
+   "misconception_tag": "confuses_concentrated_and_dilute"
+  },
+  {
+   "id": "q_conc_002",
+   "topic": "molar_concentration",
+   "level": "high_school",
+   "difficulty": "easy",
+   "type": "multiple_choice",
+   "question": {
+    "en": "5.844 g of NaCl (M = 58.44 g/mol) is dissolved to make 500.0 mL of solution. What is the concentration?",
+    "ko": "NaCl(M = 58.44 g/mol) 5.844 g을 녹여 500.0 mL 용액을 만들었습니다. 몰 농도는 얼마인가요?",
+    "vi": "Hòa tan 5,844 g NaCl (M = 58,44 g/mol) thành 500,0 mL dung dịch. Nồng độ mol là bao nhiêu?"
+   },
+   "options": {
+    "en": [
+     "0.2000 mol/L",
+     "0.0002000 mol/L",
+     "0.05000 mol/L",
+     "11.69 mol/L"
+    ],
+    "ko": [
+     "0.2000 mol/L",
+     "0.0002000 mol/L",
+     "0.05000 mol/L",
+     "11.69 mol/L"
+    ],
+    "vi": [
+     "0,2000 mol/L",
+     "0,0002000 mol/L",
+     "0,05000 mol/L",
+     "11,69 mol/L"
+    ]
+   },
+   "answer_index": 0,
+   "explanation": {
+    "en": "n = 5.844 / 58.44 = 0.1000 mol; V = 0.5000 L; c = 0.1000 / 0.5000 = 0.2000 mol/L.",
+    "ko": "n = 5.844 / 58.44 = 0.1000 mol, V = 0.5000 L이므로 c = 0.1000 / 0.5000 = 0.2000 mol/L입니다.",
+    "vi": "n = 5,844 / 58,44 = 0,1000 mol; V = 0,5000 L; c = 0,1000 / 0,5000 = 0,2000 mol/L."
+   },
+   "misconception_tag": "forgets_ml_to_l_conversion"
+  },
+  {
+   "id": "q_conc_003",
+   "topic": "molar_concentration",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "What volume of 2.0 mol/L HCl is needed to prepare 500 mL of 0.40 mol/L HCl?",
+    "ko": "0.40 mol/L HCl 500 mL를 만들려면 2.0 mol/L HCl이 몇 mL 필요한가요?",
+    "vi": "Cần bao nhiêu mL HCl 2,0 mol/L để pha 500 mL HCl 0,40 mol/L?"
+   },
+   "options": {
+    "en": [
+     "2500 mL",
+     "250 mL",
+     "100 mL",
+     "40 mL"
+    ],
+    "ko": [
+     "2500 mL",
+     "250 mL",
+     "100 mL",
+     "40 mL"
+    ],
+    "vi": [
+     "2500 mL",
+     "250 mL",
+     "100 mL",
+     "40 mL"
+    ]
+   },
+   "answer_index": 2,
+   "explanation": {
+    "en": "c₁V₁ = c₂V₂: V₁ = (0.40 × 500) / 2.0 = 100 mL. (In practice, acid is added to water, never the reverse, under teacher supervision.)",
+    "ko": "c₁V₁ = c₂V₂: V₁ = (0.40 × 500) / 2.0 = 100 mL입니다. (실제로는 교사의 지도 아래 물에 산을 넣으며, 반대로 하지 않습니다.)",
+    "vi": "c₁V₁ = c₂V₂: V₁ = (0,40 × 500) / 2,0 = 100 mL. (Thực tế phải cho axit vào nước, không làm ngược lại, dưới sự hướng dẫn của giáo viên.)"
+   },
+   "misconception_tag": "inverts_dilution_ratio"
+  },
+  {
+   "id": "q_conc_004",
+   "topic": "molar_concentration",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "What mass of NaOH (M = 39.997 g/mol) is in 250.0 mL of a 0.1000 mol/L solution?",
+    "ko": "0.1000 mol/L NaOH(M = 39.997 g/mol) 용액 250.0 mL에 들어 있는 NaOH의 질량은 얼마인가요?",
+    "vi": "250,0 mL dung dịch NaOH 0,1000 mol/L (M = 39,997 g/mol) chứa bao nhiêu gam NaOH?"
+   },
+   "options": {
+    "en": [
+     "0.02500 g",
+     "1.000 g",
+     "4.000 g",
+     "1000 g"
+    ],
+    "ko": [
+     "0.02500 g",
+     "1.000 g",
+     "4.000 g",
+     "1000 g"
+    ],
+    "vi": [
+     "0,02500 g",
+     "1,000 g",
+     "4,000 g",
+     "1000 g"
+    ]
+   },
+   "answer_index": 1,
+   "explanation": {
+    "en": "n = cV = 0.1000 × 0.2500 = 0.02500 mol; m = 0.02500 × 39.997 = 1.000 g. 0.02500 is moles, not grams.",
+    "ko": "n = cV = 0.1000 × 0.2500 = 0.02500 mol, m = 0.02500 × 39.997 = 1.000 g입니다. 0.02500은 그램이 아니라 몰수입니다.",
+    "vi": "n = cV = 0,1000 × 0,2500 = 0,02500 mol; m = 0,02500 × 39,997 = 1,000 g. 0,02500 là số mol, không phải gam."
+   },
+   "misconception_tag": "confuses_mass_with_moles"
+  },
+  {
+   "id": "q_conc_005",
+   "topic": "molar_concentration",
+   "level": "university",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "Why is molality preferred over molarity for freezing-point depression calculations?",
+    "ko": "어는점 내림 계산에서 몰 농도보다 몰랄 농도를 선호하는 이유는 무엇인가요?",
+    "vi": "Vì sao khi tính độ hạ điểm đông đặc, người ta ưu tiên nồng độ molan hơn nồng độ mol?"
+   },
+   "options": {
+    "en": [
+     "Molality is based on mass of solvent and does not change with temperature",
+     "Molality is always numerically larger",
+     "Molarity cannot be used for aqueous solutions",
+     "Molality includes the volume of the solute"
+    ],
+    "ko": [
+     "몰랄 농도는 용매의 질량을 기준으로 하여 온도에 따라 변하지 않기 때문",
+     "몰랄 농도가 항상 수치가 더 크기 때문",
+     "몰 농도는 수용액에 쓸 수 없기 때문",
+     "몰랄 농도는 용질의 부피를 포함하기 때문"
+    ],
+    "vi": [
+     "Nồng độ molan dựa trên khối lượng dung môi nên không đổi theo nhiệt độ",
+     "Nồng độ molan luôn có giá trị lớn hơn",
+     "Nồng độ mol không dùng được cho dung dịch nước",
+     "Nồng độ molan có tính thể tích chất tan"
+    ]
+   },
+   "answer_index": 0,
+   "explanation": {
+    "en": "Molarity uses solution volume, which changes with temperature; molality (mol per kg solvent) uses mass, which does not.",
+    "ko": "몰 농도는 온도에 따라 변하는 용액의 부피를 쓰지만, 몰랄 농도(용매 1 kg당 몰수)는 변하지 않는 질량을 씁니다.",
+    "vi": "Nồng độ mol dùng thể tích dung dịch, thay đổi theo nhiệt độ; nồng độ molan (mol trên kg dung môi) dùng khối lượng, không đổi."
+   },
+   "misconception_tag": "ignores_temperature_dependence_of_volume"
+  },
+  {
+   "id": "q_eq_001",
+   "topic": "chemical_equations",
+   "level": "middle_school",
+   "difficulty": "easy",
+   "type": "multiple_choice",
+   "question": {
+    "en": "In a closed container, 10 g of reactants react completely. What is the total mass of the products?",
+    "ko": "밀폐 용기에서 반응물 10 g이 완전히 반응했습니다. 생성물의 전체 질량은 얼마인가요?",
+    "vi": "Trong bình kín, 10 g chất phản ứng phản ứng hoàn toàn. Tổng khối lượng sản phẩm là bao nhiêu?"
+   },
+   "options": {
+    "en": [
+     "Less than 10 g",
+     "Exactly 10 g",
+     "More than 10 g",
+     "It depends on the colour of the products"
+    ],
+    "ko": [
+     "10 g보다 작다",
+     "정확히 10 g",
+     "10 g보다 크다",
+     "생성물의 색에 따라 다르다"
+    ],
+    "vi": [
+     "Nhỏ hơn 10 g",
+     "Đúng 10 g",
+     "Lớn hơn 10 g",
+     "Tùy vào màu sản phẩm"
+    ]
+   },
+   "answer_index": 1,
+   "explanation": {
+    "en": "By the law of conservation of mass, atoms are only rearranged, so the products in a closed system also have a mass of 10 g.",
+    "ko": "질량 보존 법칙에 따라 원자는 재배열될 뿐이므로 닫힌 계에서 생성물의 질량도 10 g입니다.",
+    "vi": "Theo định luật bảo toàn khối lượng, nguyên tử chỉ được sắp xếp lại, nên sản phẩm trong hệ kín cũng nặng 10 g."
+   },
+   "misconception_tag": "thinks_mass_lost_in_reaction"
+  },
+  {
+   "id": "q_eq_002",
+   "topic": "chemical_equations",
+   "level": "high_school",
+   "difficulty": "easy",
+   "type": "multiple_choice",
+   "question": {
+    "en": "Which is the correctly balanced equation for the formation of water?",
+    "ko": "물이 생성되는 반응식으로 올바르게 균형 잡힌 것은 무엇인가요?",
+    "vi": "Phương trình nào cân bằng đúng cho phản ứng tạo nước?"
+   },
+   "options": {
+    "en": [
+     "H₂ + O₂ → H₂O",
+     "H₂ + O₂ → H₂O₂",
+     "H₂ + O → H₂O",
+     "2H₂ + O₂ → 2H₂O"
+    ],
+    "ko": [
+     "H₂ + O₂ → H₂O",
+     "H₂ + O₂ → H₂O₂",
+     "H₂ + O → H₂O",
+     "2H₂ + O₂ → 2H₂O"
+    ],
+    "vi": [
+     "H₂ + O₂ → H₂O",
+     "H₂ + O₂ → H₂O₂",
+     "H₂ + O → H₂O",
+     "2H₂ + O₂ → 2H₂O"
+    ]
+   },
+   "answer_index": 3,
+   "explanation": {
+    "en": "Only coefficients may change. H₂O₂ is a different substance, and oxygen exists as O₂, not O.",
+    "ko": "계수만 바꿀 수 있습니다. H₂O₂는 다른 물질이며, 산소는 O가 아니라 O₂로 존재합니다.",
+    "vi": "Chỉ được thay đổi hệ số. H₂O₂ là chất khác, và oxi tồn tại dưới dạng O₂, không phải O."
+   },
+   "misconception_tag": "changes_subscripts_to_balance"
+  },
+  {
+   "id": "q_eq_003",
+   "topic": "chemical_equations",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "What coefficients balance: _ Al + _ O₂ → _ Al₂O₃ ?",
+    "ko": "_ Al + _ O₂ → _ Al₂O₃ 를 맞추는 계수는 무엇인가요?",
+    "vi": "Hệ số nào cân bằng: _ Al + _ O₂ → _ Al₂O₃ ?"
+   },
+   "options": {
+    "en": [
+     "2, 3, 1",
+     "2, 1, 1",
+     "4, 3, 2",
+     "3, 2, 1"
+    ],
+    "ko": [
+     "2, 3, 1",
+     "2, 1, 1",
+     "4, 3, 2",
+     "3, 2, 1"
+    ],
+    "vi": [
+     "2, 3, 1",
+     "2, 1, 1",
+     "4, 3, 2",
+     "3, 2, 1"
+    ]
+   },
+   "answer_index": 2,
+   "explanation": {
+    "en": "4Al + 3O₂ → 2Al₂O₃: 4 Al and 6 O on each side. '2, 3, 1' gives 6 O on the left but only 3 on the right.",
+    "ko": "4Al + 3O₂ → 2Al₂O₃: 양쪽에 Al 4개, O 6개입니다. '2, 3, 1'은 왼쪽 O가 6개, 오른쪽이 3개라 맞지 않습니다.",
+    "vi": "4Al + 3O₂ → 2Al₂O₃: mỗi vế có 4 Al và 6 O. '2, 3, 1' cho 6 O ở vế trái nhưng chỉ 3 ở vế phải."
+   },
+   "misconception_tag": "miscounts_atoms_in_coefficients"
+  },
+  {
+   "id": "q_eq_004",
+   "topic": "chemical_equations",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "In 2H₂ + O₂ → 2H₂O, what do the coefficients 2 : 1 : 2 represent?",
+    "ko": "2H₂ + O₂ → 2H₂O에서 계수 2 : 1 : 2는 무엇을 나타내나요?",
+    "vi": "Trong 2H₂ + O₂ → 2H₂O, hệ số 2 : 1 : 2 biểu thị điều gì?"
+   },
+   "options": {
+    "en": [
+     "Mole (particle) ratio",
+     "Mass ratio in grams",
+     "Volume ratio of liquids",
+     "Ratio of atomic numbers"
+    ],
+    "ko": [
+     "몰(입자 수)의 비",
+     "그램 단위의 질량비",
+     "액체의 부피비",
+     "원자 번호의 비"
+    ],
+    "vi": [
+     "Tỉ lệ mol (số hạt)",
+     "Tỉ lệ khối lượng theo gam",
+     "Tỉ lệ thể tích chất lỏng",
+     "Tỉ lệ số hiệu nguyên tử"
+    ]
+   },
+   "answer_index": 0,
+   "explanation": {
+    "en": "Coefficients give mole ratios. The mass ratio is 4.032 g : 31.998 g : 36.03 g, not 2 : 1 : 2.",
+    "ko": "계수는 몰비를 나타냅니다. 질량비는 4.032 g : 31.998 g : 36.03 g이지 2 : 1 : 2가 아닙니다.",
+    "vi": "Hệ số cho tỉ lệ mol. Tỉ lệ khối lượng là 4,032 g : 31,998 g : 36,03 g, không phải 2 : 1 : 2."
+   },
+   "misconception_tag": "reads_coefficients_as_mass_ratio"
+  },
+  {
+   "id": "q_eq_005",
+   "topic": "chemical_equations",
+   "level": "university",
+   "difficulty": "hard",
+   "type": "multiple_choice",
+   "question": {
+    "en": "Which ionic equation is balanced in both atoms and charge?",
+    "ko": "원자 수와 전하가 모두 균형을 이룬 이온 반응식은 무엇인가요?",
+    "vi": "Phương trình ion nào cân bằng cả nguyên tử và điện tích?"
+   },
+   "options": {
+    "en": [
+     "Fe³⁺ + Cu → Fe²⁺ + Cu²⁺",
+     "2Fe³⁺ + Cu → 2Fe²⁺ + Cu²⁺",
+     "Fe³⁺ + 2Cu → Fe²⁺ + 2Cu²⁺",
+     "2Fe³⁺ + 2Cu → 2Fe²⁺ + Cu²⁺"
+    ],
+    "ko": [
+     "Fe³⁺ + Cu → Fe²⁺ + Cu²⁺",
+     "2Fe³⁺ + Cu → 2Fe²⁺ + Cu²⁺",
+     "Fe³⁺ + 2Cu → Fe²⁺ + 2Cu²⁺",
+     "2Fe³⁺ + 2Cu → 2Fe²⁺ + Cu²⁺"
+    ],
+    "vi": [
+     "Fe³⁺ + Cu → Fe²⁺ + Cu²⁺",
+     "2Fe³⁺ + Cu → 2Fe²⁺ + Cu²⁺",
+     "Fe³⁺ + 2Cu → Fe²⁺ + 2Cu²⁺",
+     "2Fe³⁺ + 2Cu → 2Fe²⁺ + Cu²⁺"
+    ]
+   },
+   "answer_index": 1,
+   "explanation": {
+    "en": "Left: 2 Fe, 1 Cu, charge +6; right: 2 Fe, 1 Cu, charge 2(+2) + 2 = +6. Option A balances atoms but not charge (+3 vs +4).",
+    "ko": "왼쪽: Fe 2, Cu 1, 전하 +6, 오른쪽: Fe 2, Cu 1, 전하 2(+2) + 2 = +6입니다. 첫 번째 보기는 원자는 맞지만 전하(+3 대 +4)가 맞지 않습니다.",
+    "vi": "Vế trái: 2 Fe, 1 Cu, điện tích +6; vế phải: 2 Fe, 1 Cu, điện tích 2(+2) + 2 = +6. Phương án đầu cân bằng nguyên tử nhưng không cân bằng điện tích (+3 so với +4)."
+   },
+   "misconception_tag": "ignores_charge_balance"
+  },
+  {
+   "id": "q_rxn_001",
+   "topic": "reaction_types",
+   "level": "middle_school",
+   "difficulty": "easy",
+   "type": "multiple_choice",
+   "question": {
+    "en": "What type of reaction is CaCO₃ → CaO + CO₂?",
+    "ko": "CaCO₃ → CaO + CO₂는 어떤 종류의 반응인가요?",
+    "vi": "CaCO₃ → CaO + CO₂ là loại phản ứng gì?"
+   },
+   "options": {
+    "en": [
+     "Decomposition",
+     "Synthesis",
+     "Single displacement",
+     "Neutralization"
+    ],
+    "ko": [
+     "분해 반응",
+     "합성 반응",
+     "단일 치환 반응",
+     "중화 반응"
+    ],
+    "vi": [
+     "Phân hủy",
+     "Hóa hợp",
+     "Thế",
+     "Trung hòa"
+    ]
+   },
+   "answer_index": 0,
+   "explanation": {
+    "en": "One reactant breaks into two simpler products, so it is decomposition.",
+    "ko": "반응물 하나가 더 간단한 생성물 두 개로 쪼개지므로 분해 반응입니다.",
+    "vi": "Một chất phản ứng tách thành hai sản phẩm đơn giản hơn, nên là phản ứng phân hủy."
+   },
+   "misconception_tag": "confuses_synthesis_and_decomposition"
+  },
+  {
+   "id": "q_rxn_002",
+   "topic": "reaction_types",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "Which reaction is a single displacement that actually occurs?",
+    "ko": "실제로 일어나는 단일 치환 반응은 무엇인가요?",
+    "vi": "Phản ứng thế nào thực sự xảy ra?"
+   },
+   "options": {
+    "en": [
+     "Cu + ZnSO₄ → CuSO₄ + Zn",
+     "Ag + CuSO₄ → Ag₂SO₄ + Cu",
+     "Zn + CuSO₄ → ZnSO₄ + Cu",
+     "Cu + FeSO₄ → CuSO₄ + Fe"
+    ],
+    "ko": [
+     "Cu + ZnSO₄ → CuSO₄ + Zn",
+     "Ag + CuSO₄ → Ag₂SO₄ + Cu",
+     "Zn + CuSO₄ → ZnSO₄ + Cu",
+     "Cu + FeSO₄ → CuSO₄ + Fe"
+    ],
+    "vi": [
+     "Cu + ZnSO₄ → CuSO₄ + Zn",
+     "Ag + CuSO₄ → Ag₂SO₄ + Cu",
+     "Zn + CuSO₄ → ZnSO₄ + Cu",
+     "Cu + FeSO₄ → CuSO₄ + Fe"
+    ]
+   },
+   "answer_index": 2,
+   "explanation": {
+    "en": "A metal displaces a less reactive metal from its compound. Zn is more reactive than Cu; Cu and Ag are less reactive than the metals they would need to replace.",
+    "ko": "금속은 자신보다 반응성이 작은 금속을 화합물에서 밀어냅니다. Zn은 Cu보다 반응성이 크고, Cu와 Ag는 치환해야 할 금속보다 반응성이 작습니다.",
+    "vi": "Kim loại đẩy kim loại kém hoạt động hơn ra khỏi hợp chất. Zn hoạt động mạnh hơn Cu; Cu và Ag kém hoạt động hơn kim loại chúng cần thay thế."
+   },
+   "misconception_tag": "ignores_activity_series"
+  },
+  {
+   "id": "q_rxn_003",
+   "topic": "reaction_types",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "What are the products of the complete combustion of methane (CH₄)?",
+    "ko": "메테인(CH₄)이 완전 연소할 때 생성물은 무엇인가요?",
+    "vi": "Sản phẩm của phản ứng cháy hoàn toàn metan (CH₄) là gì?"
+   },
+   "options": {
+    "en": [
+     "C and H₂",
+     "CO₂ and H₂O",
+     "CO and H₂",
+     "CH₃OH"
+    ],
+    "ko": [
+     "C와 H₂",
+     "CO₂와 H₂O",
+     "CO와 H₂",
+     "CH₃OH"
+    ],
+    "vi": [
+     "C và H₂",
+     "CO₂ và H₂O",
+     "CO và H₂",
+     "CH₃OH"
+    ]
+   },
+   "answer_index": 1,
+   "explanation": {
+    "en": "CH₄ + 2O₂ → CO₂ + 2H₂O. Carbon monoxide or soot form only in incomplete combustion with limited oxygen.",
+    "ko": "CH₄ + 2O₂ → CO₂ + 2H₂O입니다. 일산화 탄소나 그을음은 산소가 부족한 불완전 연소에서 생깁니다.",
+    "vi": "CH₄ + 2O₂ → CO₂ + 2H₂O. Cacbon monoxit hoặc muội than chỉ tạo ra khi cháy không hoàn toàn do thiếu oxi."
+   },
+   "misconception_tag": "wrong_combustion_products"
+  },
+  {
+   "id": "q_rxn_004",
+   "topic": "reaction_types",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "When AgNO₃(aq) and NaCl(aq) are mixed, which product forms the precipitate?",
+    "ko": "AgNO₃(aq)와 NaCl(aq)를 섞으면 어떤 생성물이 앙금이 되나요?",
+    "vi": "Khi trộn AgNO₃(aq) với NaCl(aq), sản phẩm nào là kết tủa?"
+   },
+   "options": {
+    "en": [
+     "NaNO₃",
+     "Na",
+     "Cl₂",
+     "AgCl"
+    ],
+    "ko": [
+     "NaNO₃",
+     "Na",
+     "Cl₂",
+     "AgCl"
+    ],
+    "vi": [
+     "NaNO₃",
+     "Na",
+     "Cl₂",
+     "AgCl"
+    ]
+   },
+   "answer_index": 3,
+   "explanation": {
+    "en": "This double displacement forms AgCl, which is insoluble in water; NaNO₃ stays dissolved. Net ionic: Ag⁺ + Cl⁻ → AgCl(s).",
+    "ko": "이 이중 치환 반응에서 물에 녹지 않는 AgCl이 생기고 NaNO₃는 녹아 있습니다. 알짜 이온 반응식: Ag⁺ + Cl⁻ → AgCl(s).",
+    "vi": "Phản ứng trao đổi này tạo AgCl không tan trong nước; NaNO₃ vẫn tan. Phương trình ion rút gọn: Ag⁺ + Cl⁻ → AgCl(r)."
+   },
+   "misconception_tag": "misidentifies_precipitate"
+  },
+  {
+   "id": "q_rxn_005",
+   "topic": "reaction_types",
+   "level": "university",
+   "difficulty": "hard",
+   "type": "multiple_choice",
+   "question": {
+    "en": "Which reaction is NOT a redox reaction?",
+    "ko": "산화 환원 반응이 아닌 것은 무엇인가요?",
+    "vi": "Phản ứng nào KHÔNG phải là phản ứng oxi hóa - khử?"
+   },
+   "options": {
+    "en": [
+     "2Na + Cl₂ → 2NaCl",
+     "CH₄ + 2O₂ → CO₂ + 2H₂O",
+     "HCl + NaOH → NaCl + H₂O",
+     "Zn + CuSO₄ → ZnSO₄ + Cu"
+    ],
+    "ko": [
+     "2Na + Cl₂ → 2NaCl",
+     "CH₄ + 2O₂ → CO₂ + 2H₂O",
+     "HCl + NaOH → NaCl + H₂O",
+     "Zn + CuSO₄ → ZnSO₄ + Cu"
+    ],
+    "vi": [
+     "2Na + Cl₂ → 2NaCl",
+     "CH₄ + 2O₂ → CO₂ + 2H₂O",
+     "HCl + NaOH → NaCl + H₂O",
+     "Zn + CuSO₄ → ZnSO₄ + Cu"
+    ]
+   },
+   "answer_index": 2,
+   "explanation": {
+    "en": "In neutralization no oxidation numbers change (H +1, O -2, Na +1, Cl -1 throughout). Synthesis from elements, combustion and single displacement all involve electron transfer.",
+    "ko": "중화 반응에서는 산화수가 변하지 않습니다(H +1, O -2, Na +1, Cl -1 유지). 원소로부터의 합성, 연소, 단일 치환은 모두 전자 이동을 포함합니다.",
+    "vi": "Trong phản ứng trung hòa, không có số oxi hóa nào thay đổi (H +1, O -2, Na +1, Cl -1). Hóa hợp từ đơn chất, phản ứng cháy và phản ứng thế đều có trao đổi electron."
+   },
+   "misconception_tag": "assumes_categories_exclusive"
+  },
+  {
+   "id": "q_ab_001",
+   "topic": "acids_bases",
+   "level": "middle_school",
+   "difficulty": "easy",
+   "type": "multiple_choice",
+   "question": {
+    "en": "A solution has pH 3. It is...",
+    "ko": "pH가 3인 용액은 어떤 성질인가요?",
+    "vi": "Dung dịch có pH 3 là..."
+   },
+   "options": {
+    "en": [
+     "basic",
+     "acidic",
+     "neutral",
+     "impossible to tell"
+    ],
+    "ko": [
+     "염기성",
+     "산성",
+     "중성",
+     "알 수 없음"
+    ],
+    "vi": [
+     "bazơ",
+     "axit",
+     "trung tính",
+     "không xác định được"
+    ]
+   },
+   "answer_index": 1,
+   "explanation": {
+    "en": "At 25 °C, pH below 7 is acidic, 7 is neutral, and above 7 is basic.",
+    "ko": "25 °C에서 pH가 7보다 작으면 산성, 7이면 중성, 7보다 크면 염기성입니다.",
+    "vi": "Ở 25 °C, pH dưới 7 là axit, bằng 7 là trung tính, trên 7 là bazơ."
+   },
+   "misconception_tag": "reverses_ph_scale"
+  },
+  {
+   "id": "q_ab_002",
+   "topic": "acids_bases",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "How many times greater is [H₃O⁺] in a solution of pH 2 than in a solution of pH 4?",
+    "ko": "pH 2 용액의 [H₃O⁺]는 pH 4 용액보다 몇 배 큰가요?",
+    "vi": "[H₃O⁺] trong dung dịch pH 2 lớn gấp bao nhiêu lần dung dịch pH 4?"
+   },
+   "options": {
+    "en": [
+     "2 times",
+     "0.5 times",
+     "20 times",
+     "100 times"
+    ],
+    "ko": [
+     "2배",
+     "0.5배",
+     "20배",
+     "100배"
+    ],
+    "vi": [
+     "2 lần",
+     "0,5 lần",
+     "20 lần",
+     "100 lần"
+    ]
+   },
+   "answer_index": 3,
+   "explanation": {
+    "en": "pH is logarithmic: a difference of 2 pH units means 10² = 100 times.",
+    "ko": "pH는 로그 척도이므로 pH 2 차이는 10² = 100배입니다.",
+    "vi": "pH là thang logarit: chênh lệch 2 đơn vị pH ứng với 10² = 100 lần."
+   },
+   "misconception_tag": "treats_ph_as_linear"
+  },
+  {
+   "id": "q_ab_003",
+   "topic": "acids_bases",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "What is the pH of 0.0010 mol/L HCl (a strong acid)?",
+    "ko": "0.0010 mol/L HCl(강산) 용액의 pH는 얼마인가요?",
+    "vi": "pH của dung dịch HCl 0,0010 mol/L (axit mạnh) là bao nhiêu?"
+   },
+   "options": {
+    "en": [
+     "3.00",
+     "0.0010",
+     "11.00",
+     "1.00"
+    ],
+    "ko": [
+     "3.00",
+     "0.0010",
+     "11.00",
+     "1.00"
+    ],
+    "vi": [
+     "3,00",
+     "0,0010",
+     "11,00",
+     "1,00"
+    ]
+   },
+   "answer_index": 0,
+   "explanation": {
+    "en": "HCl ionizes completely, so [H₃O⁺] = 1.0 × 10⁻³ mol/L and pH = -log(1.0 × 10⁻³) = 3.00.",
+    "ko": "HCl은 완전히 이온화하므로 [H₃O⁺] = 1.0 × 10⁻³ mol/L, pH = -log(1.0 × 10⁻³) = 3.00입니다.",
+    "vi": "HCl phân li hoàn toàn nên [H₃O⁺] = 1,0 × 10⁻³ mol/L và pH = -lg(1,0 × 10⁻³) = 3,00."
+   },
+   "misconception_tag": "confuses_concentration_with_ph"
+  },
+  {
+   "id": "q_ab_004",
+   "topic": "acids_bases",
+   "level": "high_school",
+   "difficulty": "hard",
+   "type": "multiple_choice",
+   "question": {
+    "en": "In NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, which species acts as the Brønsted-Lowry base in the forward reaction?",
+    "ko": "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻의 정반응에서 브뢴스테드-로우리 염기로 작용하는 것은 무엇인가요?",
+    "vi": "Trong NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, chất nào đóng vai trò bazơ Brønsted-Lowry ở chiều thuận?"
+   },
+   "options": {
+    "en": [
+     "H₂O",
+     "NH₄⁺",
+     "NH₃",
+     "OH⁻ only"
+    ],
+    "ko": [
+     "H₂O",
+     "NH₄⁺",
+     "NH₃",
+     "OH⁻만"
+    ],
+    "vi": [
+     "H₂O",
+     "NH₄⁺",
+     "NH₃",
+     "Chỉ OH⁻"
+    ]
+   },
+   "answer_index": 2,
+   "explanation": {
+    "en": "NH₃ accepts a proton from H₂O to become NH₄⁺, so NH₃ is the base and H₂O is the acid. A base does not need to contain OH⁻.",
+    "ko": "NH₃가 H₂O로부터 양성자를 받아 NH₄⁺가 되므로 NH₃가 염기, H₂O가 산입니다. 염기가 반드시 OH⁻를 포함할 필요는 없습니다.",
+    "vi": "NH₃ nhận proton từ H₂O để thành NH₄⁺, nên NH₃ là bazơ và H₂O là axit. Bazơ không nhất thiết phải chứa OH⁻."
+   },
+   "misconception_tag": "thinks_base_must_contain_oh"
+  },
+  {
+   "id": "q_ab_005",
+   "topic": "acids_bases",
+   "level": "university",
+   "difficulty": "hard",
+   "type": "multiple_choice",
+   "question": {
+    "en": "Acetic acid has Ka = 1.8 × 10⁻⁵ at 25 °C. What is Kb of the acetate ion?",
+    "ko": "25 °C에서 아세트산의 Ka = 1.8 × 10⁻⁵입니다. 아세트산 이온의 Kb는 얼마인가요?",
+    "vi": "Axit axetic có Ka = 1,8 × 10⁻⁵ ở 25 °C. Kb của ion axetat là bao nhiêu?"
+   },
+   "options": {
+    "en": [
+     "1.8 × 10⁻⁵",
+     "5.6 × 10⁻¹⁰",
+     "1.8 × 10⁹",
+     "5.6 × 10⁴"
+    ],
+    "ko": [
+     "1.8 × 10⁻⁵",
+     "5.6 × 10⁻¹⁰",
+     "1.8 × 10⁹",
+     "5.6 × 10⁴"
+    ],
+    "vi": [
+     "1,8 × 10⁻⁵",
+     "5,6 × 10⁻¹⁰",
+     "1,8 × 10⁹",
+     "5,6 × 10⁴"
+    ]
+   },
+   "answer_index": 1,
+   "explanation": {
+    "en": "For a conjugate pair, Ka × Kb = Kw, so Kb = 1.0 × 10⁻¹⁴ / 1.8 × 10⁻⁵ = 5.6 × 10⁻¹⁰.",
+    "ko": "짝산-짝염기 쌍에서 Ka × Kb = Kw이므로 Kb = 1.0 × 10⁻¹⁴ / 1.8 × 10⁻⁵ = 5.6 × 10⁻¹⁰입니다.",
+    "vi": "Với cặp liên hợp, Ka × Kb = Kw, nên Kb = 1,0 × 10⁻¹⁴ / 1,8 × 10⁻⁵ = 5,6 × 10⁻¹⁰."
+   },
+   "misconception_tag": "confuses_ka_and_kb"
+  },
+  {
+   "id": "q_stoi_001",
+   "topic": "stoichiometry",
+   "level": "middle_school",
+   "difficulty": "easy",
+   "type": "multiple_choice",
+   "question": {
+    "en": "In 2H₂ + O₂ → 2H₂O, how many molecules of O₂ are needed to react with 10 molecules of H₂?",
+    "ko": "2H₂ + O₂ → 2H₂O에서 H₂ 분자 10개와 반응하려면 O₂ 분자가 몇 개 필요한가요?",
+    "vi": "Trong 2H₂ + O₂ → 2H₂O, cần bao nhiêu phân tử O₂ để phản ứng với 10 phân tử H₂?"
+   },
+   "options": {
+    "en": [
+     "10",
+     "20",
+     "5",
+     "2"
+    ],
+    "ko": [
+     "10",
+     "20",
+     "5",
+     "2"
+    ],
+    "vi": [
+     "10",
+     "20",
+     "5",
+     "2"
+    ]
+   },
+   "answer_index": 2,
+   "explanation": {
+    "en": "The ratio H₂ : O₂ is 2 : 1, so 10 H₂ molecules need 5 O₂ molecules.",
+    "ko": "H₂ : O₂ = 2 : 1이므로 H₂ 분자 10개에는 O₂ 분자 5개가 필요합니다.",
+    "vi": "Tỉ lệ H₂ : O₂ là 2 : 1, nên 10 phân tử H₂ cần 5 phân tử O₂."
+   },
+   "misconception_tag": "ignores_mole_ratio"
+  },
+  {
+   "id": "q_stoi_002",
+   "topic": "stoichiometry",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "What mass of CO₂ is produced when 16.043 g of CH₄ burns completely? (CH₄ + 2O₂ → CO₂ + 2H₂O; M(CH₄) = 16.043, M(CO₂) = 44.009 g/mol)",
+    "ko": "CH₄ 16.043 g이 완전 연소할 때 생성되는 CO₂의 질량은 얼마인가요? (CH₄ + 2O₂ → CO₂ + 2H₂O, M(CH₄) = 16.043, M(CO₂) = 44.009 g/mol)",
+    "vi": "Đốt cháy hoàn toàn 16,043 g CH₄ thu được bao nhiêu gam CO₂? (CH₄ + 2O₂ → CO₂ + 2H₂O; M(CH₄) = 16,043; M(CO₂) = 44,009 g/mol)"
+   },
+   "options": {
+    "en": [
+     "44.009 g",
+     "16.043 g",
+     "88.018 g",
+     "22.005 g"
+    ],
+    "ko": [
+     "44.009 g",
+     "16.043 g",
+     "88.018 g",
+     "22.005 g"
+    ],
+    "vi": [
+     "44,009 g",
+     "16,043 g",
+     "88,018 g",
+     "22,005 g"
+    ]
+   },
+   "answer_index": 0,
+   "explanation": {
+    "en": "n(CH₄) = 16.043 / 16.043 = 1.000 mol → n(CO₂) = 1.000 mol (1 : 1) → m = 44.009 g. Mass is not conserved per substance, only in total.",
+    "ko": "n(CH₄) = 16.043 / 16.043 = 1.000 mol → n(CO₂) = 1.000 mol(1 : 1) → m = 44.009 g입니다. 질량은 물질별이 아니라 전체적으로 보존됩니다.",
+    "vi": "n(CH₄) = 16,043 / 16,043 = 1,000 mol → n(CO₂) = 1,000 mol (1 : 1) → m = 44,009 g. Khối lượng được bảo toàn tổng thể, không phải theo từng chất."
+   },
+   "misconception_tag": "skips_mole_conversion"
+  },
+  {
+   "id": "q_stoi_003",
+   "topic": "stoichiometry",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "2.0 mol H₂ and 2.0 mol O₂ react (2H₂ + O₂ → 2H₂O). Which is the limiting reactant?",
+    "ko": "H₂ 2.0 mol과 O₂ 2.0 mol이 반응합니다(2H₂ + O₂ → 2H₂O). 한계 반응물은 무엇인가요?",
+    "vi": "2,0 mol H₂ và 2,0 mol O₂ phản ứng (2H₂ + O₂ → 2H₂O). Chất nào hết trước?"
+   },
+   "options": {
+    "en": [
+     "O₂",
+     "H₂",
+     "Neither; they are equal",
+     "H₂O"
+    ],
+    "ko": [
+     "O₂",
+     "H₂",
+     "둘 다 아님(양이 같음)",
+     "H₂O"
+    ],
+    "vi": [
+     "O₂",
+     "H₂",
+     "Không chất nào; chúng bằng nhau",
+     "H₂O"
+    ]
+   },
+   "answer_index": 1,
+   "explanation": {
+    "en": "2.0 mol H₂ needs only 1.0 mol O₂, so H₂ runs out first; 1.0 mol O₂ is left over and 2.0 mol H₂O forms.",
+    "ko": "H₂ 2.0 mol은 O₂ 1.0 mol만 필요하므로 H₂가 먼저 소모됩니다. O₂ 1.0 mol이 남고 H₂O 2.0 mol이 생성됩니다.",
+    "vi": "2,0 mol H₂ chỉ cần 1,0 mol O₂, nên H₂ hết trước; dư 1,0 mol O₂ và tạo 2,0 mol H₂O."
+   },
+   "misconception_tag": "limiting_reactant_by_mass_or_amount_only"
+  },
+  {
+   "id": "q_stoi_004",
+   "topic": "stoichiometry",
+   "level": "high_school",
+   "difficulty": "hard",
+   "type": "multiple_choice",
+   "question": {
+    "en": "4.032 g of H₂ reacts with excess O₂ and 30.0 g of water is collected. What is the percent yield? (M(H₂) = 2.016, M(H₂O) = 18.015 g/mol)",
+    "ko": "H₂ 4.032 g이 과량의 O₂와 반응하여 물 30.0 g을 얻었습니다. 수득률은 얼마인가요? (M(H₂) = 2.016, M(H₂O) = 18.015 g/mol)",
+    "vi": "4,032 g H₂ phản ứng với O₂ dư, thu được 30,0 g nước. Hiệu suất là bao nhiêu? (M(H₂) = 2,016; M(H₂O) = 18,015 g/mol)"
+   },
+   "options": {
+    "en": [
+     "120%",
+     "13.4%",
+     "74.4%",
+     "83.3%"
+    ],
+    "ko": [
+     "120%",
+     "13.4%",
+     "74.4%",
+     "83.3%"
+    ],
+    "vi": [
+     "120%",
+     "13,4%",
+     "74,4%",
+     "83,3%"
+    ]
+   },
+   "answer_index": 3,
+   "explanation": {
+    "en": "Theoretical: 2.000 mol H₂ → 2.000 mol H₂O = 36.03 g. Yield = 30.0 / 36.03 × 100% = 83.3%.",
+    "ko": "이론적 수득량: H₂ 2.000 mol → H₂O 2.000 mol = 36.03 g. 수득률 = 30.0 / 36.03 × 100% = 83.3%입니다.",
+    "vi": "Lí thuyết: 2,000 mol H₂ → 2,000 mol H₂O = 36,03 g. Hiệu suất = 30,0 / 36,03 × 100% = 83,3%."
+   },
+   "misconception_tag": "confuses_actual_and_theoretical_yield"
+  },
+  {
+   "id": "q_stoi_005",
+   "topic": "stoichiometry",
+   "level": "university",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "25.00 mL of H₂SO₄ is titrated with 0.1000 mol/L NaOH; 30.00 mL of NaOH is required (H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O). What is c(H₂SO₄)?",
+    "ko": "H₂SO₄ 25.00 mL를 0.1000 mol/L NaOH로 적정하였더니 30.00 mL가 필요했습니다(H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O). c(H₂SO₄)는 얼마인가요?",
+    "vi": "Chuẩn độ 25,00 mL H₂SO₄ bằng NaOH 0,1000 mol/L thì cần 30,00 mL NaOH (H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O). c(H₂SO₄) là bao nhiêu?"
+   },
+   "options": {
+    "en": [
+     "0.06000 mol/L",
+     "0.1200 mol/L",
+     "0.08333 mol/L",
+     "0.2400 mol/L"
+    ],
+    "ko": [
+     "0.06000 mol/L",
+     "0.1200 mol/L",
+     "0.08333 mol/L",
+     "0.2400 mol/L"
+    ],
+    "vi": [
+     "0,06000 mol/L",
+     "0,1200 mol/L",
+     "0,08333 mol/L",
+     "0,2400 mol/L"
+    ]
+   },
+   "answer_index": 0,
+   "explanation": {
+    "en": "n(NaOH) = 0.1000 × 0.03000 = 3.000 × 10⁻³ mol; n(H₂SO₄) = 1.500 × 10⁻³ mol; c = 1.500 × 10⁻³ / 0.02500 = 0.06000 mol/L. Forgetting the 1 : 2 ratio gives 0.1200.",
+    "ko": "n(NaOH) = 0.1000 × 0.03000 = 3.000 × 10⁻³ mol, n(H₂SO₄) = 1.500 × 10⁻³ mol, c = 1.500 × 10⁻³ / 0.02500 = 0.06000 mol/L입니다. 1 : 2 비를 잊으면 0.1200이 나옵니다.",
+    "vi": "n(NaOH) = 0,1000 × 0,03000 = 3,000 × 10⁻³ mol; n(H₂SO₄) = 1,500 × 10⁻³ mol; c = 1,500 × 10⁻³ / 0,02500 = 0,06000 mol/L. Quên tỉ lệ 1 : 2 sẽ ra 0,1200."
+   },
+   "misconception_tag": "ignores_mole_ratio"
+  },
+  {
+   "id": "q_bohr_001",
+   "topic": "bohr_model_limitations",
+   "level": "middle_school",
+   "difficulty": "easy",
+   "type": "multiple_choice",
+   "question": {
+    "en": "Many atom diagrams show electrons moving in circles around the nucleus. What is the best description of these diagrams?",
+    "ko": "많은 원자 그림에서 전자가 원자핵 주위를 원을 그리며 돕니다. 이 그림에 대한 가장 알맞은 설명은 무엇인가요?",
+    "vi": "Nhiều hình vẽ nguyên tử cho thấy electron chạy vòng tròn quanh hạt nhân. Mô tả nào đúng nhất về các hình này?"
+   },
+   "options": {
+    "en": [
+     "They show the exact paths electrons follow",
+     "They are photographs taken with microscopes",
+     "They show that electrons are fixed in place",
+     "They are a simplified model; real electrons are described by probability clouds"
+    ],
+    "ko": [
+     "전자가 따라가는 정확한 경로를 보여 준다",
+     "현미경으로 찍은 사진이다",
+     "전자가 한 곳에 고정되어 있음을 보여 준다",
+     "단순화된 모형이며, 실제 전자는 확률 구름으로 기술된다"
+    ],
+    "vi": [
+     "Chúng cho thấy đường đi chính xác của electron",
+     "Chúng là ảnh chụp bằng kính hiển vi",
+     "Chúng cho thấy electron đứng yên một chỗ",
+     "Chúng là mô hình đơn giản hóa; electron thật được mô tả bằng đám mây xác suất"
+    ]
+   },
+   "answer_index": 3,
+   "explanation": {
+    "en": "Circular orbits come from the Bohr model, a useful simplification. Modern quantum theory describes electrons by orbitals (probability regions).",
+    "ko": "원 궤도는 유용한 단순화 모형인 보어 모형에서 나온 것입니다. 현대 양자론은 전자를 오비탈(확률 영역)로 기술합니다.",
+    "vi": "Quỹ đạo tròn bắt nguồn từ mô hình Bohr, một mô hình đơn giản hóa hữu ích. Lí thuyết lượng tử hiện đại mô tả electron bằng orbital (vùng xác suất)."
+   },
+   "misconception_tag": "takes_bohr_orbits_literally"
+  },
+  {
+   "id": "q_bohr_002",
+   "topic": "bohr_model_limitations",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "Which observation was the Bohr model able to explain successfully?",
+    "ko": "보어 모형이 성공적으로 설명한 현상은 무엇인가요?",
+    "vi": "Mô hình Bohr đã giải thích thành công hiện tượng nào?"
+   },
+   "options": {
+    "en": [
+     "The line spectrum of hydrogen",
+     "The spectra of all multi-electron atoms",
+     "The shapes of p orbitals",
+     "The bent shape of the water molecule"
+    ],
+    "ko": [
+     "수소의 선 스펙트럼",
+     "모든 다전자 원자의 스펙트럼",
+     "p 오비탈의 모양",
+     "물 분자의 굽은 모양"
+    ],
+    "vi": [
+     "Quang phổ vạch của hiđro",
+     "Quang phổ của mọi nguyên tử nhiều electron",
+     "Hình dạng orbital p",
+     "Hình dạng gấp khúc của phân tử nước"
+    ]
+   },
+   "answer_index": 0,
+   "explanation": {
+    "en": "Bohr's quantized energy levels reproduce the hydrogen line spectrum (e.g., 656 nm red line), but the model fails for multi-electron atoms and cannot describe orbital shapes or molecular geometry.",
+    "ko": "보어의 양자화된 에너지 준위는 수소의 선 스펙트럼(예: 656 nm 빨간 선)을 재현하지만, 다전자 원자에는 맞지 않고 오비탈 모양이나 분자 구조도 설명하지 못합니다.",
+    "vi": "Các mức năng lượng lượng tử hóa của Bohr tái tạo được quang phổ vạch hiđro (ví dụ vạch đỏ 656 nm), nhưng mô hình thất bại với nguyên tử nhiều electron và không mô tả được hình dạng orbital hay hình học phân tử."
+   },
+   "misconception_tag": "overgeneralizes_bohr_success"
+  },
+  {
+   "id": "q_bohr_003",
+   "topic": "bohr_model_limitations",
+   "level": "high_school",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "What is the main difference between a Bohr 'orbit' and a quantum-mechanical 'orbital'?",
+    "ko": "보어의 '궤도'와 양자 역학의 '오비탈'의 주된 차이는 무엇인가요?",
+    "vi": "Điểm khác nhau chính giữa 'quỹ đạo' Bohr và 'orbital' cơ học lượng tử là gì?"
+   },
+   "options": {
+    "en": [
+     "There is no difference; they are two names for the same thing",
+     "An orbit holds 8 electrons; an orbital holds 18",
+     "An orbit is a fixed path; an orbital is a region where the electron is likely to be found",
+     "Orbitals exist only in hydrogen"
+    ],
+    "ko": [
+     "차이가 없다. 같은 것을 부르는 두 이름이다",
+     "궤도에는 전자 8개, 오비탈에는 18개가 들어간다",
+     "궤도는 정해진 경로이고, 오비탈은 전자가 발견될 가능성이 높은 영역이다",
+     "오비탈은 수소에만 존재한다"
+    ],
+    "vi": [
+     "Không khác nhau; đó là hai tên gọi của cùng một thứ",
+     "Quỹ đạo chứa 8 electron, orbital chứa 18",
+     "Quỹ đạo là đường đi cố định; orbital là vùng có khả năng cao tìm thấy electron",
+     "Orbital chỉ tồn tại ở hiđro"
+    ]
+   },
+   "answer_index": 2,
+   "explanation": {
+    "en": "An orbital is a wavefunction whose square gives a probability distribution; it holds at most 2 electrons. Bohr orbits are definite circular paths, which quantum mechanics rejects.",
+    "ko": "오비탈은 제곱하면 확률 분포를 주는 파동 함수이며 전자를 최대 2개 수용합니다. 보어 궤도는 확정된 원형 경로로, 양자 역학은 이를 인정하지 않습니다.",
+    "vi": "Orbital là hàm sóng mà bình phương của nó cho phân bố xác suất; mỗi orbital chứa tối đa 2 electron. Quỹ đạo Bohr là đường tròn xác định, điều mà cơ học lượng tử bác bỏ."
+   },
+   "misconception_tag": "equates_orbit_with_orbital"
+  },
+  {
+   "id": "q_bohr_004",
+   "topic": "bohr_model_limitations",
+   "level": "university",
+   "difficulty": "hard",
+   "type": "multiple_choice",
+   "question": {
+    "en": "Which principle is fundamentally violated by the idea of an electron moving in a definite circular orbit?",
+    "ko": "전자가 확정된 원 궤도를 따라 움직인다는 생각은 근본적으로 어떤 원리에 어긋나나요?",
+    "vi": "Ý tưởng electron chuyển động trên quỹ đạo tròn xác định vi phạm cơ bản nguyên lí nào?"
+   },
+   "options": {
+    "en": [
+     "The law of conservation of mass",
+     "The Heisenberg uncertainty principle",
+     "Avogadro's law",
+     "The law of definite proportions"
+    ],
+    "ko": [
+     "질량 보존 법칙",
+     "하이젠베르크의 불확정성 원리",
+     "아보가드로 법칙",
+     "일정 성분비 법칙"
+    ],
+    "vi": [
+     "Định luật bảo toàn khối lượng",
+     "Nguyên lí bất định Heisenberg",
+     "Định luật Avogadro",
+     "Định luật thành phần không đổi"
+    ]
+   },
+   "answer_index": 1,
+   "explanation": {
+    "en": "A definite orbit would require knowing an electron's position and momentum simultaneously with arbitrary precision, which the uncertainty principle (Δx·Δp ≥ ħ/2) forbids.",
+    "ko": "확정된 궤도는 전자의 위치와 운동량을 동시에 임의의 정밀도로 안다는 것을 뜻하며, 이는 불확정성 원리(Δx·Δp ≥ ħ/2)가 허용하지 않습니다.",
+    "vi": "Quỹ đạo xác định đòi hỏi biết đồng thời vị trí và động lượng electron với độ chính xác tùy ý, điều nguyên lí bất định (Δx·Δp ≥ ħ/2) không cho phép."
+   },
+   "misconception_tag": "ignores_uncertainty_principle"
+  },
+  {
+   "id": "q_bohr_005",
+   "topic": "bohr_model_limitations",
+   "level": "university",
+   "difficulty": "medium",
+   "type": "multiple_choice",
+   "question": {
+    "en": "Using E_n = -13.6 eV / n², what energy is released when a hydrogen electron falls from n = 3 to n = 2?",
+    "ko": "E_n = -13.6 eV / n²을 이용할 때, 수소 원자의 전자가 n = 3에서 n = 2로 떨어지면 방출되는 에너지는 얼마인가요?",
+    "vi": "Dùng E_n = -13,6 eV / n², năng lượng giải phóng khi electron hiđro chuyển từ n = 3 xuống n = 2 là bao nhiêu?"
+   },
+   "options": {
+    "en": [
+     "13.6 eV",
+     "3.40 eV",
+     "1.51 eV",
+     "1.89 eV"
+    ],
+    "ko": [
+     "13.6 eV",
+     "3.40 eV",
+     "1.51 eV",
+     "1.89 eV"
+    ],
+    "vi": [
+     "13,6 eV",
+     "3,40 eV",
+     "1,51 eV",
+     "1,89 eV"
+    ]
+   },
+   "answer_index": 3,
+   "explanation": {
+    "en": "ΔE = 13.6 × (1/2² - 1/3²) = 13.6 × 0.1389 = 1.89 eV (λ ≈ 656 nm). 3.40 and 1.51 eV are the energies of single levels, not the difference.",
+    "ko": "ΔE = 13.6 × (1/2² - 1/3²) = 13.6 × 0.1389 = 1.89 eV(λ ≈ 656 nm)입니다. 3.40 eV와 1.51 eV는 각 준위의 에너지 크기일 뿐 차이가 아닙니다.",
+    "vi": "ΔE = 13,6 × (1/2² - 1/3²) = 13,6 × 0,1389 = 1,89 eV (λ ≈ 656 nm). 3,40 và 1,51 eV là năng lượng từng mức, không phải hiệu."
+   },
+   "misconception_tag": "misapplies_bohr_energy_formula"
+  }
+ ]
+}

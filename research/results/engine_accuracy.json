@@ -1,0 +1,105 @@
+{
+  "molar_mass_vs_pubchem": [
+    {
+      "formula": "H2O",
+      "engine": 18.015,
+      "pubchem": 18.015,
+      "abs_diff": 0.0,
+      "within_rounding": true
+    },
+    {
+      "formula": "CO2",
+      "engine": 44.009,
+      "pubchem": 44.009,
+      "abs_diff": 0.0,
+      "within_rounding": true
+    },
+    {
+      "formula": "O2",
+      "engine": 31.998,
+      "pubchem": 31.998,
+      "abs_diff": 0.0,
+      "within_rounding": true
+    },
+    {
+      "formula": "N2",
+      "engine": 28.014,
+      "pubchem": 28.014,
+      "abs_diff": 0.0,
+      "within_rounding": true
+    },
+    {
+      "formula": "H2",
+      "engine": 2.016,
+      "pubchem": 2.016,
+      "abs_diff": 0.0,
+      "within_rounding": true
+    },
+    {
+      "formula": "NH3",
+      "engine": 17.031,
+      "pubchem": 17.031,
+      "abs_diff": 0.0,
+      "within_rounding": true
+    },
+    {
+      "formula": "CH4",
+      "engine": 16.043,
+      "pubchem": 16.043,
+      "abs_diff": 0.0,
+      "within_rounding": true
+    },
+    {
+      "formula": "C2H5OH",
+      "engine": 46.069,
+      "pubchem": 46.07,
+      "abs_diff": 0.001,
+      "within_rounding": true
+    },
+    {
+      "formula": "C6H12O6",
+      "engine": 180.156,
+      "pubchem": 180.16,
+      "abs_diff": 0.004,
+      "within_rounding": true
+    },
+    {
+      "formula": "HCl",
+      "engine": 36.458,
+      "pubchem": 36.46,
+      "abs_diff": 0.002,
+      "within_rounding": true
+    },
+    {
+      "formula": "NaCl",
+      "engine": 58.44,
+      "pubchem": 58.44,
+      "abs_diff": 0.0,
+      "within_rounding": true
+    },
+    {
+      "formula": "H2SO4",
+      "engine": 98.072,
+      "pubchem": 98.08,
+      "abs_diff": 0.008,
+      "within_rounding": true
+    },
+    {
+      "formula": "CH3COOH",
+      "engine": 60.052,
+      "pubchem": 60.05,
+      "abs_diff": 0.002,
+      "within_rounding": true
+    }
+  ],
+  "all_within_pubchem_rounding": true,
+  "mole_calc_latency_ms": {
+    "median": 0.08,
+    "p95": 0.247
+  },
+  "balance_latency_ms": {
+    "median": 1.79,
+    "max": 4.04
+  },
+  "nfr_under_100ms": true
+}

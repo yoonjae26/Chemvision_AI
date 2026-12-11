@@ -1,0 +1,1101 @@
+{
+ "source": "PubChem PUG REST, retrieved 2026-12-08",
+ "molecules": [
+  {
+   "id": "h2o",
+   "pubchem_cid": 962,
+   "formula": "H2O",
+   "name": {
+    "en": "Water",
+    "ko": "물",
+    "vi": "Nước"
+   },
+   "smiles": "O",
+   "description": {
+    "en": "Bent molecule (about 104.5°) because oxygen has two lone pairs; it is polar and forms hydrogen bonds.",
+    "ko": "산소의 비공유 전자쌍 2개 때문에 굽은형(약 104.5°) 구조를 가지며, 극성 분자로 수소 결합을 형성합니다.",
+    "vi": "Phân tử có dạng góc (khoảng 104,5°) do oxi có hai cặp electron không liên kết; phân tử phân cực và tạo liên kết hiđro."
+   },
+   "atoms": [
+    {
+     "element": "O",
+     "x": -0.2947,
+     "y": -0.2182,
+     "z": 0.1542
+    },
+    {
+     "element": "H",
+     "x": -0.0173,
+     "y": 0.6747,
+     "z": 0.4086
+    },
+    {
+     "element": "H",
+     "x": 0.3121,
+     "y": -0.4565,
+     "z": -0.5627
+    }
+   ],
+   "bonds": [
+    {
+     "a": 0,
+     "b": 1,
+     "order": 1
+    },
+    {
+     "a": 0,
+     "b": 2,
+     "order": 1
+    }
+   ],
+   "structure_type": "computed_3d",
+   "structure_note": "PubChem computed 3D conformer (MMFF94s). Computationally generated model.",
+   "source": {
+    "name": "PubChem CID 962",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/962",
+    "license": "Public domain (NCBI/NLM)"
+   }
+  },
+  {
+   "id": "co2",
+   "pubchem_cid": 280,
+   "formula": "CO2",
+   "name": {
+    "en": "Carbon dioxide",
+    "ko": "이산화 탄소",
+    "vi": "Cacbon đioxit"
+   },
+   "smiles": "C(=O)=O",
+   "description": {
+    "en": "Linear molecule with two C=O double bonds; the bond dipoles cancel, so the molecule is non-polar.",
+    "ko": "C=O 이중 결합 2개를 가진 직선형 분자로, 결합 쌍극자가 상쇄되어 무극성입니다.",
+    "vi": "Phân tử thẳng với hai liên kết đôi C=O; các mômen lưỡng cực triệt tiêu nên phân tử không phân cực."
+   },
+   "atoms": [
+    {
+     "element": "O",
+     "x": -1.197,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "element": "O",
+     "x": 1.197,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "element": "C",
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   ],
+   "bonds": [
+    {
+     "a": 0,
+     "b": 2,
+     "order": 2
+    },
+    {
+     "a": 1,
+     "b": 2,
+     "order": 2
+    }
+   ],
+   "structure_type": "computed_3d",
+   "structure_note": "PubChem computed 3D conformer (MMFF94s). Computationally generated model.",
+   "source": {
+    "name": "PubChem CID 280",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/280",
+    "license": "Public domain (NCBI/NLM)"
+   }
+  },
+  {
+   "id": "o2",
+   "pubchem_cid": 977,
+   "formula": "O2",
+   "name": {
+    "en": "Oxygen",
+    "ko": "산소",
+    "vi": "Khí oxi"
+   },
+   "smiles": "O=O",
+   "description": {
+    "en": "Diatomic molecule with a double bond (bond order 2). Molecular orbital theory explains why O2 is paramagnetic.",
+    "ko": "이중 결합(결합 차수 2)을 가진 이원자 분자입니다. 분자 궤도 이론은 O2가 상자성인 이유를 설명합니다.",
+    "vi": "Phân tử hai nguyên tử với liên kết đôi (bậc liên kết 2). Thuyết orbital phân tử giải thích vì sao O2 thuận từ."
+   },
+   "atoms": [
+    {
+     "element": "O",
+     "x": -0.616,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "element": "O",
+     "x": 0.616,
+     "y": 0.0,
+     "z": 0.0
+    }
+   ],
+   "bonds": [
+    {
+     "a": 0,
+     "b": 1,
+     "order": 2
+    }
+   ],
+   "structure_type": "computed_3d",
+   "structure_note": "PubChem computed 3D conformer (MMFF94s). Computationally generated model.",
+   "source": {
+    "name": "PubChem CID 977",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/977",
+    "license": "Public domain (NCBI/NLM)"
+   }
+  },
+  {
+   "id": "n2",
+   "pubchem_cid": 947,
+   "formula": "N2",
+   "name": {
+    "en": "Nitrogen",
+    "ko": "질소",
+    "vi": "Khí nitơ"
+   },
+   "smiles": "N#N",
+   "description": {
+    "en": "Diatomic molecule with a very strong triple bond, which makes N2 relatively unreactive.",
+    "ko": "매우 강한 삼중 결합을 가진 이원자 분자로, 그래서 N2는 반응성이 비교적 낮습니다.",
+    "vi": "Phân tử hai nguyên tử với liên kết ba rất bền nên N2 khá trơ."
+   },
+   "atoms": [
+    {
+     "element": "N",
+     "x": -0.556,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "element": "N",
+     "x": 0.556,
+     "y": 0.0,
+     "z": 0.0
+    }
+   ],
+   "bonds": [
+    {
+     "a": 0,
+     "b": 1,
+     "order": 3
+    }
+   ],
+   "structure_type": "computed_3d",
+   "structure_note": "PubChem computed 3D conformer (MMFF94s). Computationally generated model.",
+   "source": {
+    "name": "PubChem CID 947",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/947",
+    "license": "Public domain (NCBI/NLM)"
+   }
+  },
+  {
+   "id": "h2",
+   "pubchem_cid": 783,
+   "formula": "H2",
+   "name": {
+    "en": "Hydrogen",
+    "ko": "수소",
+    "vi": "Khí hiđro"
+   },
+   "smiles": "[HH]",
+   "description": {
+    "en": "The simplest molecule: two hydrogen atoms sharing one pair of electrons (single covalent bond).",
+    "ko": "가장 간단한 분자로, 두 수소 원자가 전자쌍 하나를 공유합니다(단일 공유 결합).",
+    "vi": "Phân tử đơn giản nhất: hai nguyên tử hiđro dùng chung một cặp electron (liên kết cộng hóa trị đơn)."
+   },
+   "atoms": [
+    {
+     "element": "H",
+     "x": -0.3705,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "element": "H",
+     "x": 0.3705,
+     "y": 0.0,
+     "z": 0.0
+    }
+   ],
+   "bonds": [
+    {
+     "a": 0,
+     "b": 1,
+     "order": 1
+    }
+   ],
+   "structure_type": "experimental_geometry",
+   "structure_note": "Bond length 0.741 Å from NIST CCCBDB (PubChem has no 3D record for H2).",
+   "source": {
+    "name": "PubChem CID 783",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/783",
+    "license": "Public domain (NCBI/NLM)"
+   }
+  },
+  {
+   "id": "nh3",
+   "pubchem_cid": 222,
+   "formula": "NH3",
+   "name": {
+    "en": "Ammonia",
+    "ko": "암모니아",
+    "vi": "Amoniac"
+   },
+   "smiles": "N",
+   "description": {
+    "en": "Trigonal pyramidal molecule (about 107°) because nitrogen has one lone pair; it is a weak base.",
+    "ko": "질소의 비공유 전자쌍 1개 때문에 삼각뿔형(약 107°) 구조를 가지며, 약염기입니다.",
+    "vi": "Phân tử dạng chóp tam giác (khoảng 107°) do nitơ có một cặp electron không liên kết; là một bazơ yếu."
+   },
+   "atoms": [
+    {
+     "element": "N",
+     "x": -0.1929,
+     "y": -0.0275,
+     "z": -0.2223
+    },
+    {
+     "element": "H",
+     "x": -0.6345,
+     "y": 0.2631,
+     "z": 0.6488
+    },
+    {
+     "element": "H",
+     "x": 0.5328,
+     "y": 0.6621,
+     "z": -0.413
+    },
+    {
+     "element": "H",
+     "x": 0.2946,
+     "y": -0.8976,
+     "z": -0.0134
+    }
+   ],
+   "bonds": [
+    {
+     "a": 0,
+     "b": 1,
+     "order": 1
+    },
+    {
+     "a": 0,
+     "b": 2,
+     "order": 1
+    },
+    {
+     "a": 0,
+     "b": 3,
+     "order": 1
+    }
+   ],
+   "structure_type": "computed_3d",
+   "structure_note": "PubChem computed 3D conformer (MMFF94s). Computationally generated model.",
+   "source": {
+    "name": "PubChem CID 222",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/222",
+    "license": "Public domain (NCBI/NLM)"
+   }
+  },
+  {
+   "id": "ch4",
+   "pubchem_cid": 297,
+   "formula": "CH4",
+   "name": {
+    "en": "Methane",
+    "ko": "메테인",
+    "vi": "Metan"
+   },
+   "smiles": "C",
+   "description": {
+    "en": "Tetrahedral molecule with H–C–H angles of about 109.5°; the main component of natural gas.",
+    "ko": "H–C–H 결합각이 약 109.5°인 정사면체 분자로, 천연가스의 주성분입니다.",
+    "vi": "Phân tử tứ diện đều với góc H–C–H khoảng 109,5°; thành phần chính của khí thiên nhiên."
+   },
+   "atoms": [
+    {
+     "element": "C",
+     "x": 0.0,
+     "y": -0.0,
+     "z": 0.0
+    },
+    {
+     "element": "H",
+     "x": 0.5541,
+     "y": 0.7996,
+     "z": 0.4965
+    },
+    {
+     "element": "H",
+     "x": 0.6833,
+     "y": -0.8134,
+     "z": -0.2536
+    },
+    {
+     "element": "H",
+     "x": -0.7782,
+     "y": -0.3735,
+     "z": 0.6692
+    },
+    {
+     "element": "H",
+     "x": -0.4593,
+     "y": 0.3874,
+     "z": -0.9121
+    }
+   ],
+   "bonds": [
+    {
+     "a": 0,
+     "b": 1,
+     "order": 1
+    },
+    {
+     "a": 0,
+     "b": 2,
+     "order": 1
+    },
+    {
+     "a": 0,
+     "b": 3,
+     "order": 1
+    },
+    {
+     "a": 0,
+     "b": 4,
+     "order": 1
+    }
+   ],
+   "structure_type": "computed_3d",
+   "structure_note": "PubChem computed 3D conformer (MMFF94s). Computationally generated model.",
+   "source": {
+    "name": "PubChem CID 297",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/297",
+    "license": "Public domain (NCBI/NLM)"
+   }
+  },
+  {
+   "id": "c2h5oh",
+   "pubchem_cid": 702,
+   "formula": "C2H5OH",
+   "name": {
+    "en": "Ethanol",
+    "ko": "에탄올",
+    "vi": "Etanol"
+   },
+   "smiles": "CCO",
+   "description": {
+    "en": "Contains a hydroxyl (–OH) group, so it is polar and mixes with water through hydrogen bonding.",
+    "ko": "하이드록시기(–OH)를 가져 극성이며, 수소 결합으로 물과 잘 섞입니다.",
+    "vi": "Có nhóm hiđroxyl (–OH) nên phân cực và tan tốt trong nước nhờ liên kết hiđro."
+   },
+   "atoms": [
+    {
+     "element": "O",
+     "x": -1.5367,
+     "y": 0.3114,
+     "z": -0.0886
+    },
+    {
+     "element": "C",
+     "x": -0.4118,
+     "y": -0.5548,
+     "z": -0.0886
+    },
+    {
+     "element": "C",
+     "x": 0.852,
+     "y": 0.2785,
+     "z": -0.0886
+    },
+    {
+     "element": "H",
+     "x": -0.4613,
+     "y": -1.2003,
+     "z": 0.7933
+    },
+    {
+     "element": "H",
+     "x": -0.4607,
+     "y": -1.1821,
+     "z": -0.9832
+    },
+    {
+     "element": "H",
+     "x": 1.7395,
+     "y": -0.3603,
+     "z": -0.1063
+    },
+    {
+     "element": "H",
+     "x": 0.8771,
+     "y": 0.9424,
+     "z": -0.959
+    },
+    {
+     "element": "H",
+     "x": 0.8961,
+     "y": 0.9169,
+     "z": 0.8
+    },
+    {
+     "element": "H",
+     "x": -1.4946,
+     "y": 0.8481,
+     "z": 0.7213
+    }
+   ],
+   "bonds": [
+    {
+     "a": 0,
+     "b": 1,
+     "order": 1
+    },
+    {
+     "a": 0,
+     "b": 8,
+     "order": 1
+    },
+    {
+     "a": 1,
+     "b": 2,
+     "order": 1
+    },
+    {
+     "a": 1,
+     "b": 3,
+     "order": 1
+    },
+    {
+     "a": 1,
+     "b": 4,
+     "order": 1
+    },
+    {
+     "a": 2,
+     "b": 5,
+     "order": 1
+    },
+    {
+     "a": 2,
+     "b": 6,
+     "order": 1
+    },
+    {
+     "a": 2,
+     "b": 7,
+     "order": 1
+    }
+   ],
+   "structure_type": "computed_3d",
+   "structure_note": "PubChem computed 3D conformer (MMFF94s). Computationally generated model.",
+   "source": {
+    "name": "PubChem CID 702",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/702",
+    "license": "Public domain (NCBI/NLM)"
+   }
+  },
+  {
+   "id": "c6h12o6",
+   "pubchem_cid": 5793,
+   "formula": "C6H12O6",
+   "name": {
+    "en": "Glucose",
+    "ko": "포도당",
+    "vi": "Glucozơ"
+   },
+   "smiles": "C(C1C(C(C(C(O1)O)O)O)O)O",
+   "description": {
+    "en": "A sugar that exists mainly as a six-membered ring in water; a primary energy source for cells.",
+    "ko": "물속에서 주로 6원자 고리 형태로 존재하는 당으로, 세포의 주요 에너지원입니다.",
+    "vi": "Một loại đường tồn tại chủ yếu ở dạng vòng sáu cạnh trong nước; nguồn năng lượng chính của tế bào."
+   },
+   "atoms": [
+    {
+     "element": "O",
+     "x": -0.5846,
+     "y": 1.262,
+     "z": 0.3115
+    },
+    {
+     "element": "O",
+     "x": -0.8037,
+     "y": -2.345,
+     "z": -0.2843
+    },
+    {
+     "element": "O",
+     "x": 1.9456,
+     "y": -1.966,
+     "z": 0.5241
+    },
+    {
+     "element": "O",
+     "x": 2.9442,
+     "y": 0.6447,
+     "z": -0.4074
+    },
+    {
+     "element": "O",
+     "x": 1.2055,
+     "y": 2.7585,
+     "z": 0.3119
+    },
+    {
+     "element": "O",
+     "x": -3.2909,
+     "y": 1.075,
+     "z": -0.132
+    },
+    {
+     "element": "C",
+     "x": -0.2894,
+     "y": -1.1437,
+     "z": 0.2845
+    },
+    {
+     "element": "C",
+     "x": 1.1689,
+     "y": -0.9676,
+     "z": -0.1395
+    },
+    {
+     "element": "C",
+     "x": -1.1378,
+     "y": 0.0412,
+     "z": -0.183
+    },
+    {
+     "element": "C",
+     "x": 1.6915,
+     "y": 0.4184,
+     "z": 0.2384
+    },
+    {
+     "element": "C",
+     "x": 0.7221,
+     "y": 1.5165,
+     "z": -0.1989
+    },
+    {
+     "element": "C",
+     "x": -2.5717,
+     "y": -0.0544,
+     "z": 0.3285
+    },
+    {
+     "element": "H",
+     "x": -0.3415,
+     "y": -1.2489,
+     "z": 1.3751
+    },
+    {
+     "element": "H",
+     "x": 1.2899,
+     "y": -1.1454,
+     "z": -1.2152
+    },
+    {
+     "element": "H",
+     "x": -1.1715,
+     "y": 0.0935,
+     "z": -1.2798
+    },
+    {
+     "element": "H",
+     "x": 1.8785,
+     "y": 0.4631,
+     "z": 1.3181
+    },
+    {
+     "element": "H",
+     "x": 0.68,
+     "y": 1.6174,
+     "z": -1.2895
+    },
+    {
+     "element": "H",
+     "x": -2.6083,
+     "y": -0.0502,
+     "z": 1.423
+    },
+    {
+     "element": "H",
+     "x": -3.0731,
+     "y": -0.9548,
+     "z": -0.0377
+    },
+    {
+     "element": "H",
+     "x": -0.7681,
+     "y": -2.2582,
+     "z": -1.2521
+    },
+    {
+     "element": "H",
+     "x": 1.5806,
+     "y": -2.8323,
+     "z": 0.2745
+    },
+    {
+     "element": "H",
+     "x": 2.7998,
+     "y": 0.6022,
+     "z": -1.3682
+    },
+    {
+     "element": "H",
+     "x": 1.5709,
+     "y": 2.6066,
+     "z": 1.1993
+    },
+    {
+     "element": "H",
+     "x": -2.8359,
+     "y": 1.8685,
+     "z": 0.1985
+    }
+   ],
+   "bonds": [
+    {
+     "a": 0,
+     "b": 8,
+     "order": 1
+    },
+    {
+     "a": 0,
+     "b": 10,
+     "order": 1
+    },
+    {
+     "a": 1,
+     "b": 6,
+     "order": 1
+    },
+    {
+     "a": 1,
+     "b": 19,
+     "order": 1
+    },
+    {
+     "a": 2,
+     "b": 7,
+     "order": 1
+    },
+    {
+     "a": 2,
+     "b": 20,
+     "order": 1
+    },
+    {
+     "a": 3,
+     "b": 9,
+     "order": 1
+    },
+    {
+     "a": 3,
+     "b": 21,
+     "order": 1
+    },
+    {
+     "a": 4,
+     "b": 10,
+     "order": 1
+    },
+    {
+     "a": 4,
+     "b": 22,
+     "order": 1
+    },
+    {
+     "a": 5,
+     "b": 11,
+     "order": 1
+    },
+    {
+     "a": 5,
+     "b": 23,
+     "order": 1
+    },
+    {
+     "a": 6,
+     "b": 7,
+     "order": 1
+    },
+    {
+     "a": 6,
+     "b": 8,
+     "order": 1
+    },
+    {
+     "a": 6,
+     "b": 12,
+     "order": 1
+    },
+    {
+     "a": 7,
+     "b": 9,
+     "order": 1
+    },
+    {
+     "a": 7,
+     "b": 13,
+     "order": 1
+    },
+    {
+     "a": 8,
+     "b": 11,
+     "order": 1
+    },
+    {
+     "a": 8,
+     "b": 14,
+     "order": 1
+    },
+    {
+     "a": 9,
+     "b": 10,
+     "order": 1
+    },
+    {
+     "a": 9,
+     "b": 15,
+     "order": 1
+    },
+    {
+     "a": 10,
+     "b": 16,
+     "order": 1
+    },
+    {
+     "a": 11,
+     "b": 17,
+     "order": 1
+    },
+    {
+     "a": 11,
+     "b": 18,
+     "order": 1
+    }
+   ],
+   "structure_type": "computed_3d",
+   "structure_note": "PubChem computed 3D conformer (MMFF94s). Computationally generated model.",
+   "source": {
+    "name": "PubChem CID 5793",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5793",
+    "license": "Public domain (NCBI/NLM)"
+   }
+  },
+  {
+   "id": "hcl",
+   "pubchem_cid": 313,
+   "formula": "HCl",
+   "name": {
+    "en": "Hydrogen chloride",
+    "ko": "염화 수소",
+    "vi": "Hiđro clorua"
+   },
+   "smiles": "Cl",
+   "description": {
+    "en": "Polar diatomic molecule; dissolved in water it forms hydrochloric acid, a strong acid.",
+    "ko": "극성 이원자 분자로, 물에 녹으면 강산인 염산이 됩니다.",
+    "vi": "Phân tử hai nguyên tử phân cực; tan trong nước tạo axit clohiđric, một axit mạnh."
+   },
+   "atoms": [
+    {
+     "element": "Cl",
+     "x": -0.3029,
+     "y": 0.1027,
+     "z": 0.5692
+    },
+    {
+     "element": "H",
+     "x": 0.3029,
+     "y": -0.1027,
+     "z": -0.5692
+    }
+   ],
+   "bonds": [
+    {
+     "a": 0,
+     "b": 1,
+     "order": 1
+    }
+   ],
+   "structure_type": "computed_3d",
+   "structure_note": "PubChem computed 3D conformer (MMFF94s). Computationally generated model.",
+   "source": {
+    "name": "PubChem CID 313",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/313",
+    "license": "Public domain (NCBI/NLM)"
+   }
+  },
+  {
+   "id": "nacl",
+   "pubchem_cid": 5234,
+   "formula": "NaCl",
+   "name": {
+    "en": "Sodium chloride",
+    "ko": "염화 소듐",
+    "vi": "Natri clorua"
+   },
+   "smiles": "[Na+].[Cl-]",
+   "description": {
+    "en": "An ionic compound. In a solid it forms a cubic lattice of Na+ and Cl- ions; there is no discrete NaCl molecule. The model shows one ion pair only.",
+    "ko": "이온 화합물입니다. 고체에서는 Na+와 Cl- 이온이 입방 격자를 이루며, 독립된 NaCl 분자는 없습니다. 모델은 이온쌍 하나만 보여 줍니다.",
+    "vi": "Hợp chất ion. Ở trạng thái rắn, các ion Na+ và Cl- tạo mạng tinh thể lập phương; không có phân tử NaCl riêng lẻ. Mô hình chỉ biểu diễn một cặp ion."
+   },
+   "atoms": [
+    {
+     "element": "Na",
+     "x": -1.1805,
+     "y": 0.0,
+     "z": 0.0,
+     "charge": 1
+    },
+    {
+     "element": "Cl",
+     "x": 1.1805,
+     "y": 0.0,
+     "z": 0.0,
+     "charge": -1
+    }
+   ],
+   "bonds": [
+    {
+     "a": 0,
+     "b": 1,
+     "order": 1,
+     "ionic": true
+    }
+   ],
+   "structure_type": "illustrative",
+   "structure_note": "Hand-built ion pair at the gas-phase Na–Cl distance (2.361 Å). Illustrative model, not a lattice structure.",
+   "source": {
+    "name": "PubChem CID 5234 (identifiers); NIST CCCBDB (gas-phase bond length)",
+    "license": "Public domain (NCBI); NIST public data"
+   }
+  },
+  {
+   "id": "h2so4",
+   "pubchem_cid": 1118,
+   "formula": "H2SO4",
+   "name": {
+    "en": "Sulfuric acid",
+    "ko": "황산",
+    "vi": "Axit sunfuric"
+   },
+   "smiles": "OS(=O)(=O)O",
+   "description": {
+    "en": "Sulfur is surrounded tetrahedrally by four oxygen atoms; a strong diprotic acid.",
+    "ko": "황 원자가 네 개의 산소 원자에 사면체로 둘러싸여 있으며, 2가 강산입니다.",
+    "vi": "Nguyên tử lưu huỳnh được bao quanh bởi bốn nguyên tử oxi theo dạng tứ diện; là axit mạnh hai nấc."
+   },
+   "atoms": [
+    {
+     "element": "S",
+     "x": 0.0007,
+     "y": -0.001,
+     "z": -0.5841
+    },
+    {
+     "element": "O",
+     "x": 1.2749,
+     "y": 0.0347,
+     "z": 0.4315
+    },
+    {
+     "element": "O",
+     "x": -1.276,
+     "y": -0.0334,
+     "z": 0.4289
+    },
+    {
+     "element": "O",
+     "x": -0.0331,
+     "y": 1.2569,
+     "z": -1.3051
+    },
+    {
+     "element": "O",
+     "x": 0.0359,
+     "y": -1.2612,
+     "z": -1.3011
+    },
+    {
+     "element": "H",
+     "x": 1.2116,
+     "y": 0.6904,
+     "z": 1.1652
+    },
+    {
+     "element": "H",
+     "x": -1.2143,
+     "y": -0.6867,
+     "z": 1.1647
+    }
+   ],
+   "bonds": [
+    {
+     "a": 0,
+     "b": 1,
+     "order": 1
+    },
+    {
+     "a": 0,
+     "b": 2,
+     "order": 1
+    },
+    {
+     "a": 0,
+     "b": 3,
+     "order": 2
+    },
+    {
+     "a": 0,
+     "b": 4,
+     "order": 2
+    },
+    {
+     "a": 1,
+     "b": 5,
+     "order": 1
+    },
+    {
+     "a": 2,
+     "b": 6,
+     "order": 1
+    }
+   ],
+   "structure_type": "computed_3d",
+   "structure_note": "PubChem computed 3D conformer (MMFF94s). Computationally generated model.",
+   "source": {
+    "name": "PubChem CID 1118",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/1118",
+    "license": "Public domain (NCBI/NLM)"
+   }
+  },
+  {
+   "id": "ch3cooh",
+   "pubchem_cid": 176,
+   "formula": "CH3COOH",
+   "name": {
+    "en": "Acetic acid",
+    "ko": "아세트산",
+    "vi": "Axit axetic"
+   },
+   "smiles": "CC(=O)O",
+   "description": {
+    "en": "A carboxylic acid (–COOH); the weak acid that gives vinegar its sour taste.",
+    "ko": "카복실산(–COOH)으로, 식초의 신맛을 내는 약산입니다.",
+    "vi": "Một axit cacboxylic (–COOH); axit yếu tạo vị chua của giấm."
+   },
+   "atoms": [
+    {
+     "element": "O",
+     "x": -0.7957,
+     "y": 1.2644,
+     "z": -0.0
+    },
+    {
+     "element": "O",
+     "x": -1.4722,
+     "y": -0.9124,
+     "z": -0.0
+    },
+    {
+     "element": "C",
+     "x": 0.8821,
+     "y": -0.3762,
+     "z": -0.0
+    },
+    {
+     "element": "C",
+     "x": -0.5829,
+     "y": -0.0742,
+     "z": 0.0008
+    },
+    {
+     "element": "H",
+     "x": 1.3446,
+     "y": 0.0324,
+     "z": -0.9019
+    },
+    {
+     "element": "H",
+     "x": 1.3478,
+     "y": 0.043,
+     "z": 0.8954
+    },
+    {
+     "element": "H",
+     "x": 1.0285,
+     "y": -1.4602,
+     "z": 0.0066
+    },
+    {
+     "element": "H",
+     "x": -1.752,
+     "y": 1.4835,
+     "z": -0.0006
+    }
+   ],
+   "bonds": [
+    {
+     "a": 0,
+     "b": 3,
+     "order": 1
+    },
+    {
+     "a": 0,
+     "b": 7,
+     "order": 1
+    },
+    {
+     "a": 1,
+     "b": 3,
+     "order": 2
+    },
+    {
+     "a": 2,
+     "b": 3,
+     "order": 1
+    },
+    {
+     "a": 2,
+     "b": 4,
+     "order": 1
+    },
+    {
+     "a": 2,
+     "b": 5,
+     "order": 1
+    },
+    {
+     "a": 2,
+     "b": 6,
+     "order": 1
+    }
+   ],
+   "structure_type": "computed_3d",
+   "structure_note": "PubChem computed 3D conformer (MMFF94s). Computationally generated model.",
+   "source": {
+    "name": "PubChem CID 176",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/176",
+    "license": "Public domain (NCBI/NLM)"
+   }
+  }
+ ]
+}

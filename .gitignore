@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+*.db
+.env
+.pytest_cache/
+
+# generated files
+backend/storage/
+backend/test_chemvision_*.db
+backend/test_storage_*/
+ai/outputs/
+ai/models/

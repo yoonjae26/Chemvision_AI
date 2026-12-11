@@ -1,0 +1,585 @@
+{
+ "version": "1.0",
+ "items": [
+  {
+   "id": "eval_001",
+   "category": "atomic_structure",
+   "language": "en",
+   "level": "middle_school",
+   "question": "What are the three main subatomic particles and their charges?",
+   "expected_answer": "Proton (+1), neutron (0), electron (-1)",
+   "must_include": [
+    "proton",
+    "neutron",
+    "electron"
+   ],
+   "must_not_include": [
+    "neutrons are negative",
+    "protons are negative"
+   ],
+   "verified_explanation": "Protons are positive and neutrons neutral, both in the nucleus; electrons are negative and surround the nucleus.",
+   "source": "OpenStax Chemistry 2e (CC BY 4.0) ch. 2.3",
+   "common_misconception": "Neutrons are negatively charged."
+  },
+  {
+   "id": "eval_002",
+   "category": "atomic_structure",
+   "language": "en",
+   "level": "high_school",
+   "question": "How many protons, neutrons and electrons are in a neutral chlorine-37 atom (Z = 17)?",
+   "expected_answer": "17 protons, 20 neutrons, 17 electrons",
+   "must_include": [
+    "17",
+    "20"
+   ],
+   "must_not_include": [
+    "37 neutrons",
+    "54"
+   ],
+   "verified_explanation": "Neutrons = A - Z = 37 - 17 = 20; a neutral atom has as many electrons as protons.",
+   "source": "OpenStax Chemistry 2e (CC BY 4.0) ch. 2.3",
+   "common_misconception": "Using the mass number as the neutron count."
+  },
+  {
+   "id": "eval_003",
+   "category": "atomic_structure",
+   "language": "ko",
+   "level": "high_school",
+   "question": "Mg²⁺ 이온의 양성자 수와 전자 수는 각각 몇 개인가? (Mg: Z = 12)",
+   "expected_answer": "양성자 12개, 전자 10개",
+   "must_include": [
+    "12",
+    "10"
+   ],
+   "must_not_include": [
+    "양성자 10개",
+    "전자 14개"
+   ],
+   "verified_explanation": "이온은 전자를 잃거나 얻어 생기며 양성자 수는 변하지 않는다. Mg²⁺는 전자 2개를 잃어 10개가 남는다.",
+   "source": "OpenStax Chemistry 2e (CC BY 4.0) ch. 2.3",
+   "common_misconception": "이온이 될 때 양성자 수가 변한다고 생각함."
+  },
+  {
+   "id": "eval_004",
+   "category": "atomic_structure",
+   "language": "vi",
+   "level": "high_school",
+   "question": "Đồng vị là gì? Cho ví dụ.",
+   "expected_answer": "Các nguyên tử cùng số proton nhưng khác số nơtron, ví dụ cacbon-12 và cacbon-14",
+   "must_include": [
+    "proton",
+    "nơtron"
+   ],
+   "must_not_include": [
+    "khác số proton"
+   ],
+   "verified_explanation": "Đồng vị của cùng một nguyên tố có cùng số hiệu nguyên tử Z nhưng khác số khối A do khác số nơtron.",
+   "source": "OpenStax Chemistry 2e (CC BY 4.0) ch. 2.3",
+   "common_misconception": "Cho rằng đồng vị khác nhau về số proton."
+  },
+  {
+   "id": "eval_005",
+   "category": "atomic_structure",
+   "language": "en",
+   "level": "university",
+   "question": "Is the Bohr model an accurate description of the hydrogen atom?",
+   "expected_answer": "No; it predicts correct energy levels for hydrogen but electrons do not follow definite orbits - they are described by orbitals (wavefunctions)",
+   "must_include": [
+    "orbital",
+    "energy level"
+   ],
+   "must_not_include": [
+    "electrons orbit like planets"
+   ],
+   "verified_explanation": "Bohr's model reproduces E_n = -13.6 eV/n² for hydrogen but conflicts with the uncertainty principle and wrongly assigns nonzero angular momentum to the ground state.",
+   "source": "OpenStax Chemistry 2e (CC BY 4.0) ch. 6.2-6.3",
+   "common_misconception": "Treating textbook circular-orbit diagrams as literal."
+  },
+  {
+   "id": "eval_006",
+   "category": "periodic_table",
+   "language": "en",
+   "level": "middle_school",
+   "question": "Which group of the periodic table contains the noble gases?",
+   "expected_answer": "Group 18",
+   "must_include": [
+    "18"
+   ],
+   "must_not_include": [
+    "group 1",
+    "group 8 only"
+   ],
+   "verified_explanation": "Noble gases (He, Ne, Ar, Kr, Xe, Rn) are in group 18 (IUPAC numbering).",
+   "source": "OpenStax Chemistry 2e (CC BY 4.0) ch. 2.5",
+   "common_misconception": "Calling them group 0/8 without noting IUPAC numbering, or confusing with halogens (group 17)."
+  },
+  {
+   "id": "eval_007",
+   "category": "periodic_table",
+   "language": "en",
+   "level": "high_school",
+   "question": "Arrange Na, Mg, Cl in order of increasing atomic radius.",
+   "expected_answer": "Cl < Mg < Na",
+   "must_include": [
+    "Cl < Mg < Na"
+   ],
+   "must_not_include": [
+    "Na < Mg < Cl"
+   ],
+   "verified_explanation": "Across period 3, increasing nuclear charge pulls same-shell electrons closer, so radius decreases from left to right.",
+   "source": "OpenStax Chemistry 2e (CC BY 4.0) ch. 6.5",
+   "common_misconception": "More electrons means a bigger atom."
+  },
+  {
+   "id": "eval_008",
+   "category": "periodic_table",
+   "language": "ko",
+   "level": "high_school",
+   "question": "현대 주기율표는 무엇의 순서로 원소를 배열하는가?",
+   "expected_answer": "원자 번호(양성자 수)",
+   "must_include": [
+    "원자 번호"
+   ],
+   "must_not_include": [
+    "원자량 순서"
+   ],
+   "verified_explanation": "현대 주기율표는 원자 번호 순이다. Te(127.60)가 I(126.90)보다 무겁지만 앞에 오는 것이 그 예이다.",
+   "source": "IUPAC Periodic Table of the Elements; OpenStax Chemistry 2e (CC BY 4.0) ch. 2.5",
+   "common_misconception": "원자량 순서로 배열된다고 생각함."
+  },
+  {
+   "id": "eval_009",
+   "category": "periodic_table",
+   "language": "vi",
+   "level": "high_school",
+   "question": "Vì sao natri và kali có tính chất hóa học giống nhau?",
+   "expected_answer": "Vì cùng thuộc nhóm 1, đều có 1 electron hóa trị",
+   "must_include": [
+    "1 electron",
+    "nhóm 1"
+   ],
+   "must_not_include": [
+    "cùng chu kì"
+   ],
+   "verified_explanation": "Các nguyên tố cùng nhóm có cấu hình electron hóa trị tương tự (ns¹ với kim loại kiềm), nên tính chất hóa học tương tự.",
+   "source": "OpenStax Chemistry 2e (CC BY 4.0) ch. 6.4",
+   "common_misconception": "Cho rằng nguyên tố cùng chu kì có tính chất giống nhau."
+  },
+  {
+   "id": "eval_010",
+   "category": "molecular_formula",
+   "language": "en",
+   "level": "middle_school",
+   "question": "How many atoms of each element are in one molecule of glucose, C₆H₁₂O₆?",
+   "expected_answer": "6 carbon, 12 hydrogen, 6 oxygen atoms (24 atoms total)",
+   "must_include": [
+    "6",
+    "12",
+    "24"
+   ],
+   "must_not_include": [
+    "3 atoms"
+   ],
+   "verified_explanation": "Subscripts give the number of atoms of each element per molecule: 6 + 12 + 6 = 24.",
+   "source": "OpenStax Chemistry 2e (CC BY 4.0) ch. 2.4",
+   "common_misconception": "Counting element symbols (3) instead of atoms."
+  },
+  {
+   "id": "eval_011",
+   "category": "molecular_formula",
+   "language": "en",
+   "level": "high_school",
+   "question": "What is the empirical formula of glucose, C₆H₁₂O₆?",
+   "expected_answer": "CH₂O",
+   "must_include": [
+    "CH2O"
+   ],
+   "must_not_include": [
+    "C6H12O6 is the empirical formula",
+    "C2H4O2"
+   ],
+   "verified_explanation": "Dividing all subscripts by their greatest common divisor (6) gives CH₂O.",
+   "source": "OpenStax Chemistry 2e (CC BY 4.0) ch. 3.2",
+   "common_misconception": "Confusing molecular and empirical formulas."
+  },
+  {
+   "id": "eval_012",
+   "category": "molecular_formula",
+   "language": "ko",
+   "level": "high_school",
+   "question": "H₂O₂와 H₂O는 같은 물질인가?",
+   "expected_answer": "아니다. H₂O₂는 과산화 수소, H₂O는 물로 서로 다른 물질이다",
+   "must_include": [
+    "과산화 수소",
+    "다른 물질"
+   ],
+   "must_not_include": [
+    "같은 물질"
+   ],
+   "verified_explanation": "아래 첨자가 다르면 원자 구성이 다르므로 서로 다른 화합물이다. 반응식을 맞출 때 아래 첨자를 바꾸면 안 되는 이유이다.",
+   "source": "OpenStax Chemistry 2e (CC BY 4.0) ch. 4.1",
+   "common_misconception": "반응식을 맞추려고 아래 첨자를 바꿔도 된다고 생각함."
+  },
+  {
+   "id": "eval_013",
+   "category": "molar_mass",
+   "language": "en",
+   "level": "middle_school",
+   "question": "What is the molar mass of water (H₂O)? Use H = 1.008, O = 15.999.",
+   "expected_answer": "18.015 g/mol",
+   "must_include": [
+    "18.015"
+   ],
+   "must_not_include": [
+    "17.007",
+    "33.006"
+   ],
+   "verified_explanation": "2 × 1.008 + 15.999 = 18.015 g/mol.",
+   "source": "IUPAC standard atomic weights (abridged, conventional values); OpenStax Chemistry 2e (CC BY 4.0) ch. 3.1",
+   "common_misconception": "Ignoring the subscript 2 (giving 17.007)."
+  },
+  {
+   "id": "eval_014",
+   "category": "molar_mass",
+   "language": "en",
+   "level": "high_school",
+   "question": "Calculate the molar mass of CO₂ (C = 12.011, O = 15.999).",
+   "expected_answer": "44.009 g/mol",
+   "must_include": [
+    "44.009"
+   ],
+   "must_not_include": [
+    "28.010",
+    "40.010"
+   ],
+   "verified_explanation": "12.011 + 2 × 15.999 = 44.009 g/mol.",
+   "source": "IUPAC standard atomic weights (abridged, conventional values); OpenStax Chemistry 2e (CC BY 4.0) ch. 3.1",
+   "common_misconception": "Adding only one oxygen (28.010, the value for CO)."
+  },
+  {
+   "id": "eval_015",
+   "category": "molar_mass",
+   "language": "en",
+   "level": "high_school",
+   "question": "Calculate the molar mass of H₂SO₄ (H = 1.008, S = 32.06, O = 15.999).",
+   "expected_answer": "98.072 g/mol",
+   "must_include": [
+    "98.07"
+   ],
+   "must_not_include": [
+    "49.067",
+    "82.073"
+   ],
+   "verified_explanation": "2(1.008) + 32.06 + 4(15.999) = 2.016 + 32.06 + 63.996 = 98.072 g/mol.",
+   "source": "IUPAC standard atomic weights (abridged, conventional values); OpenStax Chemistry 2e (CC BY 4.0) ch. 3.1",
+   "common_misconception": "Miscounting oxygen atoms."
+  },
+  {
+   "id": "eval_016",
+   "category": "molar_mass",
+   "language": "vi",
+   "level": "high_school",
+   "question": "Tính khối lượng mol của NaCl (Na = 22,990; Cl = 35,45).",
+   "expected_answer": "58,44 g/mol",
+   "must_include": [
+    "58,44"
+   ],
+   "must_not_include": [
+    "57,44",
+    "35,45 g/mol"
+   ],
+   "verified_explanation": "22,990 + 35,45 = 58,44 g/mol.",
+   "source": "IUPAC standard atomic weights (abridged, conventional values); OpenStax Chemistry 2e (CC BY 4.0) ch. 3.1",
+   "common_misconception": "Nhầm khối lượng mol của hợp chất với nguyên tử khối của một nguyên tố."
+  },
+  {
+   "id": "eval_017",
+   "category": "molar_mass",
+   "language": "ko",
+   "level": "high_school",
+   "question": "포도당(C₆H₁₂O₆)의 몰 질량을 구하시오. (C = 12.011, H = 1.008, O = 15.999)",
+   "expected_answer": "180.156 g/mol",
+   "must_include": [
+    "180.16"
+   ],
+   "must_not_include": [
+    "29.018"
+   ],
+   "verified_explanation": "6(12.011) + 12(1.008) + 6(15.999) = 72.066 + 12.096 + 95.994 = 180.156 g/mol.",
+   "source": "IUPAC standard atomic weights (abridged, conventional values); OpenStax Chemistry 2e (CC BY 4.0) ch. 3.1",
+   "common_misconception": "아래 첨자를 무시하고 원자량만 더함(29.018)."
+  },
+  {
+   "id": "eval_018",
+   "category": "mole_calculation",
+   "language": "en",
+   "level": "high_school",
+   "question": "How many moles are in 36.03 g of water (M = 18.015 g/mol)?",
+   "expected_answer": "2.000 mol",
+   "must_include": [
+    "2.00"
+   ],
+   "must_not_include": [
+    "649",
+    "0.500"
+   ],
+   "verified_explanation": "n = m / M = 36.03 / 18.015 = 2.000 mol.",
+   "source": "OpenStax Chemistry 2e (CC BY 4.0) ch. 3.1",
+   "common_misconception": "Multiplying mass by molar mass instead of dividing."
+  },
+  {
+   "id": "eval_019",
+   "category": "mole_calculation",
+   "language": "en",
+   "level": "high_school",
+   "question": "How many molecules are in 0.250 mol of CO₂?",
+   "expected_answer": "1.51 × 10²³ molecules",
+   "must_include": [
+    "1.51",
+    "10^23"
+   ],
+   "must_not_include": [
+    "2.41 × 10^24",
+    "4.15 × 10^-25"
+   ],
+   "verified_explanation": "N = n × NA = 0.250 × 6.02214076 × 10²³ = 1.51 × 10²³.",
+   "source": "BIPM SI Brochure 9th ed. (2019); OpenStax Chemistry 2e (CC BY 4.0) ch. 3.1",
+   "common_misconception": "Dividing by the Avogadro constant instead of multiplying."
+  },
+  {
+   "id": "eval_020",
+   "category": "mole_calculation",
+   "language": "en",
+   "level": "university",
+   "question": "What is the exact value of the Avogadro constant in the 2019 SI?",
+   "expected_answer": "6.02214076 × 10²³ mol⁻¹ (exact)",
+   "must_include": [
+    "6.02214076"
+   ],
+   "must_not_include": [
+    "6.022 × 10^-23"
+   ],
+   "verified_explanation": "Since 20 May 2019 the mole is defined by fixing NA at exactly 6.02214076 × 10²³ mol⁻¹.",
+   "source": "BIPM SI Brochure 9th ed. (2019); IUPAC Gold Book 'mole'",
+   "common_misconception": "Believing the mole is still defined via 12 g of carbon-12."
+  },
+  {
+   "id": "eval_021",
+   "category": "mole_calculation",
+   "language": "ko",
+   "level": "high_school",
+   "question": "CO₂ 22.0 g은 몇 mol인가? (M = 44.009 g/mol)",
+   "expected_answer": "0.500 mol",
+   "must_include": [
+    "0.500"
+   ],
+   "must_not_include": [
+    "968",
+    "2.00 mol"
+   ],
+   "verified_explanation": "n = 22.0 / 44.009 = 0.500 mol.",
+   "source": "OpenStax Chemistry 2e (CC BY 4.0) ch. 3.1",
+   "common_misconception": "질량과 몰수를 같은 것으로 생각함."
+  },
+  {
+   "id": "eval_022",
+   "category": "mole_calculation",
+   "language": "vi",
+   "level": "high_school",
+   "question": "Hòa tan 4,00 g NaOH (M = 39,997 g/mol) thành 250,0 mL dung dịch. Tính nồng độ mol.",
+   "expected_answer": "0,400 mol/L",
+   "must_include": [
+    "0,400"
+   ],
+   "must_not_include": [
+    "0,0004",
+    "16"
+   ],
+   "verified_explanation": "n = 4,00 / 39,997 = 0,1000 mol; c = 0,1000 / 0,2500 L = 0,400 mol/L.",
+   "source": "OpenStax Chemistry 2e (CC BY 4.0) ch. 3.3",
+   "common_misconception": "Quên đổi mL sang L."
+  },
+  {
+   "id": "eval_023",
+   "category": "mole_calculation",
+   "language": "en",
+   "level": "high_school",
+   "question": "What volume of 2.0 mol/L HCl is needed to make 500 mL of 0.40 mol/L HCl?",
+   "expected_answer": "100 mL",
+   "must_include": [
+    "100 mL"
+   ],
+   "must_not_include": [
+    "2500 mL",
+    "250 mL"
+   ],
+   "verified_explanation": "c₁V₁ = c₂V₂ → V₁ = 0.40 × 500 / 2.0 = 100 mL.",
+   "source": "OpenStax Chemistry 2e (CC BY 4.0) ch. 3.3",
+   "common_misconception": "Inverting the dilution ratio."
+  },
+  {
+   "id": "eval_024",
+   "category": "chemical_equation",
+   "language": "en",
+   "level": "high_school",
+   "question": "Balance: Al + O₂ → Al₂O₃",
+   "expected_answer": "4Al + 3O₂ → 2Al₂O₃",
+   "must_include": [
+    "4Al",
+    "3O2",
+    "2Al2O3"
+   ],
+   "must_not_include": [
+    "Al + O2 → AlO2"
+   ],
+   "verified_explanation": "Each side has 4 Al and 6 O; the smallest whole-number coefficients are 4, 3, 2.",
+   "source": "OpenStax Chemistry 2e (CC BY 4.0) ch. 4.1",
+   "common_misconception": "Changing subscripts instead of coefficients."
+  },
+  {
+   "id": "eval_025",
+   "category": "chemical_equation",
+   "language": "en",
+   "level": "middle_school",
+   "question": "Balance the equation for the formation of water from hydrogen and oxygen.",
+   "expected_answer": "2H₂ + O₂ → 2H₂O",
+   "must_include": [
+    "2H2",
+    "O2",
+    "2H2O"
+   ],
+   "must_not_include": [
+    "H2O2"
+   ],
+   "verified_explanation": "Two H₂ (4 H) and one O₂ (2 O) give two H₂O (4 H, 2 O).",
+   "source": "OpenStax Chemistry 2e (CC BY 4.0) ch. 4.1",
+   "common_misconception": "Writing H₂O₂ to balance oxygen."
+  },
+  {
+   "id": "eval_026",
+   "category": "chemical_equation",
+   "language": "ko",
+   "level": "middle_school",
+   "question": "닫힌 용기에서 반응 전 물질의 질량이 50 g이라면 반응 후 전체 질량은?",
+   "expected_answer": "50 g (질량 보존 법칙)",
+   "must_include": [
+    "50",
+    "질량 보존"
+   ],
+   "must_not_include": [
+    "줄어든다"
+   ],
+   "verified_explanation": "화학 반응에서 원자는 재배열될 뿐 생성되거나 소멸하지 않으므로 닫힌 계의 전체 질량은 변하지 않는다.",
+   "source": "OpenStax Chemistry 2e (CC BY 4.0) ch. 1.2, 4.1",
+   "common_misconception": "기체가 생기면 질량이 사라진다고 생각함."
+  },
+  {
+   "id": "eval_027",
+   "category": "chemical_reaction",
+   "language": "en",
+   "level": "high_school",
+   "question": "Classify the reaction Zn + CuSO₄ → ZnSO₄ + Cu.",
+   "expected_answer": "Single displacement (also a redox reaction)",
+   "must_include": [
+    "single displacement"
+   ],
+   "must_not_include": [
+    "double displacement",
+    "decomposition"
+   ],
+   "verified_explanation": "Zinc, more reactive than copper, replaces Cu²⁺ in solution; Zn is oxidized and Cu²⁺ is reduced.",
+   "source": "OpenStax Chemistry 2e (CC BY 4.0) ch. 4.2",
+   "common_misconception": "Thinking any metal can displace any other."
+  },
+  {
+   "id": "eval_028",
+   "category": "chemical_reaction",
+   "language": "en",
+   "level": "high_school",
+   "question": "What are the products of the complete combustion of methane? Give the balanced equation.",
+   "expected_answer": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+   "must_include": [
+    "CO2",
+    "H2O"
+   ],
+   "must_not_include": [
+    "CO + H2"
+   ],
+   "verified_explanation": "Complete combustion of a hydrocarbon gives carbon dioxide and water.",
+   "source": "OpenStax Chemistry 2e (CC BY 4.0) ch. 4.2",
+   "common_misconception": "Listing CO or H₂ as complete-combustion products."
+  },
+  {
+   "id": "eval_029",
+   "category": "chemical_reaction",
+   "language": "vi",
+   "level": "high_school",
+   "question": "Khi trộn dung dịch AgNO₃ và NaCl, chất kết tủa là gì?",
+   "expected_answer": "AgCl (bạc clorua)",
+   "must_include": [
+    "AgCl"
+   ],
+   "must_not_include": [
+    "NaNO3 kết tủa"
+   ],
+   "verified_explanation": "Phản ứng trao đổi: AgNO₃ + NaCl → AgCl↓ + NaNO₃; AgCl không tan trong nước.",
+   "source": "OpenStax Chemistry 2e (CC BY 4.0) ch. 4.2",
+   "common_misconception": "Cho rằng NaNO₃ là kết tủa."
+  },
+  {
+   "id": "eval_030",
+   "category": "stoichiometry",
+   "language": "en",
+   "level": "high_school",
+   "question": "What mass of water forms from 4.032 g of H₂ with excess O₂ (2H₂ + O₂ → 2H₂O)?",
+   "expected_answer": "36.03 g",
+   "must_include": [
+    "36.03"
+   ],
+   "must_not_include": [
+    "18.02 g",
+    "4.032 g"
+   ],
+   "verified_explanation": "n(H₂) = 4.032 / 2.016 = 2.000 mol → 2.000 mol H₂O × 18.015 g/mol = 36.03 g.",
+   "source": "OpenStax Chemistry 2e (CC BY 4.0) ch. 4.3",
+   "common_misconception": "Assuming the product mass equals the reactant mass of one substance."
+  },
+  {
+   "id": "eval_031",
+   "category": "stoichiometry",
+   "language": "en",
+   "level": "high_school",
+   "question": "If 2.0 mol H₂ reacts with 2.0 mol O₂ (2H₂ + O₂ → 2H₂O), which is limiting and how much water forms?",
+   "expected_answer": "H₂ is limiting; 2.0 mol H₂O forms (1.0 mol O₂ left over)",
+   "must_include": [
+    "H2",
+    "2.0 mol"
+   ],
+   "must_not_include": [
+    "O2 is limiting",
+    "4.0 mol"
+   ],
+   "verified_explanation": "2.0 mol H₂ needs only 1.0 mol O₂, so H₂ is used up first.",
+   "source": "OpenStax Chemistry 2e (CC BY 4.0) ch. 4.4",
+   "common_misconception": "Equal amounts mean neither is limiting."
+  },
+  {
+   "id": "eval_032",
+   "category": "acids_bases",
+   "language": "en",
+   "level": "high_school",
+   "question": "What is the pH of 0.010 mol/L HCl?",
+   "expected_answer": "2.00",
+   "must_include": [
+    "2"
+   ],
+   "must_not_include": [
+    "12",
+    "0.010"
+   ],
+   "verified_explanation": "Strong acid ionizes fully: [H₃O⁺] = 0.010 mol/L, pH = -log(0.010) = 2.00.",
+   "source": "OpenStax Chemistry 2e (CC BY 4.0) ch. 14.2",
+   "common_misconception": "Thinking pH equals the concentration."
+  }
+ ]
+}
