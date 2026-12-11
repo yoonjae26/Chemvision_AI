@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" role="img" aria-label="ChemVision AI">
+  <defs><linearGradient id="cv-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
+  <g transform="translate(8 8)">
+    <rect width="64" height="64" rx="15" fill="#0a1428"/>
+    <path d="M32 8.5 52.4 20.25v23.5L32 55.5 11.6 43.75v-23.5Z" fill="none" stroke="url(#cv-g)" stroke-width="3.2" stroke-linejoin="round"/>
+    <path d="M46.6 24.6v14.8M32 50.2 19.2 42.8M19.2 21.2 32 13.8" stroke="#22d3ee" stroke-opacity=".45" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M17 32Q32 19.5 47 32 32 44.5 17 32Z" fill="#22d3ee" fill-opacity=".12" stroke="#e6f9fd" stroke-width="2.2" stroke-linejoin="round"/>
+    <circle cx="32" cy="32" r="7" fill="url(#cv-g)"/><circle cx="32" cy="32" r="2.8" fill="#0a1428"/><circle cx="34.6" cy="29.4" r="1.4" fill="#fff"/>
+  </g>
+  <text x="88" y="50" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#22d3ee">Chem<tspan fill="#a78bfa">Vision</tspan><tspan fill="#94a3b8" font-weight="500" dx="8">AI</tspan></text>
+</svg>

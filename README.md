@@ -1,3 +1,14 @@
+<p align="center"><img src="docs/brand/logo.svg" alt="ChemVision AI" width="420"></p>
+
+<p align="center"><b>AI explains, the engine calculates.</b><br>
+3D atoms and molecules · verified chemistry engine · AI tutor · 한국어 / Tiếng Việt / English</p>
+
+<p align="center">
+<a href="https://github.com/yoonjae26/Chemvision_AI/actions/workflows/tests.yml"><img src="https://github.com/yoonjae26/Chemvision_AI/actions/workflows/tests.yml/badge.svg" alt="tests"></a>
+<a href="https://github.com/yoonjae26/Chemvision_AI/releases"><img src="https://img.shields.io/github/v/release/yoonjae26/Chemvision_AI" alt="release"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-22d3ee" alt="license"></a>
+</p>
+
 # ChemVision AI
 
 ChemVision AI is a multilingual (한국어 / Tiếng Việt / English) chemistry learning platform. It combines:
@@ -47,11 +58,17 @@ docker compose up --build    # http://localhost:8080
 
 This starts PostgreSQL, the FastAPI backend and an nginx-served frontend.
 
+### Prebuilt images
+
+Each release publishes two images to GitHub Packages: `ghcr.io/yoonjae26/chemvision-ai-backend` and
+`ghcr.io/yoonjae26/chemvision-ai-frontend`. They contain only the app. No API keys or model weights are included: set
+`OPENAI_API_KEY`, `GEMINI_API_KEY` or `LOCAL_LLM_BASE_URL` in your own `.env`.
+
 ## Tests and evaluation
 
 ```bash
 cd backend
-.venv/Scripts/python -m pytest -q                         # 110 tests: engine, datasets, AI, API
+.venv/Scripts/python -m pytest -q                         # 196 tests: engine, datasets, AI, API, lab, presentations
 .venv/Scripts/python ../research/evaluation/engine_accuracy.py
 .venv/Scripts/python ../research/evaluation/ai_eval.py --offline
 .venv/Scripts/python ../research/evaluation/ai_eval.py --prompts A B C   # needs an LLM key
@@ -91,3 +108,16 @@ docker/     Dockerfiles and nginx config
 | Explanations | Written for this project, with references to OpenStax Chemistry 2e (CC BY 4.0) |
 
 Details are in `datasets/*/SOURCES.md`.
+
+## Brand
+
+The mark is a benzene hexagon framing an eye whose pupil is an atom: chemistry you can see. Colours: navy `#0a1428`,
+cyan `#22d3ee`, violet `#a78bfa`. Files: [docs/brand/](docs/brand/) (`icon.svg`, `logo.svg`, `social_preview.png`).
+
+## Author
+
+**홍윤재 (Hong Yoonjae)**: [github.com/yoonjae26](https://github.com/yoonjae26)
+
+## License
+
+MIT. See [LICENSE](LICENSE).
